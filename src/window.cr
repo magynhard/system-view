@@ -460,8 +460,8 @@ module SystemView
 
     private def copy_snapshot(all : Bool)
       return unless data = @snapshot
-      text = all ? SnapshotExport.full(data, @firmware) : SnapshotExport.overview(data)
-      display.not_nil!.clipboard.set(text)
+      report = all ? SnapshotExport.full(data, @firmware, include_unmatched_memory: true) : SnapshotExport.overview(data)
+      display.not_nil!.clipboard.set(SnapshotExport.plain_text(report, details: all))
     end
 
     private def unlock_available? : Bool

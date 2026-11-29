@@ -101,12 +101,50 @@ AppImage installations, you can choose to unlock additional processor and memory
 details through the system's authorization dialog. This optional action is not
 available in the standalone Flatpak.
 
+## Command line
+
+Running `system-view` without arguments opens the graphical application. The
+following commands work without a graphical session and never prompt for
+administrator access:
+
+```sh
+system-view --help
+system-view --version
+system-view --summary
+system-view --details
+system-view --details --format=json
+system-view --details --include-identifiers
+```
+
+For Flatpak, use `flatpak run de.magynhard.SystemView` in place of `system-view`
+and put the options after the application ID. For AppImage, pass the options to
+the `.AppImage` executable.
+
+`--summary` gives a compact hardware and operating-system overview. `--details`
+also covers peripherals, network, Bluetooth, power and sensors. The reports use
+English text by default (`--format=text`); both support `--format=json` for
+scripts. JSON reports use machine-readable numbers where available and include
+`schema_version`. Device and service availability, sandbox permissions, and the
+absence of display-dependent graphics diagnostics may limit the results.
+
+On native Linux, `sudo system-view --details` also includes available CPU and
+RAM firmware data if `dmidecode` and the kernel's DMI tables are available.
+This works with text and JSON. The CLI never elevates itself, and a privileged
+run omits user-session details such as the default audio devices. Use the
+ordinary, unprivileged command for those details.
+
+By default, reports omit the hostname, serial numbers, network addresses and
+names, Bluetooth names, default audio device names and printer queue names.
+Use `--include-identifiers` with `--details` to include those fields in either
+format. Review reports before sharing them: other device names and descriptions
+can still contain identifying information.
+
 ## Requirements
 
-Linux and a graphical session are required. The AppImage supports x86_64 and
-requires glibc 2.39 or newer. The Flatpak supports x86_64 and ARM64 and requires
-Flatpak 1.17 or newer and the GNOME 51 runtime. Optional tools and services
-provide additional hardware information.
+Linux is required, and the graphical application needs a graphical session.
+The AppImage supports x86_64 and requires glibc 2.39 or newer. The Flatpak
+supports x86_64 and ARM64 and requires Flatpak 1.17 or newer and the GNOME 51
+runtime. Optional tools and services provide additional hardware information.
 
 For native and AppImage installations, the following optional packages provide
 OpenGL/Vulkan diagnostics, audio session details, printer information and the

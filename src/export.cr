@@ -3,19 +3,18 @@ require "./firmware"
 require "./drive_health"
 
 module SystemView
-  # Clipboard export in plain English, independent of the UI locale, so copied
-  # reports stay internationally readable.
+  # English reports shared by the clipboard and CLI, independent of UI locale.
   module SnapshotExport
     extend self
 
-    def overview(data : Snapshot) : String
+    def overview(data : Snapshot, *, include_network : Bool = true) : String
       lines = ["# System View — #{report_title(data)}"]
       lines << "## Summary"
-      overview_section(lines, data)
+      overview_section(lines, data, include_network)
       lines.join("\n")
     end
 
-    def full(data : Snapshot, firmware : FirmwareDetails? = nil) : String
+    def full(data : Snapshot, firmware : FirmwareDetails? = nil, *, include_identifiers : Bool = true, include_monitor_serial : Bool = false, include_unmatched_memory : Bool = false) : String
       lines = ["# System View — #{report_title(data)}"]
       lines << "## Graphics"
       graphics_section(lines, data)
@@ -26,19 +25,21 @@ module SystemView
       lines << "## Drives"
       drives_section(lines, data)
       lines << "## Memory"
-      memory_section(lines, data, firmware)
+      memory_section(lines, data, firmware, include_unmatched_memory)
       lines << "## Monitors"
-      monitors_section(lines, data)
+      monitors_section(lines, data, include_monitor_serial)
       lines << "## Audio"
       audio_section(lines, data)
       lines << "## Input Devices"
       inputs_section(lines, data)
       lines << "## Network"
-      network_section(lines, data)
+      network_section(lines, data, include_identifiers)
       lines << "## Bluetooth"
       bluetooth_section(lines, data)
       lines << "## Printers"
-      if data.printers.names.empty?
+      if !include_identifiers && data.printers.available
+        add_rows(lines, [{"Detected printers", data.printers.names.size.to_s}])
+      elsif data.printers.names.empty?
         add_rows(lines, [{"Printers", data.printers.available ? "None" : "Unknown"}])
       else
         add_rows(lines, data.printers.names.map { |name| {"Printer", name} })
@@ -52,6 +53,31 @@ module SystemView
       lines << "## Video"
       video_section(lines, data)
       lines.join("\n")
+    end
+
+    def plain_text(report : String, *, details : Bool) : String
+      title = details ? "System View — Detailed report" : "System View — Summary"
+      lines = [title, "=" * title.size]
+      row_indent = "  "
+      report.lines.skip(1).each do |line|
+        if heading = line.match(/\A([#]{2,4}) (.*)\z/)
+          level = heading[1].size
+          next if !details && level == 2 # The summary already appears in the report title.
+          label = heading[2]
+          depth = details ? level - 2 : level - 3
+          indent = "  " * depth
+          lines << "" unless lines.last.empty?
+          lines << indent + label
+          if depth == 0
+            lines << "-" * label.size
+            lines << ""
+          end
+          row_indent = indent + "  "
+        else
+          lines << row_indent + line.sub(/\A- \*\*(.*?):\*\* /, "\\1: ")
+        end
+      end
+      lines.join("\n").gsub(/[\x00-\x09\x0b-\x1f\x7f-\x{9f}]/, "")
     end
 
     private def report_title(data : Snapshot) : String
@@ -208,7 +234,7 @@ module SystemView
       end
     end
 
-    private def overview_section(lines : Array(String), data : Snapshot) : Nil
+    private def overview_section(lines : Array(String), data : Snapshot, include_network : Bool) : Nil
       hardware = [] of Tuple(String, String)
       cpu = data.processor
       cpu_info = [cpu.name, "%{cores} cores · %{threads} threads" % {cores:   cpu.cores > 0 ? cpu.cores.to_s : "Unknown",
@@ -231,16 +257,18 @@ module SystemView
       hardware << {"Memory", memory_info.join(" · ")}
       storage = data.drives.map { |drive| "#{drive.model} · #{capacity(drive.bytes)}" }
       hardware << {"Storage", storage.join("\n")} unless storage.empty?
-      connections = data.connectivity.devices.map do |device|
-        lan_ip = device.kind == "ethernet" ? device.ipv4.addresses.first?.try(&.split('/').first) || "" : ""
-        [network_kind(device.kind), device.interface, network_state(device.state),
-         device.ssid, device.speed_mbps > 0 ? link_speed(device.speed_mbps) : "", lan_ip].reject(&.empty?).join(" · ")
+      if include_network
+        connections = data.connectivity.devices.map do |device|
+          lan_ip = device.kind == "ethernet" ? device.ipv4.addresses.first?.try(&.split('/').first) || "" : ""
+          [network_kind(device.kind), device.interface, network_state(device.state),
+           device.ssid, device.speed_mbps > 0 ? link_speed(device.speed_mbps) : "", lan_ip].reject(&.empty?).join(" · ")
+        end
+        data.connectivity.bluetooth.each do |adapter|
+          connections << ["Bluetooth", adapter.name.presence || adapter.id,
+                          adapter.powered.nil? ? "Unknown" : (adapter.powered ? "Active" : "Inactive")].join(" · ")
+        end
+        hardware << {"Network", connections.empty? ? "None" : connections.join("\n")}
       end
-      data.connectivity.bluetooth.each do |adapter|
-        connections << ["Bluetooth", adapter.name.presence || adapter.id,
-                        adapter.powered.nil? ? "Unknown" : (adapter.powered ? "Active" : "Inactive")].join(" · ")
-      end
-      hardware << {"Network", connections.empty? ? "None" : connections.join("\n")}
       lines << "### Hardware summary"
       add_rows(lines, hardware)
       lines << "### System"
@@ -403,13 +431,14 @@ module SystemView
       end
     end
 
-    private def memory_section(lines : Array(String), data : Snapshot, firmware : FirmwareDetails?) : Nil
+    private def memory_section(lines : Array(String), data : Snapshot, firmware : FirmwareDetails?, include_unmatched_memory : Bool) : Nil
       memory = data.memory
       lines << "### Memory"
       add_rows(lines, [{"Installed RAM", capacity(memory.installed, binary: true)},
                        {"Usable RAM", capacity(memory.total, binary: true)},
                        {"Available RAM", capacity(memory.available, binary: true)},
                        {"Swap", memory.swap == 0 ? "None" : capacity(memory.swap, binary: true)}])
+      matched = Set(Int32).new
       memory.modules.each_with_index do |mod, index|
         title = mod.slot.empty? ? "Module #{index + 1}" : mod.slot
         lines << "### #{title}"
@@ -422,13 +451,15 @@ module SystemView
         part = mod.part_number
         manufacturer = mod.manufacturer
         if firmware
-          matching = firmware.memory.select { |entry| [entry.bank, entry.slot].reject(&.empty?).join(" · ") == mod.slot }
-          if matching.size == 1
-            voltage = matching.first.voltage unless matching.first.voltage.empty?
-            minimum = matching.first.minimum_voltage unless matching.first.minimum_voltage.empty?
-            maximum = matching.first.maximum_voltage unless matching.first.maximum_voltage.empty?
-            part = matching.first.part_number unless matching.first.part_number.empty?
-            manufacturer = matching.first.manufacturer unless matching.first.manufacturer.empty?
+          matching = firmware.memory.each_with_index.select { |entry, _| [entry.bank, entry.slot].reject(&.empty?).join(" · ") == mod.slot }.to_a
+          if matching.size == 1 && (!include_unmatched_memory || (!mod.slot.empty? && memory.modules.count { |other| other.slot == mod.slot } == 1))
+            entry, firmware_index = matching.first
+            matched.add(firmware_index)
+            voltage = entry.voltage unless entry.voltage.empty?
+            minimum = entry.minimum_voltage unless entry.minimum_voltage.empty?
+            maximum = entry.maximum_voltage unless entry.maximum_voltage.empty?
+            part = entry.part_number unless entry.part_number.empty?
+            manufacturer = entry.manufacturer unless entry.manufacturer.empty?
           end
         end
         identity = RamIdentifiers.identify(part, manufacturer)
@@ -438,9 +469,17 @@ module SystemView
                          {"Timings (CL–tRCD–tRP–tRAS)", "Not reported"},
                          {"Voltage", voltage}, {"Minimum voltage", minimum}, {"Maximum voltage", maximum}])
       end
+      return unless include_unmatched_memory && firmware
+      firmware.memory.each_with_index do |entry, index|
+        next if matched.includes?(index)
+        location = [entry.bank, entry.slot].reject(&.empty?).join(" · ")
+        lines << "### Firmware memory device #{index + 1}"
+        add_rows(lines, [{"Location", location}, {"Manufacturer", entry.manufacturer}, {"Part number", entry.part_number},
+                         {"Voltage", entry.voltage}, {"Minimum voltage", entry.minimum_voltage}, {"Maximum voltage", entry.maximum_voltage}])
+      end
     end
 
-    private def monitors_section(lines : Array(String), data : Snapshot) : Nil
+    private def monitors_section(lines : Array(String), data : Snapshot, include_serial : Bool) : Nil
       lines << "- **Monitor:** Unknown" if data.monitors.empty?
       data.monitors.each_with_index do |monitor, index|
         lines << "### #{monitor_title(monitor, index + 1)}"
@@ -451,6 +490,7 @@ module SystemView
                 {"Current refresh rate", monitor.current_hz > 0 ? "#{monitor.current_hz.round(2)} Hz" : "Not reported"},
                 {"Preferred resolution", monitor.preferred_mode},
                 {"Preferred refresh rate", monitor.preferred_hz > 0 ? "#{monitor.preferred_hz.round(2)} Hz" : ""}]
+        rows << {"Serial number", monitor.serial} if include_serial
         if monitor.width_mm > 0 && monitor.height_mm > 0
           diagonal = Math.sqrt(monitor.width_mm.to_f64 ** 2 + monitor.height_mm.to_f64 ** 2) / 25.4
           rows << {"Display size", "#{monitor.width_mm} × #{monitor.height_mm} mm"}
@@ -488,7 +528,7 @@ module SystemView
       end
     end
 
-    private def network_section(lines : Array(String), data : Snapshot) : Nil
+    private def network_section(lines : Array(String), data : Snapshot, include_identifiers : Bool) : Nil
       lines << "- **Network adapters:** None" if data.connectivity.devices.empty?
       data.connectivity.devices.each do |device|
         title = [network_kind(device.kind), device.interface, device.connection].reject(&.empty?).join(" · ")
@@ -514,8 +554,8 @@ module SystemView
           rows << {"Security", device.security == "open" ? "Open network" : device.security}
         end
         add_rows(lines, rows)
-        network_addresses(lines, device.ipv4, 4)
-        network_addresses(lines, device.ipv6, 6)
+        network_addresses(lines, device.ipv4, 4, include_identifiers)
+        network_addresses(lines, device.ipv6, 6, include_identifiers)
       end
     end
 
@@ -530,7 +570,7 @@ module SystemView
                          {"Pairable", enabled(adapter.pairable)},
                          {"Kernel driver", adapter.driver}] + [{"Connected devices", adapter.devices.count(&.connected).to_s}])
         adapter.devices.each do |device|
-          lines << "### #{device.name.presence || device.address}"
+          lines << "### #{device.name.presence || device.address.presence || "Bluetooth device"}"
           device_rows = [{"MAC address", device.address},
                          {"Connected", enabled(device.connected)}, {"Paired", enabled(device.paired)}]
           device_rows << {"Signal strength", "#{device.rssi} dBm"} if device.connected && device.rssi
@@ -539,9 +579,13 @@ module SystemView
       end
     end
 
-    private def network_addresses(lines : Array(String), config : NetworkAddress, version : Int32) : Nil
+    private def network_addresses(lines : Array(String), config : NetworkAddress, version : Int32, include_identifiers : Bool) : Nil
       missing = config.available ? "None" : "Unknown"
       prefix = "IPv#{version} · "
+      unless include_identifiers
+        add_rows(lines, [{prefix + "Address configuration", address_method(config.method)}, {prefix + "DHCP", enabled(config.dhcp)}])
+        return
+      end
       add_rows(lines, [{prefix + "IP addresses", config.addresses.empty? ? missing : config.addresses.join("\n")},
                        {prefix + "Address configuration", address_method(config.method)},
                        {prefix + "DHCP", enabled(config.dhcp)},

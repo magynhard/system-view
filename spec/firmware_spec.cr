@@ -6,6 +6,17 @@ describe SystemView::Firmware do
     SystemView::FirmwareQuery::DMI_ARGUMENTS.should eq({"--type", "4,17"})
   end
 
+  it "reads firmware only with an effective UID of zero outside the sandbox" do
+    reader = -> : String? { raise "unexpected firmware query" }
+    SystemView::FirmwareQuery.read_as_root(effective_uid: 1000_u32, sandboxed: false, reader: reader).should be_nil
+    SystemView::FirmwareQuery.read_as_root(effective_uid: 0_u32, sandboxed: true, reader: reader).should be_nil
+
+    reader = -> : String? { "Handle 0x0001, DMI type 4, 48 bytes\n\tSocket Designation: AM4\n" }
+    result = SystemView::FirmwareQuery.read_as_root(effective_uid: 0_u32, sandboxed: false, reader: reader)
+    result.not_nil!.processors.first.socket.should eq("AM4")
+    SystemView::FirmwareQuery.read_as_root(effective_uid: 0_u32, sandboxed: false, reader: -> : String? { nil }).should be_nil
+  end
+
   it "runs only the fixed authorized query on the host when sandboxed" do
     SystemView::FirmwareQuery.command("/usr/bin/pkexec", "/usr/bin/dmidecode", true).should eq(
       ["flatpak-spawn", "--host", "--watch-bus", "--env=LC_ALL=C", "--env=LANG=C", "/usr/bin/pkexec", "--disable-internal-agent", "/usr/bin/dmidecode", "--type", "4,17"])

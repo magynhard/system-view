@@ -1,4 +1,9 @@
+require "c/sys/types"
 require "./subprocess_output"
+
+lib LibSystemViewIdentity
+  fun geteuid : LibC::UidT
+end
 
 module SystemView
   record FirmwareProcessor, socket : String, voltage : String, external_clock : String,
@@ -71,6 +76,27 @@ module SystemView
     def self.command(pkexec : String, decoder : String, sandboxed : Bool) : Array(String)
       prefix = sandboxed ? ["flatpak-spawn", "--host", "--watch-bus", "--env=LC_ALL=C", "--env=LANG=C"] : [] of String
       prefix + [pkexec, "--disable-internal-agent", decoder] + DMI_ARGUMENTS.to_a
+    end
+
+    def self.read_as_root(*, effective_uid : LibC::UidT = LibSystemViewIdentity.geteuid, sandboxed : Bool = File.file?("/.flatpak-info"),
+                          reader : Proc(String?) = ->read_root_output) : FirmwareDetails?
+      return nil unless effective_uid == 0 && !sandboxed
+      return nil unless output = reader.call
+      details = Firmware.parse(output)
+      details unless details.processors.empty? && details.memory.empty?
+    rescue IO::Error | GLib::Error
+      nil
+    end
+
+    private def self.read_root_output : String?
+      decoder = self.decoder(sandboxed: false)
+      timeout = {"/usr/bin/timeout", "/bin/timeout", "/run/current-system/sw/bin/timeout"}.find { |path| executable?(path, false) }
+      return nil unless decoder && timeout
+      # Prefer the kernel's sysfs DMI tables; never fall back to raw physical memory.
+      process = SubprocessOutput.launch([timeout, "--kill-after=0.2s", "3s", decoder, "--dev-mem", "/dev/null"] + DMI_ARGUMENTS.to_a,
+        {"LC_ALL" => "C", "LANG" => "C"})
+      output = SubprocessOutput.read(process)
+      output if process.successful
     end
 
     def self.available? : Bool

@@ -125,6 +125,7 @@ factory = -> do
   resize_cycles = 0
   network_column_width = 0
   network_content_width = 0
+  copied_text : String? = nil
   GLib.timeout(200.milliseconds) do
     begin
       ticks += 1
@@ -418,9 +419,23 @@ factory = -> do
           check(widgets.select(Gtk::MenuButton).any? { |button| button.tooltip_text == "Copy system information" }, "copy menu is available in the header bar")
           clipboard = Gdk::Display.default.not_nil!.clipboard
           window.lookup_action("copy-overview").not_nil!.activate(nil)
-          check(clipboard.content != nil, "copy overview sets clipboard content")
+          clipboard.read_text_async(nil) { |_, result| copied_text = clipboard.read_text_finish(result) || ""; nil }
+          phase = -24
+        end
+      when -24
+        if text = copied_text
+          check(text.starts_with?("System View — Summary\n=====================\n\nHardware summary\n----------------"), "copy overview uses the CLI text layout")
+          check(text.includes?("192.0.2.10"), "copy overview retains its network information")
+          clipboard = Gdk::Display.default.not_nil!.clipboard
+          copied_text = nil
           window.lookup_action("copy-all").not_nil!.activate(nil)
-          check(clipboard.content != nil, "copy all sets clipboard content")
+          clipboard.read_text_async(nil) { |_, result| copied_text = clipboard.read_text_finish(result) || ""; nil }
+          phase = -25
+        end
+      when -25
+        if text = copied_text
+          check(text.starts_with?("System View — Detailed report\n=============================") && text.includes?("\n\nProcessor\n---------\n\n  Identification"), "copy all uses the CLI text layout")
+          check(text.includes?("Socket type: Socket AM4") && text.includes?("Voltage: 1.2 V"), "copy all includes unlocked CPU and RAM firmware values")
           window.set_default_size(600, 780)
           phase = 1
         end
