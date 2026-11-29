@@ -285,6 +285,54 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.4.5" date="2026-11-29">
+      <description>
+        <p>Added command-line reports in plain text and JSON. The graphical app now copies reports as plain text.</p>
+        <p xml:lang="de">Die Kommandozeile gibt Berichte als Klartext oder JSON aus. Die grafische Anwendung kopiert Berichte jetzt als Klartext.</p>
+        <p xml:lang="ar">أُضيفت تقارير سطر الأوامر بصيغتي النص العادي وJSON. ينسخ التطبيق الرسومي التقارير الآن كنص عادي.</p>
+        <p xml:lang="bg">Добавени са отчети от командния ред в обикновен текст и JSON. Графичното приложение вече копира отчетите като обикновен текст.</p>
+        <p xml:lang="bn">কমান্ড লাইন থেকে সাধারণ টেক্সট ও JSON ফরম্যাটে রিপোর্ট পাওয়া যায়। গ্রাফিক্যাল অ্যাপ এখন রিপোর্ট সাধারণ টেক্সট হিসেবে কপি করে।</p>
+        <p xml:lang="cs">Přidány výpisy z příkazové řádky v prostém textu a JSON. Grafická aplikace nyní kopíruje výpisy jako prostý text.</p>
+        <p xml:lang="da">Tilføjet rapporter fra kommandolinjen i almindelig tekst og JSON. Det grafiske program kopierer nu rapporter som almindelig tekst.</p>
+        <p xml:lang="el">Προστέθηκαν αναφορές γραμμής εντολών σε απλό κείμενο και JSON. Η γραφική εφαρμογή αντιγράφει πλέον τις αναφορές ως απλό κείμενο.</p>
+        <p xml:lang="es">Se añadieron informes desde la línea de comandos en texto plano y JSON. La aplicación gráfica ahora copia los informes como texto plano.</p>
+        <p xml:lang="et">Lisatud on käsurea aruanded lihtteksti ja JSON-vormingus. Graafiline rakendus kopeerib nüüd aruanded lihttekstina.</p>
+        <p xml:lang="fa">گزارش‌های خط فرمان در قالب متن ساده و JSON اضافه شدند. برنامهٔ گرافیکی اکنون گزارش‌ها را به‌صورت متن ساده کپی می‌کند.</p>
+        <p xml:lang="fi">Lisätty komentoriviltä saatavat raportit pelkkänä tekstinä ja JSON-muodossa. Graafinen sovellus kopioi raportit nyt pelkkänä tekstinä.</p>
+        <p xml:lang="fr">Ajout de rapports en ligne de commande en texte brut et en JSON. L’application graphique copie désormais les rapports en texte brut.</p>
+        <p xml:lang="ga">Cuireadh tuairiscí líne ordaithe leis i ngnáth-théacs agus in JSON. Cóipeálann an feidhmchlár grafach tuairiscí mar ghnáth-théacs anois.</p>
+        <p xml:lang="he">נוספו דוחות משורת הפקודה בטקסט רגיל וב־JSON. היישום הגרפי מעתיק כעת דוחות כטקסט רגיל.</p>
+        <p xml:lang="hi">कमांड लाइन पर सादे टेक्स्ट और JSON में रिपोर्ट जोड़ी गई हैं। ग्राफ़िकल ऐप अब रिपोर्ट को सादे टेक्स्ट के रूप में कॉपी करता है।</p>
+        <p xml:lang="hr">Dodana su izvješća iz naredbenog retka u običnom tekstu i formatu JSON. Grafička aplikacija sada kopira izvješća kao običan tekst.</p>
+        <p xml:lang="hu">A parancssorban egyszerű szöveges és JSON-jelentések kérhetők. A grafikus alkalmazás mostantól egyszerű szövegként másolja a jelentéseket.</p>
+        <p xml:lang="id">Laporan dari baris perintah tersedia dalam teks biasa dan JSON. Aplikasi grafis kini menyalin laporan sebagai teks biasa.</p>
+        <p xml:lang="is">Bætt var við skýrslum á skipanalínu sem ómótuðum texta og JSON. Grafíska forritið afritar nú skýrslur sem ómótaðan texta.</p>
+        <p xml:lang="it">Aggiunti rapporti da riga di comando in testo semplice e JSON. L’applicazione grafica ora copia i rapporti come testo semplice.</p>
+        <p xml:lang="ja">コマンドラインからプレーンテキストと JSON でレポートを出力できるようになりました。GUI でもレポートをプレーンテキストとしてコピーします。</p>
+        <p xml:lang="ko">명령줄에서 일반 텍스트와 JSON으로 보고서를 출력할 수 있습니다. 그래픽 앱에서는 이제 보고서를 일반 텍스트로 복사합니다.</p>
+        <p xml:lang="lt">Pridėtos komandų eilutės ataskaitos paprastojo teksto ir JSON formatais. Grafinė programa dabar kopijuoja ataskaitas kaip paprastąjį tekstą.</p>
+        <p xml:lang="lv">Pievienoti komandrindas pārskati vienkārša teksta un JSON formātā. Grafiskā lietotne tagad kopē pārskatus kā vienkāršu tekstu.</p>
+        <p xml:lang="ms">Laporan baris perintah ditambah dalam bentuk teks biasa dan JSON. Aplikasi grafik kini menyalin laporan sebagai teks biasa.</p>
+        <p xml:lang="nb">Lagt til rapporter fra kommandolinjen i ren tekst og JSON. Det grafiske programmet kopierer nå rapporter som ren tekst.</p>
+        <p xml:lang="nl">De opdrachtregel biedt rapporten in platte tekst en JSON. De grafische app kopieert rapporten nu als platte tekst.</p>
+        <p xml:lang="pl">Dodano raporty z wiersza poleceń w postaci zwykłego tekstu i JSON. Aplikacja graficzna kopiuje teraz raporty jako zwykły tekst.</p>
+        <p xml:lang="pt">Foram adicionados relatórios de linha de comandos em texto simples e JSON. A aplicação gráfica copia agora os relatórios em texto simples.</p>
+        <p xml:lang="pt_BR">Foram adicionados relatórios de linha de comando em texto simples e JSON. O aplicativo gráfico agora copia os relatórios como texto simples.</p>
+        <p xml:lang="ro">Au fost adăugate rapoarte în linia de comandă, în text simplu și JSON. Aplicația grafică copiază acum rapoartele ca text simplu.</p>
+        <p xml:lang="ru">Добавлены отчёты из командной строки в виде обычного текста и JSON. Графическое приложение теперь копирует отчёты как обычный текст.</p>
+        <p xml:lang="sk">Pridané výpisy z príkazového riadka vo formáte obyčajného textu a JSON. Grafická aplikácia teraz kopíruje výpisy ako obyčajný text.</p>
+        <p xml:lang="sr">Додати су извештаји из командне линије у обичном тексту и JSON формату. Графичка апликација сада копира извештаје као обичан текст.</p>
+        <p xml:lang="sv">Rapporter från kommandoraden finns nu som oformaterad text och JSON. Det grafiska programmet kopierar nu rapporter som oformaterad text.</p>
+        <p xml:lang="ta">கட்டளை வரியில் எளிய உரை மற்றும் JSON வடிவங்களில் அறிக்கைகள் சேர்க்கப்பட்டுள்ளன. வரைகலைப் பயன்பாடு இப்போது அறிக்கைகளை எளிய உரையாக நகலெடுக்கிறது.</p>
+        <p xml:lang="th">เพิ่มรายงานจากบรรทัดคำสั่งในรูปแบบข้อความธรรมดาและ JSON แอปแบบกราฟิกจะคัดลอกรายงานเป็นข้อความธรรมดาแล้ว</p>
+        <p xml:lang="tr">Düz metin ve JSON biçimlerinde komut satırı raporları eklendi. Grafik uygulama artık raporları düz metin olarak kopyalıyor.</p>
+        <p xml:lang="uk">Додано звіти з командного рядка у звичайному тексті та JSON. Графічна програма тепер копіює звіти як звичайний текст.</p>
+        <p xml:lang="ur">کمانڈ لائن پر سادہ متن اور JSON میں رپورٹس شامل کی گئی ہیں۔ گرافیکل ایپ اب رپورٹس کو سادہ متن کے طور پر کاپی کرتی ہے۔</p>
+        <p xml:lang="vi">Đã thêm báo cáo dòng lệnh ở dạng văn bản thuần và JSON. Ứng dụng đồ họa giờ sao chép báo cáo dưới dạng văn bản thuần.</p>
+        <p xml:lang="zh_CN">新增纯文本和 JSON 格式的命令行报告。图形应用现在以纯文本复制报告。</p>
+        <p xml:lang="zh_TW">新增純文字與 JSON 格式的命令列報告。圖形介面現在會以純文字複製報告。</p>
+      </description>
+    </release>
     <release version="0.4.4" date="2026-11-27">
       <description>
         <p>Organized the sidebar into groups, reordered the hardware summary, and made detail page widths consistent.</p>

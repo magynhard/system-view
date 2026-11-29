@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.5 - 2026-11-29
+
+- Add `--help`, `--version`, and headless `--summary` and `--details` reports in plain text or JSON.
+- Keep device and network identifiers out of CLI reports unless explicitly requested. Include available CPU and memory firmware data in privileged detail reports.
+- Use the same plain-text layout in the graphical copy actions and include unlocked hardware values in the copied detail report.
+
 ## 0.4.4 - 2026-11-27
 
 - Group the sidebar into Hardware, Peripherals, and System, and rename Video to Cameras.
