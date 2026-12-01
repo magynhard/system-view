@@ -90,17 +90,21 @@ module SystemView
       copy_model.append(translate("Copy summary"), "win.copy-overview")
       copy_model.append(translate("Copy all information"), "win.copy-all")
       copy_button.menu_model = copy_model
-      header.pack_end(copy_button)
       menu = Gtk::MenuButton.new
       menu.icon_name = "system-view-menu-symbolic"
       menu.tooltip_text = translate("Main menu")
       menu.primary = true
       model = Gio::Menu.new
-      model.append(translate("Refresh"), "win.refresh")
       model.append(translate("About System View"), "win.about")
       model.append(translate("Close"), "win.close")
       menu.menu_model = model
       header.pack_end(menu)
+      header.pack_end(copy_button)
+      refresh_button = Gtk::Button.new_from_icon_name("system-view-refresh-symbolic")
+      refresh_button.tooltip_text = translate("Refresh view")
+      refresh_button.add_css_class("flat")
+      refresh_button.action_name = "win.refresh"
+      header.pack_end(refresh_button)
 
       build_navigation
       sidebar = Gtk::ScrolledWindow.new

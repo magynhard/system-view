@@ -67,7 +67,7 @@ factory = -> do
   SystemView::RESOURCE._register
   Gtk::IconTheme.for_display(Gdk::Display.default.not_nil!).add_resource_path("/de/magynhard/SystemView/icons")
   icon_theme = Gtk::IconTheme.for_display(Gdk::Display.default.not_nil!)
-  {"graphics", "processor", "mainboard", "memory", "overview", "drive", "display", "audio", "camera", "keyboard", "network", "bluetooth", "system", "battery", "temperature", "printer", "desktop", "clock", "speakers", "microphone", "copy", "menu", "sidebar", "previous", "next", "warning", "computer"}.each do |name|
+  {"graphics", "processor", "mainboard", "memory", "overview", "drive", "display", "audio", "camera", "keyboard", "network", "bluetooth", "system", "battery", "temperature", "printer", "desktop", "clock", "speakers", "microphone", "copy", "menu", "refresh", "sidebar", "previous", "next", "warning", "computer"}.each do |name|
     icon = icon_theme.lookup_icon("system-view-#{name}-symbolic", nil, 16, 1, Gtk::TextDirection::None, Gtk::IconLookupFlags::None)
     check(icon.file.try(&.uri).try(&.includes?("/icons/scalable/actions/system-view-#{name}-symbolic.svg")) == true,
       "#{name} icon is loaded from the themed symbolic resources")
@@ -417,6 +417,10 @@ factory = -> do
             end
           end
           check(widgets.select(Gtk::MenuButton).any? { |button| button.tooltip_text == "Copy system information" }, "copy menu is available in the header bar")
+          menu = widgets.select(Gtk::MenuButton).find { |button| button.tooltip_text == "Main menu" }.not_nil!
+          model = menu.menu_model.not_nil!
+          actions = (0...model.n_items).map { |i| model.item_attribute_value(i, "action", nil).try(&.to_s(false)) }
+          check(actions == ["'win.about'", "'win.close'"], "main menu no longer contains refresh")
           clipboard = Gdk::Display.default.not_nil!.clipboard
           window.lookup_action("copy-overview").not_nil!.activate(nil)
           clipboard.read_text_async(nil) { |_, result| copied_text = clipboard.read_text_finish(result) || ""; nil }
@@ -463,7 +467,10 @@ factory = -> do
           navigation.select_row(navigation_rows["processor"])
           settings_available.set(false)
           disk_view_available.set(false)
-          window.lookup_action("refresh").not_nil!.activate(nil)
+          refresh = widgets.select(Gtk::Button).find { |button| button.icon_name == "system-view-refresh-symbolic" }.not_nil!
+          check(refresh.tooltip_text == "Refresh view" && refresh.sensitive?, "refresh button is available at minimum width")
+          refresh.clicked_signal.emit
+          check(!refresh.sensitive?, "refresh button starts discovery and is disabled while loading")
           phase = 4
         end
       when 4

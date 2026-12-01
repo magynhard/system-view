@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-11-27 09:47+0100\n"
+"POT-Creation-Date: 2026-12-01 20:05+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -29,201 +29,201 @@ msgstr "요약 복사"
 msgid "Copy all information"
 msgstr "모든 정보 복사"
 
-#: src/window.cr:96
+#: src/window.cr:95
 msgid "Main menu"
 msgstr "주 메뉴"
 
-#: src/window.cr:99
-msgid "Refresh"
-msgstr "새로 고침"
-
-#: src/window.cr:100
+#: src/window.cr:98
 msgid "About System View"
 msgstr "System View 정보"
 
-#: src/window.cr:101 src/window.cr:619
+#: src/window.cr:99 src/window.cr:624
 msgid "Close"
 msgstr "닫기"
 
-#: src/window.cr:126
+#: src/window.cr:104
+msgid "Refresh view"
+msgstr "화면 새로 고침"
+
+#: src/window.cr:131
 msgid "Some hardware details are locked"
 msgstr "일부 하드웨어 정보가 잠겨 있습니다"
 
-#: src/window.cr:129
+#: src/window.cr:134
 msgid "Some features need additional software"
 msgstr "일부 기능에는 추가 소프트웨어가 필요합니다"
 
-#: src/window.cr:130
+#: src/window.cr:135
 msgid "More information"
 msgstr "자세히 보기"
 
-#: src/window.cr:174
+#: src/window.cr:179
 msgid "Toggle sidebar"
 msgstr "사이드바 전환"
 
-#: src/window.cr:182
+#: src/window.cr:187
 msgid "Back"
 msgstr "뒤로"
 
-#: src/window.cr:187
+#: src/window.cr:192
 msgid "Forward"
 msgstr "앞으로"
 
-#: src/window.cr:210
+#: src/window.cr:215
 msgid "Your system and hardware at a glance."
 msgstr "시스템과 하드웨어를 한눈에 확인하세요."
 
-#: src/window.cr:244
+#: src/window.cr:249
 msgid "Hardware"
 msgstr "하드웨어"
 
-#: src/window.cr:245
+#: src/window.cr:250
 msgid "Peripherals"
 msgstr "주변기기"
 
-#: src/window.cr:246 src/window.cr:779 src/window.cr:1080
+#: src/window.cr:251 src/window.cr:796 src/window.cr:1097
 msgid "System"
 msgstr "시스템"
 
-#: src/window.cr:263
+#: src/window.cr:268
 msgid "Summary"
 msgstr "요약"
 
-#: src/window.cr:264 src/window.cr:752 src/window.cr:788
+#: src/window.cr:269 src/window.cr:769 src/window.cr:805
 msgid "Processor"
 msgstr "프로세서"
 
-#: src/window.cr:265 src/window.cr:753 src/window.cr:885
+#: src/window.cr:270 src/window.cr:770 src/window.cr:902
 msgid "Mainboard"
 msgstr "메인보드"
 
-#: src/window.cr:266 src/window.cr:767 src/window.cr:1033 src/window.cr:1035
+#: src/window.cr:271 src/window.cr:774 src/window.cr:1050 src/window.cr:1052
 msgid "Memory"
 msgstr "메모리"
 
-#: src/window.cr:267 src/window.cr:759 src/window.cr:917 src/window.cr:919
+#: src/window.cr:272 src/window.cr:780 src/window.cr:934 src/window.cr:936
 msgid "Graphics"
 msgstr "그래픽"
 
-#: src/window.cr:268 src/window.cr:1190 src/window.cr:1195
+#: src/window.cr:273 src/window.cr:1205 src/window.cr:1210
 msgid "Audio"
 msgstr "오디오"
 
-#: src/window.cr:269 src/window.cr:1002 src/window.cr:1004
+#: src/window.cr:274 src/window.cr:1019 src/window.cr:1021
 msgid "Drives"
 msgstr "드라이브"
 
-#: src/window.cr:270 src/window.cr:763 src/window.cr:1150 src/window.cr:1151
+#: src/window.cr:275 src/window.cr:786 src/window.cr:1168 src/window.cr:1169
 msgid "Monitors"
 msgstr "모니터"
 
-#: src/window.cr:271 src/window.cr:1275
+#: src/window.cr:276 src/window.cr:1291
 msgid "Cameras"
 msgstr "카메라"
 
-#: src/window.cr:272 src/window.cr:1290 src/window.cr:1291
+#: src/window.cr:277 src/window.cr:1306 src/window.cr:1307
 msgid "Input Devices"
 msgstr "입력 장치"
 
-#: src/window.cr:273 src/window.cr:1365 src/window.cr:1368
+#: src/window.cr:278 src/window.cr:1378 src/window.cr:1381
 msgid "Printers"
 msgstr "프린터"
 
-#: src/window.cr:274 src/window.cr:780 src/window.cr:1078 src/window.cr:1081
+#: src/window.cr:279 src/window.cr:797 src/window.cr:1095 src/window.cr:1098
 msgid "Operating System"
 msgstr "운영 체제"
 
-#: src/window.cr:275 src/window.cr:778 src/window.cr:1327 src/window.cr:1329
+#: src/window.cr:280 src/window.cr:795 src/window.cr:1343 src/window.cr:1345
 msgid "Network"
 msgstr "네트워크"
 
-#: src/window.cr:276 src/window.cr:776 src/window.cr:1375 src/window.cr:1377
+#: src/window.cr:281 src/window.cr:793 src/window.cr:1388 src/window.cr:1390
 msgid "Bluetooth"
 msgstr "블루투스"
 
-#: src/window.cr:277 src/window.cr:1097 src/window.cr:1100
+#: src/window.cr:282 src/window.cr:1114 src/window.cr:1117
 msgid "Power"
 msgstr "전원"
 
-#: src/window.cr:278 src/window.cr:1250 src/window.cr:1252
+#: src/window.cr:283 src/window.cr:1265 src/window.cr:1267
 msgid "Sensors"
 msgstr "센서"
 
-#: src/window.cr:367
+#: src/window.cr:372
 msgid "Could not read system information"
 msgstr "시스템 정보를 읽을 수 없습니다"
 
-#: src/window.cr:368 src/window.cr:670 src/window.cr:690 src/window.cr:727
-#: src/window.cr:731 src/window.cr:757 src/window.cr:761 src/window.cr:832
-#: src/window.cr:874 src/window.cr:900 src/window.cr:905 src/window.cr:1145
-#: src/window.cr:1368 src/window.cr:1409 src/window.cr:1420 src/window.cr:1424
-#: src/window.cr:1428 src/window.cr:1459 src/window.cr:1472 src/window.cr:1477
+#: src/window.cr:373 src/window.cr:687 src/window.cr:707 src/window.cr:744
+#: src/window.cr:748 src/window.cr:778 src/window.cr:784 src/window.cr:849
+#: src/window.cr:891 src/window.cr:917 src/window.cr:922 src/window.cr:1163
+#: src/window.cr:1381 src/window.cr:1419 src/window.cr:1430 src/window.cr:1434
+#: src/window.cr:1438 src/window.cr:1469 src/window.cr:1482 src/window.cr:1487
 msgid "Unknown"
 msgstr "알 수 없음"
 
-#: src/window.cr:441
+#: src/window.cr:446
 msgid "Authentication cancelled."
 msgstr "인증이 취소되었습니다."
 
-#: src/window.cr:441 src/window.cr:449
+#: src/window.cr:446 src/window.cr:454
 msgid "Hardware details could not be unlocked."
 msgstr "하드웨어 정보를 잠금 해제할 수 없습니다."
 
-#: src/window.cr:473
+#: src/window.cr:478
 msgid "Unlocking…"
 msgstr "잠금 해제 중…"
 
-#: src/window.cr:473
+#: src/window.cr:478
 msgid "Unlock…"
 msgstr "잠금 해제…"
 
-#: src/window.cr:507
+#: src/window.cr:512
 msgid "Reading system information…"
 msgstr "시스템 정보를 읽는 중…"
 
-#: src/window.cr:546
+#: src/window.cr:551
 msgid "OpenGL information"
 msgstr "OpenGL 정보"
 
-#: src/window.cr:547
+#: src/window.cr:552
 msgid "Vulkan information"
 msgstr "Vulkan 정보"
 
-#: src/window.cr:548
+#: src/window.cr:553
 msgid "Audio server and default devices"
 msgstr "오디오 서버 및 기본 장치"
 
-#: src/window.cr:549
+#: src/window.cr:554
 msgid "Bounded background queries"
 msgstr "시간 제한이 있는 백그라운드 조회"
 
-#: src/window.cr:550
+#: src/window.cr:555
 msgid "Additional processor and memory details"
 msgstr "프로세서 및 메모리 추가 정보"
 
-#: src/window.cr:551
+#: src/window.cr:556
 msgid "Printer information"
 msgstr "프린터 정보"
 
-#: src/window.cr:556
+#: src/window.cr:561
 msgid "Optional software"
 msgstr "선택적 소프트웨어"
 
-#: src/window.cr:564
+#: src/window.cr:569
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "Flatpak은 샌드박스 안에서 사용할 수 있는 소프트웨어만 이용할 수 있습니다."
 
-#: src/window.cr:570
+#: src/window.cr:575
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr "NixOS 구성의 environment.systemPackages에 이 패키지들을 추가하세요:"
 
-#: src/window.cr:581
+#: src/window.cr:586
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "sudo nixos-rebuild switch 명령으로 구성을 적용하세요."
 
-#: src/window.cr:588
+#: src/window.cr:593
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -231,963 +231,966 @@ msgstr ""
 "추가 하드웨어 정보를 보려면 security.polkit.enable과 그래픽 인증 에이전트를 "
 "활성화하세요."
 
-#: src/window.cr:595
+#: src/window.cr:600
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "실행 중에도 애플리케이션에서 CUPS 라이브러리를 사용할 수 있어야 합니다."
 
-#: src/window.cr:601
+#: src/window.cr:606
 msgid "Install using your package manager:"
 msgstr "패키지 관리자를 사용하여 설치하세요:"
 
-#: src/window.cr:613
+#: src/window.cr:618
 msgid "Install the missing software using your package manager."
 msgstr "패키지 관리자를 사용하여 누락된 소프트웨어를 설치하세요."
 
-#: src/window.cr:749
+#: src/window.cr:766
 msgid "Hardware summary"
 msgstr "하드웨어 요약"
 
-#: src/window.cr:751
+#: src/window.cr:768
 msgid "%{cores} cores · %{threads} threads"
 msgstr "%{cores}개 코어 · %{threads}개 스레드"
 
-#: src/window.cr:769 src/window.cr:1004
+#: src/window.cr:782 src/window.cr:1021
 msgid "Storage"
 msgstr "저장소"
 
-#: src/window.cr:778 src/window.cr:1040 src/window.cr:1329 src/window.cr:1368
-#: src/window.cr:1377 src/window.cr:1409
+#: src/window.cr:795 src/window.cr:1057 src/window.cr:1345 src/window.cr:1381
+#: src/window.cr:1390 src/window.cr:1419
 msgid "None"
 msgstr "없음"
 
-#: src/window.cr:781 src/window.cr:1082
+#: src/window.cr:798 src/window.cr:1099
 msgid "Kernel"
 msgstr "커널"
 
-#: src/window.cr:782 src/window.cr:1083
+#: src/window.cr:799 src/window.cr:1100
 msgid "Desktop Environment"
 msgstr "데스크톱 환경"
 
-#: src/window.cr:783 src/window.cr:1085
+#: src/window.cr:800 src/window.cr:1102
 msgid "Uptime"
 msgstr "가동 시간"
 
-#: src/window.cr:791 src/window.cr:888 src/window.cr:930
+#: src/window.cr:808 src/window.cr:905 src/window.cr:947
 msgid "Identification"
 msgstr "식별 정보"
 
-#: src/window.cr:793 src/window.cr:890 src/window.cr:1014 src/window.cr:1068
-#: src/window.cr:1111 src/window.cr:1164 src/window.cr:1339
+#: src/window.cr:810 src/window.cr:907 src/window.cr:1031 src/window.cr:1085
+#: src/window.cr:1129 src/window.cr:1179 src/window.cr:1352
 msgid "Model"
 msgstr "모델"
 
-#: src/window.cr:794 src/window.cr:889 src/window.cr:1015 src/window.cr:1110
-#: src/window.cr:1163
+#: src/window.cr:811 src/window.cr:906 src/window.cr:1032 src/window.cr:1128
+#: src/window.cr:1178
 msgid "Manufacturer"
 msgstr "제조사"
 
-#: src/window.cr:795
+#: src/window.cr:812
 msgid "Architecture"
 msgstr "아키텍처"
 
-#: src/window.cr:796
+#: src/window.cr:813
 msgid "CPU family"
 msgstr "CPU 제품군"
 
-#: src/window.cr:797
+#: src/window.cr:814
 msgid "Model ID"
 msgstr "모델 ID"
 
-#: src/window.cr:798
+#: src/window.cr:815
 msgid "Stepping"
 msgstr "스테핑"
 
-#: src/window.cr:799
+#: src/window.cr:816
 msgid "Topology and socket"
 msgstr "토폴로지 및 소켓"
 
-#: src/window.cr:800
+#: src/window.cr:817
 msgid "Physical cores"
 msgstr "물리 코어"
 
-#: src/window.cr:801
+#: src/window.cr:818
 msgid "Logical processors"
 msgstr "논리 프로세서"
 
-#: src/window.cr:802
+#: src/window.cr:819
 msgid "Socket count"
 msgstr "소켓 수"
 
-#: src/window.cr:811 src/window.cr:816
+#: src/window.cr:828 src/window.cr:833
 msgid "Socket"
 msgstr "소켓"
 
-#: src/window.cr:812 src/window.cr:817
+#: src/window.cr:829 src/window.cr:834
 msgid "Socket type"
 msgstr "소켓 유형"
 
-#: src/window.cr:815
+#: src/window.cr:832
 msgid "Socket %{number}"
 msgstr "소켓 %{number}"
 
-#: src/window.cr:820
+#: src/window.cr:837
 msgid "Clock speed"
 msgstr "클럭 속도"
 
-#: src/window.cr:822
+#: src/window.cr:839
 msgid "Base clock"
 msgstr "기본 클럭"
 
-#: src/window.cr:823
+#: src/window.cr:840
 msgid "Minimum clock"
 msgstr "최소 클럭"
 
-#: src/window.cr:824 src/window.cr:843
+#: src/window.cr:841 src/window.cr:860
 msgid "Maximum clock"
 msgstr "최대 클럭"
 
-#: src/window.cr:825
+#: src/window.cr:842
 msgid "Current clock range"
 msgstr "현재 클럭 범위"
 
-#: src/window.cr:827
+#: src/window.cr:844
 msgid "Clock control"
 msgstr "클럭 제어"
 
-#: src/window.cr:828
+#: src/window.cr:845
 msgid "Available frequency steps"
 msgstr "사용 가능한 주파수 단계"
 
-#: src/window.cr:829
+#: src/window.cr:846
 msgid "Frequency driver"
 msgstr "주파수 드라이버"
 
-#: src/window.cr:830
+#: src/window.cr:847
 msgid "Governor"
 msgstr "거버너"
 
-#: src/window.cr:832 src/window.cr:1022 src/window.cr:1167 src/window.cr:1420
+#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
 msgid "Yes"
 msgstr "예"
 
-#: src/window.cr:832 src/window.cr:1022 src/window.cr:1167 src/window.cr:1420
+#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
 msgid "No"
 msgstr "아니요"
 
-#: src/window.cr:833
+#: src/window.cr:850
 msgid "Boost enabled"
 msgstr "부스트 활성화됨"
 
-#: src/window.cr:835
+#: src/window.cr:852
 msgid "Additional processor information"
 msgstr "프로세서 추가 정보"
 
-#: src/window.cr:837 src/window.cr:865
+#: src/window.cr:854 src/window.cr:882
 msgid "%{section} · Socket %{number}"
 msgstr "%{section} · 소켓 %{number}"
 
-#: src/window.cr:840 src/window.cr:1070
+#: src/window.cr:857 src/window.cr:1087
 msgid "Voltage"
 msgstr "전압"
 
-#: src/window.cr:841
+#: src/window.cr:858
 msgid "External clock"
 msgstr "외부 클럭"
 
-#: src/window.cr:842
+#: src/window.cr:859
 msgid "Configured clock"
 msgstr "구성된 클럭"
 
-#: src/window.cr:845
+#: src/window.cr:862
 msgid "Caches"
 msgstr "캐시"
 
-#: src/window.cr:846
+#: src/window.cr:863
 msgid "Cache information"
 msgstr "캐시 정보"
 
-#: src/window.cr:849
+#: src/window.cr:866
 msgid "Data"
 msgstr "데이터"
 
-#: src/window.cr:850
+#: src/window.cr:867
 msgid "Instructions"
 msgstr "명령어"
 
-#: src/window.cr:851
+#: src/window.cr:868
 msgid "Data and instructions"
 msgstr "데이터 및 명령어"
 
-#: src/window.cr:854
+#: src/window.cr:871
 msgid "L%{level} cache (%{type})"
 msgstr "L%{level} 캐시 (%{type})"
 
-#: src/window.cr:856
+#: src/window.cr:873
 msgid "%{count} × %{size} · %{total} total"
 msgstr "%{count} × %{size} · 총 %{total}"
 
-#: src/window.cr:858
+#: src/window.cr:875
 msgid "%{size} cache lines"
 msgstr "%{size}개 캐시 라인"
 
-#: src/window.cr:859
+#: src/window.cr:876
 msgid "%{ways}-way associative"
 msgstr "%{ways}웨이 집합 연관"
 
-#: src/window.cr:863
+#: src/window.cr:880
 msgid "Processor features"
 msgstr "프로세서 기능"
 
-#: src/window.cr:868
+#: src/window.cr:885
 msgid "Processor Features"
 msgstr "프로세서 기능"
 
-#: src/window.cr:869
+#: src/window.cr:886
 msgid "Characteristics"
 msgstr "특성"
 
-#: src/window.cr:891 src/window.cr:947
+#: src/window.cr:908 src/window.cr:964
 msgid "Revision"
 msgstr "리비전"
 
-#: src/window.cr:892
+#: src/window.cr:909
 msgid "Firmware"
 msgstr "펌웨어"
 
-#: src/window.cr:893
+#: src/window.cr:910
 msgid "BIOS vendor"
 msgstr "BIOS 제조사"
 
-#: src/window.cr:894
+#: src/window.cr:911
 msgid "BIOS version"
 msgstr "BIOS 버전"
 
-#: src/window.cr:895
+#: src/window.cr:912
 msgid "BIOS date"
 msgstr "BIOS 날짜"
 
-#: src/window.cr:896
+#: src/window.cr:913
 msgid "Boot and security"
 msgstr "부팅 및 보안"
 
-#: src/window.cr:899
+#: src/window.cr:916
 msgid "Legacy BIOS"
 msgstr "레거시 BIOS"
 
-#: src/window.cr:902
+#: src/window.cr:919
 msgid "Boot mode"
 msgstr "부팅 모드"
 
-#: src/window.cr:903
+#: src/window.cr:920
 msgid "Secure Boot"
 msgstr "보안 부팅"
 
-#: src/window.cr:907
+#: src/window.cr:924
 msgid "Not detected"
 msgstr "감지되지 않음"
 
-#: src/window.cr:909
+#: src/window.cr:926
 msgid "Detected"
 msgstr "감지됨"
 
-#: src/window.cr:913
+#: src/window.cr:930
 msgid "TPM"
 msgstr "TPM"
 
-#: src/window.cr:919
+#: src/window.cr:936
 msgid "Display controller"
 msgstr "디스플레이 컨트롤러"
 
-#: src/window.cr:931
+#: src/window.cr:948
 msgid "GPU model"
 msgstr "GPU 모델"
 
-#: src/window.cr:932
+#: src/window.cr:949
 msgid "GPU manufacturer"
 msgstr "GPU 제조사"
 
-#: src/window.cr:933
+#: src/window.cr:950
 msgid "Card manufacturer"
 msgstr "카드 제조사"
 
-#: src/window.cr:934
+#: src/window.cr:951
 msgid "Board model"
 msgstr "보드 모델"
 
-#: src/window.cr:935
+#: src/window.cr:952
 msgid "Model group"
 msgstr "모델 그룹"
 
-#: src/window.cr:942
+#: src/window.cr:959
 msgid "Connected monitors"
 msgstr "연결된 모니터"
 
-#: src/window.cr:944
+#: src/window.cr:961
 msgid "PCI and driver"
 msgstr "PCI 및 드라이버"
 
-#: src/window.cr:945
+#: src/window.cr:962
 msgid "PCI ID"
 msgstr "PCI ID"
 
-#: src/window.cr:946
+#: src/window.cr:963
 msgid "Subsystem ID"
 msgstr "하위 시스템 ID"
 
-#: src/window.cr:948
+#: src/window.cr:965
 msgid "PCI address"
 msgstr "PCI 주소"
 
-#: src/window.cr:949 src/window.cr:1350 src/window.cr:1389
+#: src/window.cr:966 src/window.cr:1363 src/window.cr:1399
 msgid "Kernel driver"
 msgstr "커널 드라이버"
 
-#: src/window.cr:950
+#: src/window.cr:967
 msgid "Current PCIe link"
 msgstr "현재 PCIe 링크"
 
-#: src/window.cr:950 src/window.cr:951 src/window.cr:952 src/window.cr:955
-#: src/window.cr:958 src/window.cr:960 src/window.cr:963 src/window.cr:965
-#: src/window.cr:966 src/window.cr:967 src/window.cr:968 src/window.cr:970
-#: src/window.cr:971 src/window.cr:972 src/window.cr:974 src/window.cr:980
-#: src/window.cr:983 src/window.cr:1024 src/window.cr:1026 src/window.cr:1027
-#: src/window.cr:1028 src/window.cr:1069 src/window.cr:1100 src/window.cr:1114
-#: src/window.cr:1115 src/window.cr:1116 src/window.cr:1117 src/window.cr:1121
-#: src/window.cr:1124 src/window.cr:1125 src/window.cr:1126 src/window.cr:1127
-#: src/window.cr:1133 src/window.cr:1169 src/window.cr:1170 src/window.cr:1192
-#: src/window.cr:1193 src/window.cr:1194 src/window.cr:1252 src/window.cr:1263
-#: src/window.cr:1270 src/window.cr:1277 src/window.cr:1393
+#: src/window.cr:967 src/window.cr:968 src/window.cr:969 src/window.cr:972
+#: src/window.cr:975 src/window.cr:977 src/window.cr:980 src/window.cr:982
+#: src/window.cr:983 src/window.cr:984 src/window.cr:985 src/window.cr:987
+#: src/window.cr:988 src/window.cr:989 src/window.cr:991 src/window.cr:997
+#: src/window.cr:1000 src/window.cr:1041 src/window.cr:1043 src/window.cr:1044
+#: src/window.cr:1045 src/window.cr:1086 src/window.cr:1117 src/window.cr:1132
+#: src/window.cr:1133 src/window.cr:1134 src/window.cr:1135 src/window.cr:1139
+#: src/window.cr:1142 src/window.cr:1143 src/window.cr:1144 src/window.cr:1145
+#: src/window.cr:1151 src/window.cr:1184 src/window.cr:1185 src/window.cr:1207
+#: src/window.cr:1208 src/window.cr:1209 src/window.cr:1267 src/window.cr:1279
+#: src/window.cr:1286 src/window.cr:1293 src/window.cr:1403
 msgid "Not reported"
 msgstr "보고되지 않음"
 
-#: src/window.cr:952
+#: src/window.cr:969
 msgid "Maximum PCIe link"
 msgstr "최대 PCIe 링크"
 
-#: src/window.cr:953
+#: src/window.cr:970
 msgid "Memory and clocks"
 msgstr "메모리 및 클럭"
 
-#: src/window.cr:954
+#: src/window.cr:971
 msgid "Dedicated video memory"
 msgstr "전용 비디오 메모리"
 
-#: src/window.cr:955
+#: src/window.cr:972
 msgid "Current GPU clock"
 msgstr "현재 GPU 클럭"
 
-#: src/window.cr:960
+#: src/window.cr:977
 msgid "Current video memory clock"
 msgstr "현재 비디오 메모리 클럭"
 
-#: src/window.cr:965
+#: src/window.cr:982
 msgid "GPU utilization"
 msgstr "GPU 사용률"
 
-#: src/window.cr:967
+#: src/window.cr:984
 msgid "GPU power"
 msgstr "GPU 전력"
 
-#: src/window.cr:969
+#: src/window.cr:986
 msgid "Graphics APIs"
 msgstr "그래픽 API"
 
-#: src/window.cr:970
+#: src/window.cr:987
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: src/window.cr:971
+#: src/window.cr:988
 msgid "GLSL"
 msgstr "GLSL"
 
-#: src/window.cr:972
+#: src/window.cr:989
 msgid "OpenGL ES"
 msgstr "OpenGL ES"
 
-#: src/window.cr:973
+#: src/window.cr:990
 msgid "OpenGL renderer"
 msgstr "OpenGL 렌더러"
 
-#: src/window.cr:974
+#: src/window.cr:991
 msgid "Vulkan"
 msgstr "Vulkan"
 
-#: src/window.cr:975
+#: src/window.cr:992
 msgid "Vulkan driver"
 msgstr "Vulkan 드라이버"
 
-#: src/window.cr:977
+#: src/window.cr:994
 msgid "Discrete GPU"
 msgstr "외장 GPU"
 
-#: src/window.cr:978
+#: src/window.cr:995
 msgid "Integrated GPU"
 msgstr "내장 GPU"
 
-#: src/window.cr:979
+#: src/window.cr:996
 msgid "Virtual GPU"
 msgstr "가상 GPU"
 
-#: src/window.cr:982
+#: src/window.cr:999
 msgid "Vulkan device type"
 msgstr "Vulkan 장치 유형"
 
-#: src/window.cr:983
+#: src/window.cr:1000
 msgid "Vulkan driver version"
 msgstr "Vulkan 드라이버 버전"
 
-#: src/window.cr:990
+#: src/window.cr:1007
 msgid "Open Disk View"
 msgstr "Disk View 열기"
 
-#: src/window.cr:1017
+#: src/window.cr:1034
 msgid "Capacity"
 msgstr "용량"
 
-#: src/window.cr:1018 src/window.cr:1285 src/window.cr:1318
+#: src/window.cr:1035 src/window.cr:1301 src/window.cr:1334
 msgid "Type"
 msgstr "유형"
 
-#: src/window.cr:1020 src/window.cr:1166 src/window.cr:1319
+#: src/window.cr:1037 src/window.cr:1181 src/window.cr:1335
 msgid "Connection"
 msgstr "연결"
 
-#: src/window.cr:1021 src/window.cr:1284
+#: src/window.cr:1038 src/window.cr:1300
 msgid "Device"
 msgstr "장치"
 
-#: src/window.cr:1022
+#: src/window.cr:1039
 msgid "Removable"
 msgstr "이동식"
 
-#: src/window.cr:1024
+#: src/window.cr:1041
 msgid "Warning"
 msgstr "경고"
 
-#: src/window.cr:1024
+#: src/window.cr:1041
 msgid "OK"
 msgstr "정상"
 
-#: src/window.cr:1025
+#: src/window.cr:1042
 msgid "Status (SMART)"
 msgstr "상태 (SMART)"
 
-#: src/window.cr:1026
+#: src/window.cr:1043
 msgid "Temperature"
 msgstr "온도"
 
-#: src/window.cr:1027
+#: src/window.cr:1044
 msgid "Power-on hours"
 msgstr "작동 시간"
 
-#: src/window.cr:1028
+#: src/window.cr:1045
 msgid "Last updated"
 msgstr "마지막 업데이트"
 
-#: src/window.cr:1036
+#: src/window.cr:1053
 msgid "Installed RAM"
 msgstr "설치된 RAM"
 
-#: src/window.cr:1037
+#: src/window.cr:1054
 msgid "Usable RAM"
 msgstr "사용 가능한 RAM"
 
-#: src/window.cr:1038
+#: src/window.cr:1055
 msgid "Available RAM"
 msgstr "여유 RAM"
 
-#: src/window.cr:1040
+#: src/window.cr:1057
 msgid "Swap"
 msgstr "스왑"
 
-#: src/window.cr:1044
+#: src/window.cr:1061
 msgid "Module %{number}"
 msgstr "모듈 %{number}"
 
-#: src/window.cr:1069
+#: src/window.cr:1086
 msgid "Timings (CL–tRCD–tRP–tRAS)"
 msgstr "타이밍 (CL–tRCD–tRP–tRAS)"
 
-#: src/window.cr:1071
+#: src/window.cr:1088
 msgid "Minimum voltage"
 msgstr "최소 전압"
 
-#: src/window.cr:1072
+#: src/window.cr:1089
 msgid "Maximum voltage"
 msgstr "최대 전압"
 
-#: src/window.cr:1078
+#: src/window.cr:1095
 msgid "Open system settings"
 msgstr "시스템 설정 열기"
 
-#: src/window.cr:1084
+#: src/window.cr:1101
 msgid "Hostname"
 msgstr "호스트 이름"
 
-#: src/window.cr:1087
+#: src/window.cr:1104
 msgid "Runtime environment"
 msgstr "런타임 환경"
 
-#: src/window.cr:1088
+#: src/window.cr:1105
 msgid "Session type"
 msgstr "세션 유형"
 
-#: src/window.cr:1089
+#: src/window.cr:1106
 msgid "System architecture"
 msgstr "시스템 아키텍처"
 
-#: src/window.cr:1090
+#: src/window.cr:1107
 msgid "Virtual machine"
 msgstr "가상 머신"
 
-#: src/window.cr:1091
+#: src/window.cr:1108
 msgid "Virtualization"
 msgstr "가상화"
 
-#: src/window.cr:1092
+#: src/window.cr:1109
 msgid "Container"
 msgstr "컨테이너"
 
-#: src/window.cr:1093
+#: src/window.cr:1110
 msgid "Application format"
 msgstr "애플리케이션 형식"
 
-#: src/window.cr:1097
+#: src/window.cr:1114
 msgid "Open power settings"
 msgstr "전원 설정 열기"
 
-#: src/window.cr:1100
+#: src/window.cr:1117
 msgid "Power information"
 msgstr "전원 정보"
 
-#: src/window.cr:1104
+#: src/window.cr:1122
 msgid "Power adapter"
 msgstr "전원 어댑터"
 
-#: src/window.cr:1105 src/window.cr:1401 src/window.cr:1452
+#: src/window.cr:1123 src/window.cr:1411 src/window.cr:1462
 msgid "Connected"
 msgstr "연결됨"
 
-#: src/window.cr:1109
+#: src/window.cr:1127
 msgid "Battery"
 msgstr "배터리"
 
-#: src/window.cr:1112 src/window.cr:1341
+#: src/window.cr:1130 src/window.cr:1354
 msgid "Status"
 msgstr "상태"
 
-#: src/window.cr:1114
+#: src/window.cr:1132
 msgid "Charge"
 msgstr "충전량"
 
-#: src/window.cr:1116
+#: src/window.cr:1134
 msgid "Full charge capacity"
 msgstr "완전 충전 용량"
 
-#: src/window.cr:1117
+#: src/window.cr:1135
 msgid "Design capacity"
 msgstr "설계 용량"
 
-#: src/window.cr:1123
+#: src/window.cr:1141
 msgid "Battery health"
 msgstr "배터리 상태"
 
-#: src/window.cr:1124
+#: src/window.cr:1142
 msgid "Charge cycles"
 msgstr "충전 사이클"
 
-#: src/window.cr:1125
+#: src/window.cr:1143
 msgid "Battery power"
 msgstr "배터리 전력"
 
-#: src/window.cr:1127 src/window.cr:1133
+#: src/window.cr:1145 src/window.cr:1151
 msgid "0 min"
 msgstr "0분"
 
-#: src/window.cr:1128 src/window.cr:1132
+#: src/window.cr:1146 src/window.cr:1150
 msgid "Estimated time to full"
 msgstr "완전 충전까지 예상 시간"
 
-#: src/window.cr:1128 src/window.cr:1132
+#: src/window.cr:1146 src/window.cr:1150
 msgid "Estimated time remaining"
 msgstr "예상 남은 시간"
 
-#: src/window.cr:1141
+#: src/window.cr:1159
 msgid "Charging"
 msgstr "충전 중"
 
-#: src/window.cr:1142
+#: src/window.cr:1160
 msgid "Discharging"
 msgstr "방전 중"
 
-#: src/window.cr:1143
+#: src/window.cr:1161
 msgid "Fully charged"
 msgstr "완전히 충전됨"
 
-#: src/window.cr:1144
+#: src/window.cr:1162
 msgid "Not charging"
 msgstr "충전 중이 아님"
 
-#: src/window.cr:1150
+#: src/window.cr:1168
 msgid "Open display settings"
 msgstr "디스플레이 설정 열기"
 
-#: src/window.cr:1151
+#: src/window.cr:1169
 msgid "Monitor"
 msgstr "모니터"
 
-#: src/window.cr:1165 src/window.cr:1322
+#: src/window.cr:1180 src/window.cr:1338
 msgid "Product ID"
 msgstr "제품 ID"
 
-#: src/window.cr:1167 src/window.cr:1424
+#: src/window.cr:1182 src/window.cr:1434
 msgid "Active"
 msgstr "활성"
 
-#: src/window.cr:1169
+#: src/window.cr:1184
 msgid "Current resolution"
 msgstr "현재 해상도"
 
-#: src/window.cr:1170
+#: src/window.cr:1185
 msgid "Current refresh rate"
 msgstr "현재 주사율"
 
-#: src/window.cr:1171
+#: src/window.cr:1186
 msgid "Preferred resolution"
 msgstr "권장 해상도"
 
-#: src/window.cr:1172
+#: src/window.cr:1187
 msgid "Preferred refresh rate"
 msgstr "권장 주사율"
 
-#: src/window.cr:1175
+#: src/window.cr:1190
 msgid "Display size"
 msgstr "디스플레이 크기"
 
-#: src/window.cr:1177
+#: src/window.cr:1192
 msgid "Diagonal"
 msgstr "대각선 길이"
 
-#: src/window.cr:1179
+#: src/window.cr:1194
 msgid "Supported resolutions"
 msgstr "지원 해상도"
 
-#: src/window.cr:1184
+#: src/window.cr:1199
 msgid "Monitor %{number}"
 msgstr "모니터 %{number}"
 
-#: src/window.cr:1185
+#: src/window.cr:1200
 msgid "Primary"
 msgstr "주 디스플레이"
 
-#: src/window.cr:1190
+#: src/window.cr:1205
 msgid "Open sound settings"
 msgstr "사운드 설정 열기"
 
-#: src/window.cr:1191
+#: src/window.cr:1206
 msgid "Audio session"
 msgstr "오디오 세션"
 
-#: src/window.cr:1192
+#: src/window.cr:1207
 msgid "Audio server"
 msgstr "오디오 서버"
 
-#: src/window.cr:1193
+#: src/window.cr:1208
 msgid "Default output"
 msgstr "기본 출력"
 
-#: src/window.cr:1194
+#: src/window.cr:1209
 msgid "Default input"
 msgstr "기본 입력"
 
-#: src/window.cr:1195
+#: src/window.cr:1210
 msgid "Audio device"
 msgstr "오디오 장치"
 
-#: src/window.cr:1204 src/window.cr:1283 src/window.cr:1387
+#: src/window.cr:1219 src/window.cr:1299 src/window.cr:1397
 msgid "Name"
 msgstr "이름"
 
-#: src/window.cr:1205
+#: src/window.cr:1220
 msgid "Device ID"
 msgstr "장치 ID"
 
-#: src/window.cr:1207
+#: src/window.cr:1222
 msgid "Driver"
 msgstr "드라이버"
 
-#: src/window.cr:1208
+#: src/window.cr:1223
 msgid "Codecs"
 msgstr "코덱"
 
-#: src/window.cr:1252
+#: src/window.cr:1267
 msgid "Sensor readings"
 msgstr "센서 측정값"
 
-#: src/window.cr:1260
+#: src/window.cr:1276
 msgid "Temperature %{number}"
 msgstr "온도 %{number}"
 
-#: src/window.cr:1260
+#: src/window.cr:1276
 msgid "Fan %{number}"
 msgstr "팬 %{number}"
 
-#: src/window.cr:1277
+#: src/window.cr:1293
 msgid "Video devices"
 msgstr "비디오 장치"
 
-#: src/window.cr:1285
+#: src/window.cr:1301
 msgid "Video capture"
 msgstr "비디오 캡처"
 
-#: src/window.cr:1291 src/window.cr:1316
+#: src/window.cr:1307 src/window.cr:1332
 msgid "Input device"
 msgstr "입력 장치"
 
-#: src/window.cr:1302
+#: src/window.cr:1318
 msgid "Open keyboard settings"
 msgstr "키보드 설정 열기"
 
-#: src/window.cr:1304
+#: src/window.cr:1320
 msgid "Open mouse and touchpad settings"
 msgstr "마우스 및 터치패드 설정 열기"
 
-#: src/window.cr:1310
+#: src/window.cr:1326
 msgid "Keyboard"
 msgstr "키보드"
 
-#: src/window.cr:1311
+#: src/window.cr:1327
 msgid "Mouse"
 msgstr "마우스"
 
-#: src/window.cr:1312
+#: src/window.cr:1328
 msgid "Gamepad / Joystick"
 msgstr "게임패드 / 조이스틱"
 
-#: src/window.cr:1313
+#: src/window.cr:1329
 msgid "Touchpad"
 msgstr "터치패드"
 
-#: src/window.cr:1314
+#: src/window.cr:1330
 msgid "Touchscreen"
 msgstr "터치스크린"
 
-#: src/window.cr:1315
+#: src/window.cr:1331
 msgid "Graphics tablet"
 msgstr "그래픽 태블릿"
 
-#: src/window.cr:1321
+#: src/window.cr:1337
 msgid "Vendor ID"
 msgstr "공급업체 ID"
 
-#: src/window.cr:1327
+#: src/window.cr:1343
 msgid "Open network settings"
 msgstr "네트워크 설정 열기"
 
-#: src/window.cr:1329
+#: src/window.cr:1345
 msgid "Network adapters"
 msgstr "네트워크 어댑터"
 
-#: src/window.cr:1340
+#: src/window.cr:1353
 msgid "Interface"
 msgstr "인터페이스"
 
-#: src/window.cr:1342
+#: src/window.cr:1355
 msgid "Connection profile"
 msgstr "연결 프로필"
 
-#: src/window.cr:1343 src/window.cr:1393
+#: src/window.cr:1356 src/window.cr:1403
 msgid "Link speed"
 msgstr "링크 속도"
 
-#: src/window.cr:1345
+#: src/window.cr:1358
 msgid "Duplex"
 msgstr "듀플렉스"
 
-#: src/window.cr:1345
+#: src/window.cr:1358
 msgid "Full duplex"
 msgstr "전이중"
 
-#: src/window.cr:1345
+#: src/window.cr:1358
 msgid "Half duplex"
 msgstr "반이중"
 
-#: src/window.cr:1347 src/window.cr:1388 src/window.cr:1400
+#: src/window.cr:1360 src/window.cr:1398 src/window.cr:1410
 msgid "MAC address"
 msgstr "MAC 주소"
 
-#: src/window.cr:1348
+#: src/window.cr:1361
 msgid "Permanent MAC address"
 msgstr "영구 MAC 주소"
 
-#: src/window.cr:1349
+#: src/window.cr:1362
 msgid "MTU"
 msgstr "MTU"
 
-#: src/window.cr:1352
+#: src/window.cr:1365
 msgid "SSID"
 msgstr "SSID"
 
-#: src/window.cr:1353
+#: src/window.cr:1366
 msgid "Access point (BSSID)"
 msgstr "액세스 포인트 (BSSID)"
 
-#: src/window.cr:1354 src/window.cr:1403
+#: src/window.cr:1367 src/window.cr:1413
 msgid "Signal strength"
 msgstr "신호 강도"
 
-#: src/window.cr:1355
+#: src/window.cr:1368
 msgid "Frequency"
 msgstr "주파수"
 
-#: src/window.cr:1356
+#: src/window.cr:1369
 msgid "Security"
 msgstr "보안"
 
-#: src/window.cr:1356
+#: src/window.cr:1369
 msgid "Open network"
 msgstr "개방형 네트워크"
 
-#: src/window.cr:1365
+#: src/window.cr:1378
 msgid "Open printer settings"
 msgstr "프린터 설정 열기"
 
-#: src/window.cr:1370
+#: src/window.cr:1383
 msgid "Printer"
 msgstr "프린터"
 
-#: src/window.cr:1375
+#: src/window.cr:1388
 msgid "Open Bluetooth settings"
 msgstr "블루투스 설정 열기"
 
-#: src/window.cr:1377
+#: src/window.cr:1390
 msgid "Bluetooth adapters"
 msgstr "블루투스 어댑터"
 
-#: src/window.cr:1391
+#: src/window.cr:1401
 msgid "Enabled"
 msgstr "활성화됨"
 
-#: src/window.cr:1392
+#: src/window.cr:1402
 msgid "Bluetooth version"
 msgstr "블루투스 버전"
 
-#: src/window.cr:1394
+#: src/window.cr:1404
 msgid "Discoverable"
 msgstr "검색 가능"
 
-#: src/window.cr:1395
+#: src/window.cr:1405
 msgid "Pairable"
 msgstr "페어링 가능"
 
-#: src/window.cr:1396
+#: src/window.cr:1406
 msgid "Connected devices"
 msgstr "연결된 장치"
 
-#: src/window.cr:1402
+#: src/window.cr:1412
 msgid "Paired"
 msgstr "페어링됨"
 
-#: src/window.cr:1411
+#: src/window.cr:1421
 msgid "IP addresses"
 msgstr "IP 주소"
 
-#: src/window.cr:1412
+#: src/window.cr:1422
 msgid "Address configuration"
 msgstr "주소 구성"
 
-#: src/window.cr:1413 src/window.cr:1467
+#: src/window.cr:1423 src/window.cr:1477
 msgid "DHCP"
 msgstr "DHCP"
 
-#: src/window.cr:1414
+#: src/window.cr:1424
 msgid "Gateway"
 msgstr "게이트웨이"
 
-#: src/window.cr:1415
+#: src/window.cr:1425
 msgid "DNS servers"
 msgstr "DNS 서버"
 
-#: src/window.cr:1416
+#: src/window.cr:1426
 msgid "Search domains"
 msgstr "검색 도메인"
 
-#: src/window.cr:1424
+#: src/window.cr:1434
 msgid "Inactive"
 msgstr "비활성"
 
-#: src/window.cr:1434
+#: src/window.cr:1444
 msgid "%{days} d %{hours} h %{minutes} min"
 msgstr "%{days}일 %{hours}시간 %{minutes}분"
 
-#: src/window.cr:1436
+#: src/window.cr:1446
 msgid "%{hours} h %{minutes} min"
 msgstr "%{hours}시간 %{minutes}분"
 
-#: src/window.cr:1438
+#: src/window.cr:1448
 msgid "%{minutes} min"
 msgstr "%{minutes}분"
 
-#: src/window.cr:1444
+#: src/window.cr:1454
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: src/window.cr:1445
+#: src/window.cr:1455
 msgid "Bluetooth PAN"
 msgstr "블루투스 PAN"
 
-#: src/window.cr:1446
+#: src/window.cr:1456
 msgid "Ethernet (LAN)"
 msgstr "이더넷 (LAN)"
 
-#: src/window.cr:1453
+#: src/window.cr:1463
 msgid "Disconnected"
 msgstr "연결 끊김"
 
-#: src/window.cr:1454
+#: src/window.cr:1464
 msgid "Connecting"
 msgstr "연결 중"
 
-#: src/window.cr:1455
+#: src/window.cr:1465
 msgid "Disconnecting"
 msgstr "연결 해제 중"
 
-#: src/window.cr:1456
+#: src/window.cr:1466
 msgid "Unavailable"
 msgstr "사용할 수 없음"
 
-#: src/window.cr:1457
+#: src/window.cr:1467
 msgid "Unmanaged"
 msgstr "관리되지 않음"
 
-#: src/window.cr:1458
+#: src/window.cr:1468
 msgid "Connection failed"
 msgstr "연결 실패"
 
-#: src/window.cr:1465
+#: src/window.cr:1475
 msgid "Automatic"
 msgstr "자동"
 
-#: src/window.cr:1466
+#: src/window.cr:1476
 msgid "Manual"
 msgstr "수동"
 
-#: src/window.cr:1468
+#: src/window.cr:1478
 msgid "Link-local"
 msgstr "링크 로컬"
 
-#: src/window.cr:1469
+#: src/window.cr:1479
 msgid "Shared"
 msgstr "공유됨"
 
-#: src/window.cr:1470
+#: src/window.cr:1480
 msgid "Disabled"
 msgstr "비활성화됨"
 
-#: src/window.cr:1471
+#: src/window.cr:1481
 msgid "Ignored"
 msgstr "무시됨"
+
+#~ msgid "Refresh"
+#~ msgstr "새로 고침"
 
 #~ msgid "Video"
 #~ msgstr "비디오"
