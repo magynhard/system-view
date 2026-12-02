@@ -31,6 +31,12 @@ Application ID: `de.magynhard.SystemView`.
   or modify settings. Do not infer Bluetooth bitrate from a version number.
 - `src/gtk_runtime.cr`: keep the GTK loop and GC finalizers on the original
   application thread; use this entry point instead of the generated `app.run`.
+- `src/gtk_async.cr`: GC-safe GTK4 async launcher wrapper (`Gtk::UriLauncher`).
+- `src/updater.cr`: runtime detection (`AppImage`, `Flatpak`, `Native`),
+  24-hour startup update cooldown (`UpdateState`), GitHub Releases API check
+  (via host `curl`/`wget`/`python3` without OpenSSL linking), GLib SHA-256
+  verification, atomic `$APPIMAGE` replacement (in-process or via `pkexec`),
+  relaunch, and host GNOME Software / Discover detection for Flatpak builds.
 - `src/i18n.cr`: gettext integration; initial languages are English and German.
 - `src/metadata.cr`: application identity, version and embedded icon resources.
 - `spec/`: deterministic discovery tests; never depend on the developer's hardware.

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-01 20:05+0100\n"
+"POT-Creation-Date: 2026-12-02 16:00+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,1170 +17,1266 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/window.cr:87
+#: src/window.cr:129
 msgid "Copy system information"
 msgstr ""
 
-#: src/window.cr:90
+#: src/window.cr:132
 msgid "Copy summary"
 msgstr ""
 
-#: src/window.cr:91
+#: src/window.cr:133
 msgid "Copy all information"
 msgstr ""
 
-#: src/window.cr:95
+#: src/window.cr:137
 msgid "Main menu"
 msgstr ""
 
-#: src/window.cr:98
+#: src/window.cr:141
+msgid "Check for Updates"
+msgstr ""
+
+#: src/window.cr:143
 msgid "About System View"
 msgstr ""
 
-#: src/window.cr:99 src/window.cr:624
+#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
 msgid "Close"
 msgstr ""
 
-#: src/window.cr:104
+#: src/window.cr:149
 msgid "Refresh view"
 msgstr ""
 
-#: src/window.cr:131
+#: src/window.cr:176
 msgid "Some hardware details are locked"
 msgstr ""
 
-#: src/window.cr:134
+#: src/window.cr:179
 msgid "Some features need additional software"
 msgstr ""
 
-#: src/window.cr:135
+#: src/window.cr:180
 msgid "More information"
 msgstr ""
 
-#: src/window.cr:179
+#: src/window.cr:238
 msgid "Toggle sidebar"
 msgstr ""
 
-#: src/window.cr:187
+#: src/window.cr:246
 msgid "Back"
 msgstr ""
 
-#: src/window.cr:192
+#: src/window.cr:251
 msgid "Forward"
 msgstr ""
 
-#: src/window.cr:215
+#: src/window.cr:274
 msgid "Your system and hardware at a glance."
 msgstr ""
 
-#: src/window.cr:249
+#: src/window.cr:311
 msgid "Hardware"
 msgstr ""
 
-#: src/window.cr:250
+#: src/window.cr:312
 msgid "Peripherals"
 msgstr ""
 
-#: src/window.cr:251 src/window.cr:796 src/window.cr:1097
+#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
 msgid "System"
 msgstr ""
 
-#: src/window.cr:268
+#: src/window.cr:330
 msgid "Summary"
 msgstr ""
 
-#: src/window.cr:269 src/window.cr:769 src/window.cr:805
+#: src/window.cr:331 src/window.cr:831 src/window.cr:867
 msgid "Processor"
 msgstr ""
 
-#: src/window.cr:270 src/window.cr:770 src/window.cr:902
+#: src/window.cr:332 src/window.cr:832 src/window.cr:964
 msgid "Mainboard"
 msgstr ""
 
-#: src/window.cr:271 src/window.cr:774 src/window.cr:1050 src/window.cr:1052
+#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
 msgid "Memory"
 msgstr ""
 
-#: src/window.cr:272 src/window.cr:780 src/window.cr:934 src/window.cr:936
+#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
 msgid "Graphics"
 msgstr ""
 
-#: src/window.cr:273 src/window.cr:1205 src/window.cr:1210
+#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
 msgid "Audio"
 msgstr ""
 
-#: src/window.cr:274 src/window.cr:1019 src/window.cr:1021
+#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
 msgid "Drives"
 msgstr ""
 
-#: src/window.cr:275 src/window.cr:786 src/window.cr:1168 src/window.cr:1169
+#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
 msgid "Monitors"
 msgstr ""
 
-#: src/window.cr:276 src/window.cr:1291
+#: src/window.cr:338 src/window.cr:1353
 msgid "Cameras"
 msgstr ""
 
-#: src/window.cr:277 src/window.cr:1306 src/window.cr:1307
+#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
 msgid "Input Devices"
 msgstr ""
 
-#: src/window.cr:278 src/window.cr:1378 src/window.cr:1381
+#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
 msgid "Printers"
 msgstr ""
 
-#: src/window.cr:279 src/window.cr:797 src/window.cr:1095 src/window.cr:1098
+#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
 msgid "Operating System"
 msgstr ""
 
-#: src/window.cr:280 src/window.cr:795 src/window.cr:1343 src/window.cr:1345
+#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
 msgid "Network"
 msgstr ""
 
-#: src/window.cr:281 src/window.cr:793 src/window.cr:1388 src/window.cr:1390
+#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
 msgid "Bluetooth"
 msgstr ""
 
-#: src/window.cr:282 src/window.cr:1114 src/window.cr:1117
+#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
 msgid "Power"
 msgstr ""
 
-#: src/window.cr:283 src/window.cr:1265 src/window.cr:1267
+#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
 msgid "Sensors"
 msgstr ""
 
-#: src/window.cr:372
+#: src/window.cr:434
 msgid "Could not read system information"
 msgstr ""
 
-#: src/window.cr:373 src/window.cr:687 src/window.cr:707 src/window.cr:744
-#: src/window.cr:748 src/window.cr:778 src/window.cr:784 src/window.cr:849
-#: src/window.cr:891 src/window.cr:917 src/window.cr:922 src/window.cr:1163
-#: src/window.cr:1381 src/window.cr:1419 src/window.cr:1430 src/window.cr:1434
-#: src/window.cr:1438 src/window.cr:1469 src/window.cr:1482 src/window.cr:1487
+#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
+#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
+#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
+#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
+#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
 msgid "Unknown"
 msgstr ""
 
-#: src/window.cr:446
+#: src/window.cr:508
 msgid "Authentication cancelled."
 msgstr ""
 
-#: src/window.cr:446 src/window.cr:454
+#: src/window.cr:508 src/window.cr:516
 msgid "Hardware details could not be unlocked."
 msgstr ""
 
-#: src/window.cr:478
+#: src/window.cr:540
 msgid "Unlocking…"
 msgstr ""
 
-#: src/window.cr:478
+#: src/window.cr:540
 msgid "Unlock…"
 msgstr ""
 
-#: src/window.cr:512
+#: src/window.cr:574
 msgid "Reading system information…"
 msgstr ""
 
-#: src/window.cr:551
+#: src/window.cr:613
 msgid "OpenGL information"
 msgstr ""
 
-#: src/window.cr:552
+#: src/window.cr:614
 msgid "Vulkan information"
 msgstr ""
 
-#: src/window.cr:553
+#: src/window.cr:615
 msgid "Audio server and default devices"
 msgstr ""
 
-#: src/window.cr:554
+#: src/window.cr:616
 msgid "Bounded background queries"
 msgstr ""
 
-#: src/window.cr:555
+#: src/window.cr:617
 msgid "Additional processor and memory details"
 msgstr ""
 
-#: src/window.cr:556
+#: src/window.cr:618
 msgid "Printer information"
 msgstr ""
 
-#: src/window.cr:561
+#: src/window.cr:623
 msgid "Optional software"
 msgstr ""
 
-#: src/window.cr:569
+#: src/window.cr:631
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 
-#: src/window.cr:575
+#: src/window.cr:637
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 
-#: src/window.cr:586
+#: src/window.cr:648
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr ""
 
-#: src/window.cr:593
+#: src/window.cr:655
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
 msgstr ""
 
-#: src/window.cr:600
+#: src/window.cr:662
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 
-#: src/window.cr:606
+#: src/window.cr:668
 msgid "Install using your package manager:"
 msgstr ""
 
-#: src/window.cr:618
+#: src/window.cr:680
 msgid "Install the missing software using your package manager."
 msgstr ""
 
-#: src/window.cr:766
+#: src/window.cr:828
 msgid "Hardware summary"
 msgstr ""
 
-#: src/window.cr:768
+#: src/window.cr:830
 msgid "%{cores} cores · %{threads} threads"
 msgstr ""
 
-#: src/window.cr:782 src/window.cr:1021
+#: src/window.cr:844 src/window.cr:1083
 msgid "Storage"
 msgstr ""
 
-#: src/window.cr:795 src/window.cr:1057 src/window.cr:1345 src/window.cr:1381
-#: src/window.cr:1390 src/window.cr:1419
+#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
+#: src/window.cr:1452 src/window.cr:1481
 msgid "None"
 msgstr ""
 
-#: src/window.cr:798 src/window.cr:1099
+#: src/window.cr:860 src/window.cr:1161
 msgid "Kernel"
 msgstr ""
 
-#: src/window.cr:799 src/window.cr:1100
+#: src/window.cr:861 src/window.cr:1162
 msgid "Desktop Environment"
 msgstr ""
 
-#: src/window.cr:800 src/window.cr:1102
+#: src/window.cr:862 src/window.cr:1164
 msgid "Uptime"
 msgstr ""
 
-#: src/window.cr:808 src/window.cr:905 src/window.cr:947
+#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
 msgid "Identification"
 msgstr ""
 
-#: src/window.cr:810 src/window.cr:907 src/window.cr:1031 src/window.cr:1085
-#: src/window.cr:1129 src/window.cr:1179 src/window.cr:1352
+#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
+#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
 msgid "Model"
 msgstr ""
 
-#: src/window.cr:811 src/window.cr:906 src/window.cr:1032 src/window.cr:1128
-#: src/window.cr:1178
+#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
+#: src/window.cr:1240
 msgid "Manufacturer"
 msgstr ""
 
-#: src/window.cr:812
+#: src/window.cr:874
 msgid "Architecture"
 msgstr ""
 
-#: src/window.cr:813
+#: src/window.cr:875
 msgid "CPU family"
 msgstr ""
 
-#: src/window.cr:814
+#: src/window.cr:876
 msgid "Model ID"
 msgstr ""
 
-#: src/window.cr:815
+#: src/window.cr:877
 msgid "Stepping"
 msgstr ""
 
-#: src/window.cr:816
+#: src/window.cr:878
 msgid "Topology and socket"
 msgstr ""
 
-#: src/window.cr:817
+#: src/window.cr:879
 msgid "Physical cores"
 msgstr ""
 
-#: src/window.cr:818
+#: src/window.cr:880
 msgid "Logical processors"
 msgstr ""
 
-#: src/window.cr:819
+#: src/window.cr:881
 msgid "Socket count"
 msgstr ""
 
-#: src/window.cr:828 src/window.cr:833
+#: src/window.cr:890 src/window.cr:895
 msgid "Socket"
 msgstr ""
 
-#: src/window.cr:829 src/window.cr:834
+#: src/window.cr:891 src/window.cr:896
 msgid "Socket type"
 msgstr ""
 
-#: src/window.cr:832
+#: src/window.cr:894
 msgid "Socket %{number}"
 msgstr ""
 
-#: src/window.cr:837
+#: src/window.cr:899
 msgid "Clock speed"
 msgstr ""
 
-#: src/window.cr:839
+#: src/window.cr:901
 msgid "Base clock"
 msgstr ""
 
-#: src/window.cr:840
+#: src/window.cr:902
 msgid "Minimum clock"
 msgstr ""
 
-#: src/window.cr:841 src/window.cr:860
+#: src/window.cr:903 src/window.cr:922
 msgid "Maximum clock"
 msgstr ""
 
-#: src/window.cr:842
+#: src/window.cr:904
 msgid "Current clock range"
 msgstr ""
 
-#: src/window.cr:844
+#: src/window.cr:906
 msgid "Clock control"
 msgstr ""
 
-#: src/window.cr:845
+#: src/window.cr:907
 msgid "Available frequency steps"
 msgstr ""
 
-#: src/window.cr:846
+#: src/window.cr:908
 msgid "Frequency driver"
 msgstr ""
 
-#: src/window.cr:847
+#: src/window.cr:909
 msgid "Governor"
 msgstr ""
 
-#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
+#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
 msgid "Yes"
 msgstr ""
 
-#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
+#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
 msgid "No"
 msgstr ""
 
-#: src/window.cr:850
+#: src/window.cr:912
 msgid "Boost enabled"
 msgstr ""
 
-#: src/window.cr:852
+#: src/window.cr:914
 msgid "Additional processor information"
 msgstr ""
 
-#: src/window.cr:854 src/window.cr:882
+#: src/window.cr:916 src/window.cr:944
 msgid "%{section} · Socket %{number}"
 msgstr ""
 
-#: src/window.cr:857 src/window.cr:1087
+#: src/window.cr:919 src/window.cr:1149
 msgid "Voltage"
 msgstr ""
 
-#: src/window.cr:858
+#: src/window.cr:920
 msgid "External clock"
 msgstr ""
 
-#: src/window.cr:859
+#: src/window.cr:921
 msgid "Configured clock"
 msgstr ""
 
-#: src/window.cr:862
+#: src/window.cr:924
 msgid "Caches"
 msgstr ""
 
-#: src/window.cr:863
+#: src/window.cr:925
 msgid "Cache information"
 msgstr ""
 
-#: src/window.cr:866
+#: src/window.cr:928
 msgid "Data"
 msgstr ""
 
-#: src/window.cr:867
+#: src/window.cr:929
 msgid "Instructions"
 msgstr ""
 
-#: src/window.cr:868
+#: src/window.cr:930
 msgid "Data and instructions"
 msgstr ""
 
-#: src/window.cr:871
+#: src/window.cr:933
 msgid "L%{level} cache (%{type})"
 msgstr ""
 
-#: src/window.cr:873
+#: src/window.cr:935
 msgid "%{count} × %{size} · %{total} total"
 msgstr ""
 
-#: src/window.cr:875
+#: src/window.cr:937
 msgid "%{size} cache lines"
 msgstr ""
 
-#: src/window.cr:876
+#: src/window.cr:938
 msgid "%{ways}-way associative"
 msgstr ""
 
-#: src/window.cr:880
+#: src/window.cr:942
 msgid "Processor features"
 msgstr ""
 
-#: src/window.cr:885
+#: src/window.cr:947
 msgid "Processor Features"
 msgstr ""
 
-#: src/window.cr:886
+#: src/window.cr:948
 msgid "Characteristics"
 msgstr ""
 
-#: src/window.cr:908 src/window.cr:964
+#: src/window.cr:970 src/window.cr:1026
 msgid "Revision"
 msgstr ""
 
-#: src/window.cr:909
+#: src/window.cr:971
 msgid "Firmware"
 msgstr ""
 
-#: src/window.cr:910
+#: src/window.cr:972
 msgid "BIOS vendor"
 msgstr ""
 
-#: src/window.cr:911
+#: src/window.cr:973
 msgid "BIOS version"
 msgstr ""
 
-#: src/window.cr:912
+#: src/window.cr:974
 msgid "BIOS date"
 msgstr ""
 
-#: src/window.cr:913
+#: src/window.cr:975
 msgid "Boot and security"
 msgstr ""
 
-#: src/window.cr:916
+#: src/window.cr:978
 msgid "Legacy BIOS"
 msgstr ""
 
-#: src/window.cr:919
+#: src/window.cr:981
 msgid "Boot mode"
 msgstr ""
 
-#: src/window.cr:920
+#: src/window.cr:982
 msgid "Secure Boot"
 msgstr ""
 
-#: src/window.cr:924
+#: src/window.cr:986
 msgid "Not detected"
 msgstr ""
 
-#: src/window.cr:926
+#: src/window.cr:988
 msgid "Detected"
 msgstr ""
 
-#: src/window.cr:930
+#: src/window.cr:992
 msgid "TPM"
 msgstr ""
 
-#: src/window.cr:936
+#: src/window.cr:998
 msgid "Display controller"
 msgstr ""
 
-#: src/window.cr:948
+#: src/window.cr:1010
 msgid "GPU model"
 msgstr ""
 
-#: src/window.cr:949
+#: src/window.cr:1011
 msgid "GPU manufacturer"
 msgstr ""
 
-#: src/window.cr:950
+#: src/window.cr:1012
 msgid "Card manufacturer"
 msgstr ""
 
-#: src/window.cr:951
+#: src/window.cr:1013
 msgid "Board model"
 msgstr ""
 
-#: src/window.cr:952
+#: src/window.cr:1014
 msgid "Model group"
 msgstr ""
 
-#: src/window.cr:959
+#: src/window.cr:1021
 msgid "Connected monitors"
 msgstr ""
 
-#: src/window.cr:961
+#: src/window.cr:1023
 msgid "PCI and driver"
 msgstr ""
 
-#: src/window.cr:962
+#: src/window.cr:1024
 msgid "PCI ID"
 msgstr ""
 
-#: src/window.cr:963
+#: src/window.cr:1025
 msgid "Subsystem ID"
 msgstr ""
 
-#: src/window.cr:965
+#: src/window.cr:1027
 msgid "PCI address"
 msgstr ""
 
-#: src/window.cr:966 src/window.cr:1363 src/window.cr:1399
+#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
 msgid "Kernel driver"
 msgstr ""
 
-#: src/window.cr:967
+#: src/window.cr:1029
 msgid "Current PCIe link"
 msgstr ""
 
-#: src/window.cr:967 src/window.cr:968 src/window.cr:969 src/window.cr:972
-#: src/window.cr:975 src/window.cr:977 src/window.cr:980 src/window.cr:982
-#: src/window.cr:983 src/window.cr:984 src/window.cr:985 src/window.cr:987
-#: src/window.cr:988 src/window.cr:989 src/window.cr:991 src/window.cr:997
-#: src/window.cr:1000 src/window.cr:1041 src/window.cr:1043 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1086 src/window.cr:1117 src/window.cr:1132
-#: src/window.cr:1133 src/window.cr:1134 src/window.cr:1135 src/window.cr:1139
-#: src/window.cr:1142 src/window.cr:1143 src/window.cr:1144 src/window.cr:1145
-#: src/window.cr:1151 src/window.cr:1184 src/window.cr:1185 src/window.cr:1207
-#: src/window.cr:1208 src/window.cr:1209 src/window.cr:1267 src/window.cr:1279
-#: src/window.cr:1286 src/window.cr:1293 src/window.cr:1403
+#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
+#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
+#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
+#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
+#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
+#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
+#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
+#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
+#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
+#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
+#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
 msgid "Not reported"
 msgstr ""
 
-#: src/window.cr:969
+#: src/window.cr:1031
 msgid "Maximum PCIe link"
 msgstr ""
 
-#: src/window.cr:970
+#: src/window.cr:1032
 msgid "Memory and clocks"
 msgstr ""
 
-#: src/window.cr:971
+#: src/window.cr:1033
 msgid "Dedicated video memory"
 msgstr ""
 
-#: src/window.cr:972
+#: src/window.cr:1034
 msgid "Current GPU clock"
 msgstr ""
 
-#: src/window.cr:977
+#: src/window.cr:1039
 msgid "Current video memory clock"
 msgstr ""
 
-#: src/window.cr:982
+#: src/window.cr:1044
 msgid "GPU utilization"
 msgstr ""
 
-#: src/window.cr:984
+#: src/window.cr:1046
 msgid "GPU power"
 msgstr ""
 
-#: src/window.cr:986
+#: src/window.cr:1048
 msgid "Graphics APIs"
 msgstr ""
 
-#: src/window.cr:987
+#: src/window.cr:1049
 msgid "OpenGL"
 msgstr ""
 
-#: src/window.cr:988
+#: src/window.cr:1050
 msgid "GLSL"
 msgstr ""
 
-#: src/window.cr:989
+#: src/window.cr:1051
 msgid "OpenGL ES"
 msgstr ""
 
-#: src/window.cr:990
+#: src/window.cr:1052
 msgid "OpenGL renderer"
 msgstr ""
 
-#: src/window.cr:991
+#: src/window.cr:1053
 msgid "Vulkan"
 msgstr ""
 
-#: src/window.cr:992
+#: src/window.cr:1054
 msgid "Vulkan driver"
 msgstr ""
 
-#: src/window.cr:994
+#: src/window.cr:1056
 msgid "Discrete GPU"
 msgstr ""
 
-#: src/window.cr:995
+#: src/window.cr:1057
 msgid "Integrated GPU"
 msgstr ""
 
-#: src/window.cr:996
+#: src/window.cr:1058
 msgid "Virtual GPU"
 msgstr ""
 
-#: src/window.cr:999
+#: src/window.cr:1061
 msgid "Vulkan device type"
 msgstr ""
 
-#: src/window.cr:1000
+#: src/window.cr:1062
 msgid "Vulkan driver version"
 msgstr ""
 
-#: src/window.cr:1007
+#: src/window.cr:1069
 msgid "Open Disk View"
 msgstr ""
 
-#: src/window.cr:1034
+#: src/window.cr:1096
 msgid "Capacity"
 msgstr ""
 
-#: src/window.cr:1035 src/window.cr:1301 src/window.cr:1334
+#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
 msgid "Type"
 msgstr ""
 
-#: src/window.cr:1037 src/window.cr:1181 src/window.cr:1335
+#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
 msgid "Connection"
 msgstr ""
 
-#: src/window.cr:1038 src/window.cr:1300
+#: src/window.cr:1100 src/window.cr:1362
 msgid "Device"
 msgstr ""
 
-#: src/window.cr:1039
+#: src/window.cr:1101
 msgid "Removable"
 msgstr ""
 
-#: src/window.cr:1041
+#: src/window.cr:1103
 msgid "Warning"
 msgstr ""
 
-#: src/window.cr:1041
+#: src/window.cr:1103
 msgid "OK"
 msgstr ""
 
-#: src/window.cr:1042
+#: src/window.cr:1104
 msgid "Status (SMART)"
 msgstr ""
 
-#: src/window.cr:1043
+#: src/window.cr:1105
 msgid "Temperature"
 msgstr ""
 
-#: src/window.cr:1044
+#: src/window.cr:1106
 msgid "Power-on hours"
 msgstr ""
 
-#: src/window.cr:1045
+#: src/window.cr:1107
 msgid "Last updated"
 msgstr ""
 
-#: src/window.cr:1053
+#: src/window.cr:1115
 msgid "Installed RAM"
 msgstr ""
 
-#: src/window.cr:1054
+#: src/window.cr:1116
 msgid "Usable RAM"
 msgstr ""
 
-#: src/window.cr:1055
+#: src/window.cr:1117
 msgid "Available RAM"
 msgstr ""
 
-#: src/window.cr:1057
+#: src/window.cr:1119
 msgid "Swap"
 msgstr ""
 
-#: src/window.cr:1061
+#: src/window.cr:1123
 msgid "Module %{number}"
 msgstr ""
 
-#: src/window.cr:1086
+#: src/window.cr:1148
 msgid "Timings (CL–tRCD–tRP–tRAS)"
 msgstr ""
 
-#: src/window.cr:1088
+#: src/window.cr:1150
 msgid "Minimum voltage"
 msgstr ""
 
-#: src/window.cr:1089
+#: src/window.cr:1151
 msgid "Maximum voltage"
 msgstr ""
 
-#: src/window.cr:1095
+#: src/window.cr:1157
 msgid "Open system settings"
 msgstr ""
 
-#: src/window.cr:1101
+#: src/window.cr:1163
 msgid "Hostname"
 msgstr ""
 
-#: src/window.cr:1104
+#: src/window.cr:1166
 msgid "Runtime environment"
 msgstr ""
 
-#: src/window.cr:1105
+#: src/window.cr:1167
 msgid "Session type"
 msgstr ""
 
-#: src/window.cr:1106
+#: src/window.cr:1168
 msgid "System architecture"
 msgstr ""
 
-#: src/window.cr:1107
+#: src/window.cr:1169
 msgid "Virtual machine"
 msgstr ""
 
-#: src/window.cr:1108
+#: src/window.cr:1170
 msgid "Virtualization"
 msgstr ""
 
-#: src/window.cr:1109
+#: src/window.cr:1171
 msgid "Container"
 msgstr ""
 
-#: src/window.cr:1110
+#: src/window.cr:1172
 msgid "Application format"
 msgstr ""
 
-#: src/window.cr:1114
+#: src/window.cr:1176
 msgid "Open power settings"
 msgstr ""
 
-#: src/window.cr:1117
+#: src/window.cr:1179
 msgid "Power information"
 msgstr ""
 
-#: src/window.cr:1122
+#: src/window.cr:1184
 msgid "Power adapter"
 msgstr ""
 
-#: src/window.cr:1123 src/window.cr:1411 src/window.cr:1462
+#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
 msgid "Connected"
 msgstr ""
 
-#: src/window.cr:1127
+#: src/window.cr:1189
 msgid "Battery"
 msgstr ""
 
-#: src/window.cr:1130 src/window.cr:1354
+#: src/window.cr:1192 src/window.cr:1416
 msgid "Status"
 msgstr ""
 
-#: src/window.cr:1132
+#: src/window.cr:1194
 msgid "Charge"
 msgstr ""
 
-#: src/window.cr:1134
+#: src/window.cr:1196
 msgid "Full charge capacity"
 msgstr ""
 
-#: src/window.cr:1135
+#: src/window.cr:1197
 msgid "Design capacity"
 msgstr ""
 
-#: src/window.cr:1141
+#: src/window.cr:1203
 msgid "Battery health"
 msgstr ""
 
-#: src/window.cr:1142
+#: src/window.cr:1204
 msgid "Charge cycles"
 msgstr ""
 
-#: src/window.cr:1143
+#: src/window.cr:1205
 msgid "Battery power"
 msgstr ""
 
-#: src/window.cr:1145 src/window.cr:1151
+#: src/window.cr:1207 src/window.cr:1213
 msgid "0 min"
 msgstr ""
 
-#: src/window.cr:1146 src/window.cr:1150
+#: src/window.cr:1208 src/window.cr:1212
 msgid "Estimated time to full"
 msgstr ""
 
-#: src/window.cr:1146 src/window.cr:1150
+#: src/window.cr:1208 src/window.cr:1212
 msgid "Estimated time remaining"
 msgstr ""
 
-#: src/window.cr:1159
+#: src/window.cr:1221
 msgid "Charging"
 msgstr ""
 
-#: src/window.cr:1160
+#: src/window.cr:1222
 msgid "Discharging"
 msgstr ""
 
-#: src/window.cr:1161
+#: src/window.cr:1223
 msgid "Fully charged"
 msgstr ""
 
-#: src/window.cr:1162
+#: src/window.cr:1224
 msgid "Not charging"
 msgstr ""
 
-#: src/window.cr:1168
+#: src/window.cr:1230
 msgid "Open display settings"
 msgstr ""
 
-#: src/window.cr:1169
+#: src/window.cr:1231
 msgid "Monitor"
 msgstr ""
 
-#: src/window.cr:1180 src/window.cr:1338
+#: src/window.cr:1242 src/window.cr:1400
 msgid "Product ID"
 msgstr ""
 
-#: src/window.cr:1182 src/window.cr:1434
+#: src/window.cr:1244 src/window.cr:1496
 msgid "Active"
 msgstr ""
 
-#: src/window.cr:1184
+#: src/window.cr:1246
 msgid "Current resolution"
 msgstr ""
 
-#: src/window.cr:1185
+#: src/window.cr:1247
 msgid "Current refresh rate"
 msgstr ""
 
-#: src/window.cr:1186
+#: src/window.cr:1248
 msgid "Preferred resolution"
 msgstr ""
 
-#: src/window.cr:1187
+#: src/window.cr:1249
 msgid "Preferred refresh rate"
 msgstr ""
 
-#: src/window.cr:1190
+#: src/window.cr:1252
 msgid "Display size"
 msgstr ""
 
-#: src/window.cr:1192
+#: src/window.cr:1254
 msgid "Diagonal"
 msgstr ""
 
-#: src/window.cr:1194
+#: src/window.cr:1256
 msgid "Supported resolutions"
 msgstr ""
 
-#: src/window.cr:1199
+#: src/window.cr:1261
 msgid "Monitor %{number}"
 msgstr ""
 
-#: src/window.cr:1200
+#: src/window.cr:1262
 msgid "Primary"
 msgstr ""
 
-#: src/window.cr:1205
+#: src/window.cr:1267
 msgid "Open sound settings"
 msgstr ""
 
-#: src/window.cr:1206
+#: src/window.cr:1268
 msgid "Audio session"
 msgstr ""
 
-#: src/window.cr:1207
+#: src/window.cr:1269
 msgid "Audio server"
 msgstr ""
 
-#: src/window.cr:1208
+#: src/window.cr:1270
 msgid "Default output"
 msgstr ""
 
-#: src/window.cr:1209
+#: src/window.cr:1271
 msgid "Default input"
 msgstr ""
 
-#: src/window.cr:1210
+#: src/window.cr:1272
 msgid "Audio device"
 msgstr ""
 
-#: src/window.cr:1219 src/window.cr:1299 src/window.cr:1397
+#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
 msgid "Name"
 msgstr ""
 
-#: src/window.cr:1220
+#: src/window.cr:1282
 msgid "Device ID"
 msgstr ""
 
-#: src/window.cr:1222
+#: src/window.cr:1284
 msgid "Driver"
 msgstr ""
 
-#: src/window.cr:1223
+#: src/window.cr:1285
 msgid "Codecs"
 msgstr ""
 
-#: src/window.cr:1267
+#: src/window.cr:1329
 msgid "Sensor readings"
 msgstr ""
 
-#: src/window.cr:1276
+#: src/window.cr:1338
 msgid "Temperature %{number}"
 msgstr ""
 
-#: src/window.cr:1276
+#: src/window.cr:1338
 msgid "Fan %{number}"
 msgstr ""
 
-#: src/window.cr:1293
+#: src/window.cr:1355
 msgid "Video devices"
 msgstr ""
 
-#: src/window.cr:1301
+#: src/window.cr:1363
 msgid "Video capture"
 msgstr ""
 
-#: src/window.cr:1307 src/window.cr:1332
+#: src/window.cr:1369 src/window.cr:1394
 msgid "Input device"
 msgstr ""
 
-#: src/window.cr:1318
+#: src/window.cr:1380
 msgid "Open keyboard settings"
 msgstr ""
 
-#: src/window.cr:1320
+#: src/window.cr:1382
 msgid "Open mouse and touchpad settings"
 msgstr ""
 
-#: src/window.cr:1326
+#: src/window.cr:1388
 msgid "Keyboard"
 msgstr ""
 
-#: src/window.cr:1327
+#: src/window.cr:1389
 msgid "Mouse"
 msgstr ""
 
-#: src/window.cr:1328
+#: src/window.cr:1390
 msgid "Gamepad / Joystick"
 msgstr ""
 
-#: src/window.cr:1329
+#: src/window.cr:1391
 msgid "Touchpad"
 msgstr ""
 
-#: src/window.cr:1330
+#: src/window.cr:1392
 msgid "Touchscreen"
 msgstr ""
 
-#: src/window.cr:1331
+#: src/window.cr:1393
 msgid "Graphics tablet"
 msgstr ""
 
-#: src/window.cr:1337
+#: src/window.cr:1399
 msgid "Vendor ID"
 msgstr ""
 
-#: src/window.cr:1343
+#: src/window.cr:1405
 msgid "Open network settings"
 msgstr ""
 
-#: src/window.cr:1345
+#: src/window.cr:1407
 msgid "Network adapters"
 msgstr ""
 
-#: src/window.cr:1353
+#: src/window.cr:1415
 msgid "Interface"
 msgstr ""
 
-#: src/window.cr:1355
+#: src/window.cr:1417
 msgid "Connection profile"
 msgstr ""
 
-#: src/window.cr:1356 src/window.cr:1403
+#: src/window.cr:1418 src/window.cr:1465
 msgid "Link speed"
 msgstr ""
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Duplex"
 msgstr ""
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Full duplex"
 msgstr ""
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Half duplex"
 msgstr ""
 
-#: src/window.cr:1360 src/window.cr:1398 src/window.cr:1410
+#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
 msgid "MAC address"
 msgstr ""
 
-#: src/window.cr:1361
+#: src/window.cr:1423
 msgid "Permanent MAC address"
 msgstr ""
 
-#: src/window.cr:1362
+#: src/window.cr:1424
 msgid "MTU"
 msgstr ""
 
-#: src/window.cr:1365
+#: src/window.cr:1427
 msgid "SSID"
 msgstr ""
 
-#: src/window.cr:1366
+#: src/window.cr:1428
 msgid "Access point (BSSID)"
 msgstr ""
 
-#: src/window.cr:1367 src/window.cr:1413
+#: src/window.cr:1429 src/window.cr:1475
 msgid "Signal strength"
 msgstr ""
 
-#: src/window.cr:1368
+#: src/window.cr:1430
 msgid "Frequency"
 msgstr ""
 
-#: src/window.cr:1369
+#: src/window.cr:1431
 msgid "Security"
 msgstr ""
 
-#: src/window.cr:1369
+#: src/window.cr:1431
 msgid "Open network"
 msgstr ""
 
-#: src/window.cr:1378
+#: src/window.cr:1440
 msgid "Open printer settings"
 msgstr ""
 
-#: src/window.cr:1383
+#: src/window.cr:1445
 msgid "Printer"
 msgstr ""
 
-#: src/window.cr:1388
+#: src/window.cr:1450
 msgid "Open Bluetooth settings"
 msgstr ""
 
-#: src/window.cr:1390
+#: src/window.cr:1452
 msgid "Bluetooth adapters"
 msgstr ""
 
-#: src/window.cr:1401
+#: src/window.cr:1463
 msgid "Enabled"
 msgstr ""
 
-#: src/window.cr:1402
+#: src/window.cr:1464
 msgid "Bluetooth version"
 msgstr ""
 
-#: src/window.cr:1404
+#: src/window.cr:1466
 msgid "Discoverable"
 msgstr ""
 
-#: src/window.cr:1405
+#: src/window.cr:1467
 msgid "Pairable"
 msgstr ""
 
-#: src/window.cr:1406
+#: src/window.cr:1468
 msgid "Connected devices"
 msgstr ""
 
-#: src/window.cr:1412
+#: src/window.cr:1474
 msgid "Paired"
 msgstr ""
 
-#: src/window.cr:1421
+#: src/window.cr:1483
 msgid "IP addresses"
 msgstr ""
 
-#: src/window.cr:1422
+#: src/window.cr:1484
 msgid "Address configuration"
 msgstr ""
 
-#: src/window.cr:1423 src/window.cr:1477
+#: src/window.cr:1485 src/window.cr:1539
 msgid "DHCP"
 msgstr ""
 
-#: src/window.cr:1424
+#: src/window.cr:1486
 msgid "Gateway"
 msgstr ""
 
-#: src/window.cr:1425
+#: src/window.cr:1487
 msgid "DNS servers"
 msgstr ""
 
-#: src/window.cr:1426
+#: src/window.cr:1488
 msgid "Search domains"
 msgstr ""
 
-#: src/window.cr:1434
+#: src/window.cr:1496
 msgid "Inactive"
 msgstr ""
 
-#: src/window.cr:1444
+#: src/window.cr:1506
 msgid "%{days} d %{hours} h %{minutes} min"
 msgstr ""
 
-#: src/window.cr:1446
+#: src/window.cr:1508
 msgid "%{hours} h %{minutes} min"
 msgstr ""
 
-#: src/window.cr:1448
+#: src/window.cr:1510
 msgid "%{minutes} min"
 msgstr ""
 
-#: src/window.cr:1454
+#: src/window.cr:1516
 msgid "Wi-Fi"
 msgstr ""
 
-#: src/window.cr:1455
+#: src/window.cr:1517
 msgid "Bluetooth PAN"
 msgstr ""
 
-#: src/window.cr:1456
+#: src/window.cr:1518
 msgid "Ethernet (LAN)"
 msgstr ""
 
-#: src/window.cr:1463
+#: src/window.cr:1525
 msgid "Disconnected"
 msgstr ""
 
-#: src/window.cr:1464
+#: src/window.cr:1526
 msgid "Connecting"
 msgstr ""
 
-#: src/window.cr:1465
+#: src/window.cr:1527
 msgid "Disconnecting"
 msgstr ""
 
-#: src/window.cr:1466
+#: src/window.cr:1528
 msgid "Unavailable"
 msgstr ""
 
-#: src/window.cr:1467
+#: src/window.cr:1529
 msgid "Unmanaged"
 msgstr ""
 
-#: src/window.cr:1468
+#: src/window.cr:1530
 msgid "Connection failed"
 msgstr ""
 
-#: src/window.cr:1475
+#: src/window.cr:1537
 msgid "Automatic"
 msgstr ""
 
-#: src/window.cr:1476
+#: src/window.cr:1538
 msgid "Manual"
 msgstr ""
 
-#: src/window.cr:1478
+#: src/window.cr:1540
 msgid "Link-local"
 msgstr ""
 
-#: src/window.cr:1479
+#: src/window.cr:1541
 msgid "Shared"
 msgstr ""
 
-#: src/window.cr:1480
+#: src/window.cr:1542
 msgid "Disabled"
 msgstr ""
 
-#: src/window.cr:1481
+#: src/window.cr:1543
 msgid "Ignored"
+msgstr ""
+
+#: src/window.cr:1590
+msgid "Could not open %{app}."
+msgstr ""
+
+#: src/window.cr:1601 src/window.cr:1609
+msgid "Checking for updates…"
+msgstr ""
+
+#: src/window.cr:1633
+msgid "Version %{version} is available"
+msgstr ""
+
+#: src/window.cr:1634
+msgid "Update…"
+msgstr ""
+
+#: src/window.cr:1642
+msgid "System View is up to date (%{version})."
+msgstr ""
+
+#: src/window.cr:1647
+msgid "Could not check for updates: %{reason}"
+msgstr ""
+
+#: src/window.cr:1662
+msgid "Update Available"
+msgstr ""
+
+#: src/window.cr:1678
+msgid "New Version"
+msgstr ""
+
+#: src/window.cr:1684
+msgid "Package"
+msgstr ""
+
+#: src/window.cr:1691
+msgid "What's New"
+msgstr ""
+
+#: src/window.cr:1747 src/window.cr:1836
+msgid "Later"
+msgstr ""
+
+#: src/window.cr:1751
+msgid "Download & Install"
+msgstr ""
+
+#: src/window.cr:1756
+msgid "Restart Now"
+msgstr ""
+
+#: src/window.cr:1765
+msgid "Cancelling update…"
+msgstr ""
+
+#: src/window.cr:1787 src/window.cr:1820
+msgid "Downloading update…"
+msgstr ""
+
+#: src/window.cr:1789
+msgid "Cancel"
+msgstr ""
+
+#: src/window.cr:1821
+msgid "Verifying SHA-256 checksum…"
+msgstr ""
+
+#: src/window.cr:1822
+msgid "Installing update…"
+msgstr ""
+
+#: src/window.cr:1845
+msgid "Update installed. Restart System View to use version %{version}."
+msgstr ""
+
+#: src/window.cr:1854
+msgid "Update failed."
+msgstr ""
+
+#: src/window.cr:1870
+msgid "In-app updates are only available for the AppImage package."
+msgstr ""
+
+#: src/window.cr:1880
+msgid "Open Release Page"
+msgstr ""
+
+#: src/window.cr:1905
+msgid "Could not open release page."
 msgstr ""

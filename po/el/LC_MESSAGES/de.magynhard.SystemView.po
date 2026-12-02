@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-01 20:05+0100\n"
+"POT-Creation-Date: 2026-12-02 16:00+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,216 +17,220 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:87
+#: src/window.cr:129
 msgid "Copy system information"
 msgstr "Αντιγραφή πληροφοριών συστήματος"
 
-#: src/window.cr:90
+#: src/window.cr:132
 msgid "Copy summary"
 msgstr "Αντιγραφή σύνοψης"
 
-#: src/window.cr:91
+#: src/window.cr:133
 msgid "Copy all information"
 msgstr "Αντιγραφή όλων των πληροφοριών"
 
-#: src/window.cr:95
+#: src/window.cr:137
 msgid "Main menu"
 msgstr "Κύριο μενού"
 
-#: src/window.cr:98
+#: src/window.cr:141
+msgid "Check for Updates"
+msgstr "Έλεγχος για ενημερώσεις"
+
+#: src/window.cr:143
 msgid "About System View"
 msgstr "Σχετικά με το System View"
 
-#: src/window.cr:99 src/window.cr:624
+#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
 msgid "Close"
 msgstr "Κλείσιμο"
 
-#: src/window.cr:104
+#: src/window.cr:149
 msgid "Refresh view"
 msgstr "Ανανέωση προβολής"
 
-#: src/window.cr:131
+#: src/window.cr:176
 msgid "Some hardware details are locked"
 msgstr "Ορισμένες λεπτομέρειες υλικού είναι κλειδωμένες"
 
-#: src/window.cr:134
+#: src/window.cr:179
 msgid "Some features need additional software"
 msgstr "Ορισμένες λειτουργίες απαιτούν πρόσθετο λογισμικό"
 
-#: src/window.cr:135
+#: src/window.cr:180
 msgid "More information"
 msgstr "Περισσότερες πληροφορίες"
 
-#: src/window.cr:179
+#: src/window.cr:238
 msgid "Toggle sidebar"
 msgstr "Εναλλαγή πλευρικής στήλης"
 
-#: src/window.cr:187
+#: src/window.cr:246
 msgid "Back"
 msgstr "Πίσω"
 
-#: src/window.cr:192
+#: src/window.cr:251
 msgid "Forward"
 msgstr "Εμπρός"
 
-#: src/window.cr:215
+#: src/window.cr:274
 msgid "Your system and hardware at a glance."
 msgstr "Το σύστημα και το υλικό σας με μια ματιά."
 
-#: src/window.cr:249
+#: src/window.cr:311
 msgid "Hardware"
 msgstr "Υλικό"
 
-#: src/window.cr:250
+#: src/window.cr:312
 msgid "Peripherals"
 msgstr "Περιφερειακά"
 
-#: src/window.cr:251 src/window.cr:796 src/window.cr:1097
+#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
 msgid "System"
 msgstr "Σύστημα"
 
-#: src/window.cr:268
+#: src/window.cr:330
 msgid "Summary"
 msgstr "Σύνοψη"
 
-#: src/window.cr:269 src/window.cr:769 src/window.cr:805
+#: src/window.cr:331 src/window.cr:831 src/window.cr:867
 msgid "Processor"
 msgstr "Επεξεργαστής"
 
-#: src/window.cr:270 src/window.cr:770 src/window.cr:902
+#: src/window.cr:332 src/window.cr:832 src/window.cr:964
 msgid "Mainboard"
 msgstr "Μητρική πλακέτα"
 
-#: src/window.cr:271 src/window.cr:774 src/window.cr:1050 src/window.cr:1052
+#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
 msgid "Memory"
 msgstr "Μνήμη"
 
-#: src/window.cr:272 src/window.cr:780 src/window.cr:934 src/window.cr:936
+#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
 msgid "Graphics"
 msgstr "Γραφικά"
 
-#: src/window.cr:273 src/window.cr:1205 src/window.cr:1210
+#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
 msgid "Audio"
 msgstr "Ήχος"
 
-#: src/window.cr:274 src/window.cr:1019 src/window.cr:1021
+#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
 msgid "Drives"
 msgstr "Μονάδες δίσκων"
 
-#: src/window.cr:275 src/window.cr:786 src/window.cr:1168 src/window.cr:1169
+#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
 msgid "Monitors"
 msgstr "Οθόνες"
 
-#: src/window.cr:276 src/window.cr:1291
+#: src/window.cr:338 src/window.cr:1353
 msgid "Cameras"
 msgstr "Κάμερες"
 
-#: src/window.cr:277 src/window.cr:1306 src/window.cr:1307
+#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
 msgid "Input Devices"
 msgstr "Συσκευές εισόδου"
 
-#: src/window.cr:278 src/window.cr:1378 src/window.cr:1381
+#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
 msgid "Printers"
 msgstr "Εκτυπωτές"
 
-#: src/window.cr:279 src/window.cr:797 src/window.cr:1095 src/window.cr:1098
+#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
 msgid "Operating System"
 msgstr "Λειτουργικό σύστημα"
 
-#: src/window.cr:280 src/window.cr:795 src/window.cr:1343 src/window.cr:1345
+#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
 msgid "Network"
 msgstr "Δίκτυο"
 
-#: src/window.cr:281 src/window.cr:793 src/window.cr:1388 src/window.cr:1390
+#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:282 src/window.cr:1114 src/window.cr:1117
+#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
 msgid "Power"
 msgstr "Ισχύς"
 
-#: src/window.cr:283 src/window.cr:1265 src/window.cr:1267
+#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
 msgid "Sensors"
 msgstr "Αισθητήρες"
 
-#: src/window.cr:372
+#: src/window.cr:434
 msgid "Could not read system information"
 msgstr "Δεν ήταν δυνατή η ανάγνωση των πληροφοριών συστήματος"
 
-#: src/window.cr:373 src/window.cr:687 src/window.cr:707 src/window.cr:744
-#: src/window.cr:748 src/window.cr:778 src/window.cr:784 src/window.cr:849
-#: src/window.cr:891 src/window.cr:917 src/window.cr:922 src/window.cr:1163
-#: src/window.cr:1381 src/window.cr:1419 src/window.cr:1430 src/window.cr:1434
-#: src/window.cr:1438 src/window.cr:1469 src/window.cr:1482 src/window.cr:1487
+#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
+#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
+#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
+#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
+#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
 msgid "Unknown"
 msgstr "Άγνωστο"
 
-#: src/window.cr:446
+#: src/window.cr:508
 msgid "Authentication cancelled."
 msgstr "Η πιστοποίηση ακυρώθηκε."
 
-#: src/window.cr:446 src/window.cr:454
+#: src/window.cr:508 src/window.cr:516
 msgid "Hardware details could not be unlocked."
 msgstr "Δεν ήταν δυνατό το ξεκλείδωμα των λεπτομερειών υλικού."
 
-#: src/window.cr:478
+#: src/window.cr:540
 msgid "Unlocking…"
 msgstr "Ξεκλείδωμα…"
 
-#: src/window.cr:478
+#: src/window.cr:540
 msgid "Unlock…"
 msgstr "Ξεκλείδωμα…"
 
-#: src/window.cr:512
+#: src/window.cr:574
 msgid "Reading system information…"
 msgstr "Ανάγνωση πληροφοριών συστήματος…"
 
-#: src/window.cr:551
+#: src/window.cr:613
 msgid "OpenGL information"
 msgstr "Πληροφορίες OpenGL"
 
-#: src/window.cr:552
+#: src/window.cr:614
 msgid "Vulkan information"
 msgstr "Πληροφορίες Vulkan"
 
-#: src/window.cr:553
+#: src/window.cr:615
 msgid "Audio server and default devices"
 msgstr "Διακομιστής ήχου και προεπιλεγμένες συσκευές"
 
-#: src/window.cr:554
+#: src/window.cr:616
 msgid "Bounded background queries"
 msgstr "Περιορισμένα ερωτήματα παρασκηνίου"
 
-#: src/window.cr:555
+#: src/window.cr:617
 msgid "Additional processor and memory details"
 msgstr "Πρόσθετες λεπτομέρειες επεξεργαστή και μνήμης"
 
-#: src/window.cr:556
+#: src/window.cr:618
 msgid "Printer information"
 msgstr "Πληροφορίες εκτυπωτή"
 
-#: src/window.cr:561
+#: src/window.cr:623
 msgid "Optional software"
 msgstr "Προαιρετικό λογισμικό"
 
-#: src/window.cr:569
+#: src/window.cr:631
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "Το Flatpak μπορεί να χρησιμοποιήσει μόνο λογισμικό που είναι διαθέσιμο μέσα "
 "στο περιβάλλον απομόνωσής του."
 
-#: src/window.cr:575
+#: src/window.cr:637
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Προσθέστε αυτά τα πακέτα στο environment.systemPackages στη διαμόρφωση του "
 "NixOS:"
 
-#: src/window.cr:586
+#: src/window.cr:648
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Εφαρμόστε τη διαμόρφωση με sudo nixos-rebuild switch."
 
-#: src/window.cr:593
+#: src/window.cr:655
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -234,965 +238,1061 @@ msgstr ""
 "Ενεργοποιήστε το security.polkit.enable και έναν γραφικό πράκτορα "
 "πιστοποίησης για πρόσθετες λεπτομέρειες υλικού."
 
-#: src/window.cr:600
+#: src/window.cr:662
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "Η βιβλιοθήκη CUPS πρέπει να είναι διαθέσιμη στην εφαρμογή και κατά την "
 "εκτέλεση."
 
-#: src/window.cr:606
+#: src/window.cr:668
 msgid "Install using your package manager:"
 msgstr "Εγκαταστήστε χρησιμοποιώντας τον διαχειριστή πακέτων:"
 
-#: src/window.cr:618
+#: src/window.cr:680
 msgid "Install the missing software using your package manager."
 msgstr ""
 "Εγκαταστήστε το λογισμικό που λείπει χρησιμοποιώντας τον διαχειριστή πακέτων."
 
-#: src/window.cr:766
+#: src/window.cr:828
 msgid "Hardware summary"
 msgstr "Σύνοψη υλικού"
 
-#: src/window.cr:768
+#: src/window.cr:830
 msgid "%{cores} cores · %{threads} threads"
 msgstr "%{cores} πυρήνες · %{threads} νήματα"
 
-#: src/window.cr:782 src/window.cr:1021
+#: src/window.cr:844 src/window.cr:1083
 msgid "Storage"
 msgstr "Αποθήκευση"
 
-#: src/window.cr:795 src/window.cr:1057 src/window.cr:1345 src/window.cr:1381
-#: src/window.cr:1390 src/window.cr:1419
+#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
+#: src/window.cr:1452 src/window.cr:1481
 msgid "None"
 msgstr "Κανένα"
 
-#: src/window.cr:798 src/window.cr:1099
+#: src/window.cr:860 src/window.cr:1161
 msgid "Kernel"
 msgstr "Πυρήνας"
 
-#: src/window.cr:799 src/window.cr:1100
+#: src/window.cr:861 src/window.cr:1162
 msgid "Desktop Environment"
 msgstr "Περιβάλλον επιφάνειας εργασίας"
 
-#: src/window.cr:800 src/window.cr:1102
+#: src/window.cr:862 src/window.cr:1164
 msgid "Uptime"
 msgstr "Χρόνος λειτουργίας"
 
-#: src/window.cr:808 src/window.cr:905 src/window.cr:947
+#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
 msgid "Identification"
 msgstr "Ταυτοποίηση"
 
-#: src/window.cr:810 src/window.cr:907 src/window.cr:1031 src/window.cr:1085
-#: src/window.cr:1129 src/window.cr:1179 src/window.cr:1352
+#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
+#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
 msgid "Model"
 msgstr "Μοντέλο"
 
-#: src/window.cr:811 src/window.cr:906 src/window.cr:1032 src/window.cr:1128
-#: src/window.cr:1178
+#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
+#: src/window.cr:1240
 msgid "Manufacturer"
 msgstr "Κατασκευαστής"
 
-#: src/window.cr:812
+#: src/window.cr:874
 msgid "Architecture"
 msgstr "Αρχιτεκτονική"
 
-#: src/window.cr:813
+#: src/window.cr:875
 msgid "CPU family"
 msgstr "Οικογένεια CPU"
 
-#: src/window.cr:814
+#: src/window.cr:876
 msgid "Model ID"
 msgstr "Αναγνωριστικό μοντέλου"
 
-#: src/window.cr:815
+#: src/window.cr:877
 msgid "Stepping"
 msgstr "Stepping"
 
-#: src/window.cr:816
+#: src/window.cr:878
 msgid "Topology and socket"
 msgstr "Τοπολογία και υποδοχή"
 
-#: src/window.cr:817
+#: src/window.cr:879
 msgid "Physical cores"
 msgstr "Φυσικοί πυρήνες"
 
-#: src/window.cr:818
+#: src/window.cr:880
 msgid "Logical processors"
 msgstr "Λογικοί επεξεργαστές"
 
-#: src/window.cr:819
+#: src/window.cr:881
 msgid "Socket count"
 msgstr "Αριθμός υποδοχών"
 
-#: src/window.cr:828 src/window.cr:833
+#: src/window.cr:890 src/window.cr:895
 msgid "Socket"
 msgstr "Υποδοχή"
 
-#: src/window.cr:829 src/window.cr:834
+#: src/window.cr:891 src/window.cr:896
 msgid "Socket type"
 msgstr "Τύπος υποδοχής"
 
-#: src/window.cr:832
+#: src/window.cr:894
 msgid "Socket %{number}"
 msgstr "Υποδοχή %{number}"
 
-#: src/window.cr:837
+#: src/window.cr:899
 msgid "Clock speed"
 msgstr "Ταχύτητα ρολογιού"
 
-#: src/window.cr:839
+#: src/window.cr:901
 msgid "Base clock"
 msgstr "Βασικό ρολόι"
 
-#: src/window.cr:840
+#: src/window.cr:902
 msgid "Minimum clock"
 msgstr "Ελάχιστη ταχύτητα ρολογιού"
 
-#: src/window.cr:841 src/window.cr:860
+#: src/window.cr:903 src/window.cr:922
 msgid "Maximum clock"
 msgstr "Μέγιστη ταχύτητα ρολογιού"
 
-#: src/window.cr:842
+#: src/window.cr:904
 msgid "Current clock range"
 msgstr "Τρέχον εύρος ρολογιού"
 
-#: src/window.cr:844
+#: src/window.cr:906
 msgid "Clock control"
 msgstr "Έλεγχος ρολογιού"
 
-#: src/window.cr:845
+#: src/window.cr:907
 msgid "Available frequency steps"
 msgstr "Διαθέσιμα βήματα συχνότητας"
 
-#: src/window.cr:846
+#: src/window.cr:908
 msgid "Frequency driver"
 msgstr "Οδηγός συχνότητας"
 
-#: src/window.cr:847
+#: src/window.cr:909
 msgid "Governor"
 msgstr "Ρυθμιστής"
 
-#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
+#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
 msgid "Yes"
 msgstr "Ναι"
 
-#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
+#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
 msgid "No"
 msgstr "Όχι"
 
-#: src/window.cr:850
+#: src/window.cr:912
 msgid "Boost enabled"
 msgstr "Η ενίσχυση είναι ενεργή"
 
-#: src/window.cr:852
+#: src/window.cr:914
 msgid "Additional processor information"
 msgstr "Πρόσθετες πληροφορίες επεξεργαστή"
 
-#: src/window.cr:854 src/window.cr:882
+#: src/window.cr:916 src/window.cr:944
 msgid "%{section} · Socket %{number}"
 msgstr "%{section} · Υποδοχή %{number}"
 
-#: src/window.cr:857 src/window.cr:1087
+#: src/window.cr:919 src/window.cr:1149
 msgid "Voltage"
 msgstr "Τάση"
 
-#: src/window.cr:858
+#: src/window.cr:920
 msgid "External clock"
 msgstr "Εξωτερικό ρολόι"
 
-#: src/window.cr:859
+#: src/window.cr:921
 msgid "Configured clock"
 msgstr "Διαμορφωμένο ρολόι"
 
-#: src/window.cr:862
+#: src/window.cr:924
 msgid "Caches"
 msgstr "Κρυφές μνήμες"
 
-#: src/window.cr:863
+#: src/window.cr:925
 msgid "Cache information"
 msgstr "Πληροφορίες κρυφής μνήμης"
 
-#: src/window.cr:866
+#: src/window.cr:928
 msgid "Data"
 msgstr "Δεδομένα"
 
-#: src/window.cr:867
+#: src/window.cr:929
 msgid "Instructions"
 msgstr "Εντολές"
 
-#: src/window.cr:868
+#: src/window.cr:930
 msgid "Data and instructions"
 msgstr "Δεδομένα και εντολές"
 
-#: src/window.cr:871
+#: src/window.cr:933
 msgid "L%{level} cache (%{type})"
 msgstr "Κρυφή μνήμη L%{level} (%{type})"
 
-#: src/window.cr:873
+#: src/window.cr:935
 msgid "%{count} × %{size} · %{total} total"
 msgstr "%{count} × %{size} · σύνολο %{total}"
 
-#: src/window.cr:875
+#: src/window.cr:937
 msgid "%{size} cache lines"
 msgstr "%{size} γραμμές κρυφής μνήμης"
 
-#: src/window.cr:876
+#: src/window.cr:938
 msgid "%{ways}-way associative"
 msgstr "Συσχετιστική %{ways} δρόμων"
 
-#: src/window.cr:880
+#: src/window.cr:942
 msgid "Processor features"
 msgstr "Λειτουργίες επεξεργαστή"
 
-#: src/window.cr:885
+#: src/window.cr:947
 msgid "Processor Features"
 msgstr "Λειτουργίες επεξεργαστή"
 
-#: src/window.cr:886
+#: src/window.cr:948
 msgid "Characteristics"
 msgstr "Χαρακτηριστικά"
 
-#: src/window.cr:908 src/window.cr:964
+#: src/window.cr:970 src/window.cr:1026
 msgid "Revision"
 msgstr "Αναθεώρηση"
 
-#: src/window.cr:909
+#: src/window.cr:971
 msgid "Firmware"
 msgstr "Υλικολογισμικό"
 
-#: src/window.cr:910
+#: src/window.cr:972
 msgid "BIOS vendor"
 msgstr "Κατασκευαστής BIOS"
 
-#: src/window.cr:911
+#: src/window.cr:973
 msgid "BIOS version"
 msgstr "Έκδοση BIOS"
 
-#: src/window.cr:912
+#: src/window.cr:974
 msgid "BIOS date"
 msgstr "Ημερομηνία BIOS"
 
-#: src/window.cr:913
+#: src/window.cr:975
 msgid "Boot and security"
 msgstr "Εκκίνηση και ασφάλεια"
 
-#: src/window.cr:916
+#: src/window.cr:978
 msgid "Legacy BIOS"
 msgstr "Παλιό BIOS"
 
-#: src/window.cr:919
+#: src/window.cr:981
 msgid "Boot mode"
 msgstr "Λειτουργία εκκίνησης"
 
-#: src/window.cr:920
+#: src/window.cr:982
 msgid "Secure Boot"
 msgstr "Ασφαλής εκκίνηση"
 
-#: src/window.cr:924
+#: src/window.cr:986
 msgid "Not detected"
 msgstr "Δεν εντοπίστηκε"
 
-#: src/window.cr:926
+#: src/window.cr:988
 msgid "Detected"
 msgstr "Εντοπίστηκε"
 
-#: src/window.cr:930
+#: src/window.cr:992
 msgid "TPM"
 msgstr "TPM"
 
-#: src/window.cr:936
+#: src/window.cr:998
 msgid "Display controller"
 msgstr "Ελεγκτής οθόνης"
 
-#: src/window.cr:948
+#: src/window.cr:1010
 msgid "GPU model"
 msgstr "Μοντέλο GPU"
 
-#: src/window.cr:949
+#: src/window.cr:1011
 msgid "GPU manufacturer"
 msgstr "Κατασκευαστής GPU"
 
-#: src/window.cr:950
+#: src/window.cr:1012
 msgid "Card manufacturer"
 msgstr "Κατασκευαστής κάρτας"
 
-#: src/window.cr:951
+#: src/window.cr:1013
 msgid "Board model"
 msgstr "Μοντέλο πλακέτας"
 
-#: src/window.cr:952
+#: src/window.cr:1014
 msgid "Model group"
 msgstr "Ομάδα μοντέλου"
 
-#: src/window.cr:959
+#: src/window.cr:1021
 msgid "Connected monitors"
 msgstr "Συνδεδεμένες οθόνες"
 
-#: src/window.cr:961
+#: src/window.cr:1023
 msgid "PCI and driver"
 msgstr "PCI και οδηγός"
 
-#: src/window.cr:962
+#: src/window.cr:1024
 msgid "PCI ID"
 msgstr "Αναγνωριστικό PCI"
 
-#: src/window.cr:963
+#: src/window.cr:1025
 msgid "Subsystem ID"
 msgstr "Αναγνωριστικό υποσυστήματος"
 
-#: src/window.cr:965
+#: src/window.cr:1027
 msgid "PCI address"
 msgstr "Διεύθυνση PCI"
 
-#: src/window.cr:966 src/window.cr:1363 src/window.cr:1399
+#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
 msgid "Kernel driver"
 msgstr "Οδηγός πυρήνα"
 
-#: src/window.cr:967
+#: src/window.cr:1029
 msgid "Current PCIe link"
 msgstr "Τρέχουσα σύνδεση PCIe"
 
-#: src/window.cr:967 src/window.cr:968 src/window.cr:969 src/window.cr:972
-#: src/window.cr:975 src/window.cr:977 src/window.cr:980 src/window.cr:982
-#: src/window.cr:983 src/window.cr:984 src/window.cr:985 src/window.cr:987
-#: src/window.cr:988 src/window.cr:989 src/window.cr:991 src/window.cr:997
-#: src/window.cr:1000 src/window.cr:1041 src/window.cr:1043 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1086 src/window.cr:1117 src/window.cr:1132
-#: src/window.cr:1133 src/window.cr:1134 src/window.cr:1135 src/window.cr:1139
-#: src/window.cr:1142 src/window.cr:1143 src/window.cr:1144 src/window.cr:1145
-#: src/window.cr:1151 src/window.cr:1184 src/window.cr:1185 src/window.cr:1207
-#: src/window.cr:1208 src/window.cr:1209 src/window.cr:1267 src/window.cr:1279
-#: src/window.cr:1286 src/window.cr:1293 src/window.cr:1403
+#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
+#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
+#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
+#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
+#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
+#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
+#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
+#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
+#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
+#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
+#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
 msgid "Not reported"
 msgstr "Δεν αναφέρεται"
 
-#: src/window.cr:969
+#: src/window.cr:1031
 msgid "Maximum PCIe link"
 msgstr "Μέγιστη σύνδεση PCIe"
 
-#: src/window.cr:970
+#: src/window.cr:1032
 msgid "Memory and clocks"
 msgstr "Μνήμη και ρολόγια"
 
-#: src/window.cr:971
+#: src/window.cr:1033
 msgid "Dedicated video memory"
 msgstr "Αποκλειστική μνήμη βίντεο"
 
-#: src/window.cr:972
+#: src/window.cr:1034
 msgid "Current GPU clock"
 msgstr "Τρέχον ρολόι GPU"
 
-#: src/window.cr:977
+#: src/window.cr:1039
 msgid "Current video memory clock"
 msgstr "Τρέχον ρολόι μνήμης βίντεο"
 
-#: src/window.cr:982
+#: src/window.cr:1044
 msgid "GPU utilization"
 msgstr "Χρήση GPU"
 
-#: src/window.cr:984
+#: src/window.cr:1046
 msgid "GPU power"
 msgstr "Ισχύς GPU"
 
-#: src/window.cr:986
+#: src/window.cr:1048
 msgid "Graphics APIs"
 msgstr "API γραφικών"
 
-#: src/window.cr:987
+#: src/window.cr:1049
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: src/window.cr:988
+#: src/window.cr:1050
 msgid "GLSL"
 msgstr "GLSL"
 
-#: src/window.cr:989
+#: src/window.cr:1051
 msgid "OpenGL ES"
 msgstr "OpenGL ES"
 
-#: src/window.cr:990
+#: src/window.cr:1052
 msgid "OpenGL renderer"
 msgstr "Αποδοτικό OpenGL"
 
-#: src/window.cr:991
+#: src/window.cr:1053
 msgid "Vulkan"
 msgstr "Vulkan"
 
-#: src/window.cr:992
+#: src/window.cr:1054
 msgid "Vulkan driver"
 msgstr "Οδηγός Vulkan"
 
-#: src/window.cr:994
+#: src/window.cr:1056
 msgid "Discrete GPU"
 msgstr "Διακριτή GPU"
 
-#: src/window.cr:995
+#: src/window.cr:1057
 msgid "Integrated GPU"
 msgstr "Ενσωματωμένη GPU"
 
-#: src/window.cr:996
+#: src/window.cr:1058
 msgid "Virtual GPU"
 msgstr "Εικονική GPU"
 
-#: src/window.cr:999
+#: src/window.cr:1061
 msgid "Vulkan device type"
 msgstr "Τύπος συσκευής Vulkan"
 
-#: src/window.cr:1000
+#: src/window.cr:1062
 msgid "Vulkan driver version"
 msgstr "Έκδοση οδηγού Vulkan"
 
-#: src/window.cr:1007
+#: src/window.cr:1069
 msgid "Open Disk View"
 msgstr "Άνοιγμα Disk View"
 
-#: src/window.cr:1034
+#: src/window.cr:1096
 msgid "Capacity"
 msgstr "Χωρητικότητα"
 
-#: src/window.cr:1035 src/window.cr:1301 src/window.cr:1334
+#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
 msgid "Type"
 msgstr "Τύπος"
 
-#: src/window.cr:1037 src/window.cr:1181 src/window.cr:1335
+#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
 msgid "Connection"
 msgstr "Σύνδεση"
 
-#: src/window.cr:1038 src/window.cr:1300
+#: src/window.cr:1100 src/window.cr:1362
 msgid "Device"
 msgstr "Συσκευή"
 
-#: src/window.cr:1039
+#: src/window.cr:1101
 msgid "Removable"
 msgstr "Αφαιρούμενο"
 
-#: src/window.cr:1041
+#: src/window.cr:1103
 msgid "Warning"
 msgstr "Προειδοποίηση"
 
-#: src/window.cr:1041
+#: src/window.cr:1103
 msgid "OK"
 msgstr "Εντάξει"
 
-#: src/window.cr:1042
+#: src/window.cr:1104
 msgid "Status (SMART)"
 msgstr "Κατάσταση (SMART)"
 
-#: src/window.cr:1043
+#: src/window.cr:1105
 msgid "Temperature"
 msgstr "Θερμοκρασία"
 
-#: src/window.cr:1044
+#: src/window.cr:1106
 msgid "Power-on hours"
 msgstr "Ώρες λειτουργίας"
 
-#: src/window.cr:1045
+#: src/window.cr:1107
 msgid "Last updated"
 msgstr "Τελευταία ενημέρωση"
 
-#: src/window.cr:1053
+#: src/window.cr:1115
 msgid "Installed RAM"
 msgstr "Εγκατεστημένη RAM"
 
-#: src/window.cr:1054
+#: src/window.cr:1116
 msgid "Usable RAM"
 msgstr "Χρησιμοποιήσιμη RAM"
 
-#: src/window.cr:1055
+#: src/window.cr:1117
 msgid "Available RAM"
 msgstr "Διαθέσιμη RAM"
 
-#: src/window.cr:1057
+#: src/window.cr:1119
 msgid "Swap"
 msgstr "Swap"
 
-#: src/window.cr:1061
+#: src/window.cr:1123
 msgid "Module %{number}"
 msgstr "Μονάδα %{number}"
 
-#: src/window.cr:1086
+#: src/window.cr:1148
 msgid "Timings (CL–tRCD–tRP–tRAS)"
 msgstr "Χρονισμοί (CL–tRCD–tRP–tRAS)"
 
-#: src/window.cr:1088
+#: src/window.cr:1150
 msgid "Minimum voltage"
 msgstr "Ελάχιστη τάση"
 
-#: src/window.cr:1089
+#: src/window.cr:1151
 msgid "Maximum voltage"
 msgstr "Μέγιστη τάση"
 
-#: src/window.cr:1095
+#: src/window.cr:1157
 msgid "Open system settings"
 msgstr "Άνοιγμα ρυθμίσεων συστήματος"
 
-#: src/window.cr:1101
+#: src/window.cr:1163
 msgid "Hostname"
 msgstr "Όνομα κεντρικού υπολογιστή"
 
-#: src/window.cr:1104
+#: src/window.cr:1166
 msgid "Runtime environment"
 msgstr "Περιβάλλον εκτέλεσης"
 
-#: src/window.cr:1105
+#: src/window.cr:1167
 msgid "Session type"
 msgstr "Τύπος συνεδρίας"
 
-#: src/window.cr:1106
+#: src/window.cr:1168
 msgid "System architecture"
 msgstr "Αρχιτεκτονική συστήματος"
 
-#: src/window.cr:1107
+#: src/window.cr:1169
 msgid "Virtual machine"
 msgstr "Εικονική μηχανή"
 
-#: src/window.cr:1108
+#: src/window.cr:1170
 msgid "Virtualization"
 msgstr "Εικονικοποίηση"
 
-#: src/window.cr:1109
+#: src/window.cr:1171
 msgid "Container"
 msgstr "Κοντέινερ"
 
-#: src/window.cr:1110
+#: src/window.cr:1172
 msgid "Application format"
 msgstr "Μορφή εφαρμογής"
 
-#: src/window.cr:1114
+#: src/window.cr:1176
 msgid "Open power settings"
 msgstr "Άνοιγμα ρυθμίσεων ενέργειας"
 
-#: src/window.cr:1117
+#: src/window.cr:1179
 msgid "Power information"
 msgstr "Πληροφορίες ενέργειας"
 
-#: src/window.cr:1122
+#: src/window.cr:1184
 msgid "Power adapter"
 msgstr "Προσαρμογέας τροφοδοσίας"
 
-#: src/window.cr:1123 src/window.cr:1411 src/window.cr:1462
+#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
 msgid "Connected"
 msgstr "Συνδεδεμένο"
 
-#: src/window.cr:1127
+#: src/window.cr:1189
 msgid "Battery"
 msgstr "Μπαταρία"
 
-#: src/window.cr:1130 src/window.cr:1354
+#: src/window.cr:1192 src/window.cr:1416
 msgid "Status"
 msgstr "Κατάσταση"
 
-#: src/window.cr:1132
+#: src/window.cr:1194
 msgid "Charge"
 msgstr "Φόρτιση"
 
-#: src/window.cr:1134
+#: src/window.cr:1196
 msgid "Full charge capacity"
 msgstr "Χωρητικότητα πλήρους φόρτισης"
 
-#: src/window.cr:1135
+#: src/window.cr:1197
 msgid "Design capacity"
 msgstr "Ονομαστική χωρητικότητα"
 
-#: src/window.cr:1141
+#: src/window.cr:1203
 msgid "Battery health"
 msgstr "Υγεία μπαταρίας"
 
-#: src/window.cr:1142
+#: src/window.cr:1204
 msgid "Charge cycles"
 msgstr "Κύκλοι φόρτισης"
 
-#: src/window.cr:1143
+#: src/window.cr:1205
 msgid "Battery power"
 msgstr "Ισχύς μπαταρίας"
 
-#: src/window.cr:1145 src/window.cr:1151
+#: src/window.cr:1207 src/window.cr:1213
 msgid "0 min"
 msgstr "0 λεπτά"
 
-#: src/window.cr:1146 src/window.cr:1150
+#: src/window.cr:1208 src/window.cr:1212
 msgid "Estimated time to full"
 msgstr "Εκτιμώμενος χρόνος μέχρι την πλήρη φόρτιση"
 
-#: src/window.cr:1146 src/window.cr:1150
+#: src/window.cr:1208 src/window.cr:1212
 msgid "Estimated time remaining"
 msgstr "Εκτιμώμενος χρόνος που απομένει"
 
-#: src/window.cr:1159
+#: src/window.cr:1221
 msgid "Charging"
 msgstr "Φορτίζει"
 
-#: src/window.cr:1160
+#: src/window.cr:1222
 msgid "Discharging"
 msgstr "Εκφορτίζει"
 
-#: src/window.cr:1161
+#: src/window.cr:1223
 msgid "Fully charged"
 msgstr "Πλήρως φορτισμένη"
 
-#: src/window.cr:1162
+#: src/window.cr:1224
 msgid "Not charging"
 msgstr "Δεν φορτίζει"
 
-#: src/window.cr:1168
+#: src/window.cr:1230
 msgid "Open display settings"
 msgstr "Άνοιγμα ρυθμίσεων οθόνης"
 
-#: src/window.cr:1169
+#: src/window.cr:1231
 msgid "Monitor"
 msgstr "Οθόνη"
 
-#: src/window.cr:1180 src/window.cr:1338
+#: src/window.cr:1242 src/window.cr:1400
 msgid "Product ID"
 msgstr "Αναγνωριστικό προϊόντος"
 
-#: src/window.cr:1182 src/window.cr:1434
+#: src/window.cr:1244 src/window.cr:1496
 msgid "Active"
 msgstr "Ενεργή"
 
-#: src/window.cr:1184
+#: src/window.cr:1246
 msgid "Current resolution"
 msgstr "Τρέχουσα ανάλυση"
 
-#: src/window.cr:1185
+#: src/window.cr:1247
 msgid "Current refresh rate"
 msgstr "Τρέχων ρυθμός ανανέωσης"
 
-#: src/window.cr:1186
+#: src/window.cr:1248
 msgid "Preferred resolution"
 msgstr "Προτιμώμενη ανάλυση"
 
-#: src/window.cr:1187
+#: src/window.cr:1249
 msgid "Preferred refresh rate"
 msgstr "Προτιμώμενος ρυθμός ανανέωσης"
 
-#: src/window.cr:1190
+#: src/window.cr:1252
 msgid "Display size"
 msgstr "Μέγεθος οθόνης"
 
-#: src/window.cr:1192
+#: src/window.cr:1254
 msgid "Diagonal"
 msgstr "Διαγώνιος"
 
-#: src/window.cr:1194
+#: src/window.cr:1256
 msgid "Supported resolutions"
 msgstr "Υποστηριζόμενες αναλύσεις"
 
-#: src/window.cr:1199
+#: src/window.cr:1261
 msgid "Monitor %{number}"
 msgstr "Οθόνη %{number}"
 
-#: src/window.cr:1200
+#: src/window.cr:1262
 msgid "Primary"
 msgstr "Κύρια"
 
-#: src/window.cr:1205
+#: src/window.cr:1267
 msgid "Open sound settings"
 msgstr "Άνοιγμα ρυθμίσεων ήχου"
 
-#: src/window.cr:1206
+#: src/window.cr:1268
 msgid "Audio session"
 msgstr "Συνεδρία ήχου"
 
-#: src/window.cr:1207
+#: src/window.cr:1269
 msgid "Audio server"
 msgstr "Διακομιστής ήχου"
 
-#: src/window.cr:1208
+#: src/window.cr:1270
 msgid "Default output"
 msgstr "Προεπιλεγμένη έξοδος"
 
-#: src/window.cr:1209
+#: src/window.cr:1271
 msgid "Default input"
 msgstr "Προεπιλεγμένη είσοδος"
 
-#: src/window.cr:1210
+#: src/window.cr:1272
 msgid "Audio device"
 msgstr "Συσκευή ήχου"
 
-#: src/window.cr:1219 src/window.cr:1299 src/window.cr:1397
+#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
 msgid "Name"
 msgstr "Όνομα"
 
-#: src/window.cr:1220
+#: src/window.cr:1282
 msgid "Device ID"
 msgstr "Αναγνωριστικό συσκευής"
 
-#: src/window.cr:1222
+#: src/window.cr:1284
 msgid "Driver"
 msgstr "Οδηγός"
 
-#: src/window.cr:1223
+#: src/window.cr:1285
 msgid "Codecs"
 msgstr "Κωδικοποιητές"
 
-#: src/window.cr:1267
+#: src/window.cr:1329
 msgid "Sensor readings"
 msgstr "Μετρήσεις αισθητήρων"
 
-#: src/window.cr:1276
+#: src/window.cr:1338
 msgid "Temperature %{number}"
 msgstr "Θερμοκρασία %{number}"
 
-#: src/window.cr:1276
+#: src/window.cr:1338
 msgid "Fan %{number}"
 msgstr "Ανεμιστήρας %{number}"
 
-#: src/window.cr:1293
+#: src/window.cr:1355
 msgid "Video devices"
 msgstr "Συσκευές βίντεο"
 
-#: src/window.cr:1301
+#: src/window.cr:1363
 msgid "Video capture"
 msgstr "Λήψη βίντεο"
 
-#: src/window.cr:1307 src/window.cr:1332
+#: src/window.cr:1369 src/window.cr:1394
 msgid "Input device"
 msgstr "Συσκευή εισόδου"
 
-#: src/window.cr:1318
+#: src/window.cr:1380
 msgid "Open keyboard settings"
 msgstr "Άνοιγμα ρυθμίσεων πληκτρολογίου"
 
-#: src/window.cr:1320
+#: src/window.cr:1382
 msgid "Open mouse and touchpad settings"
 msgstr "Άνοιγμα ρυθμίσεων ποντικιού και επιφάνειας αφής"
 
-#: src/window.cr:1326
+#: src/window.cr:1388
 msgid "Keyboard"
 msgstr "Πληκτρολόγιο"
 
-#: src/window.cr:1327
+#: src/window.cr:1389
 msgid "Mouse"
 msgstr "Ποντίκι"
 
-#: src/window.cr:1328
+#: src/window.cr:1390
 msgid "Gamepad / Joystick"
 msgstr "Χειριστήριο παιχνιδιών / joystick"
 
-#: src/window.cr:1329
+#: src/window.cr:1391
 msgid "Touchpad"
 msgstr "Επιφάνεια αφής"
 
-#: src/window.cr:1330
+#: src/window.cr:1392
 msgid "Touchscreen"
 msgstr "Οθόνη αφής"
 
-#: src/window.cr:1331
+#: src/window.cr:1393
 msgid "Graphics tablet"
 msgstr "Γραφίδα"
 
-#: src/window.cr:1337
+#: src/window.cr:1399
 msgid "Vendor ID"
 msgstr "Αναγνωριστικό προμηθευτή"
 
-#: src/window.cr:1343
+#: src/window.cr:1405
 msgid "Open network settings"
 msgstr "Άνοιγμα ρυθμίσεων δικτύου"
 
-#: src/window.cr:1345
+#: src/window.cr:1407
 msgid "Network adapters"
 msgstr "Προσαρμογείς δικτύου"
 
-#: src/window.cr:1353
+#: src/window.cr:1415
 msgid "Interface"
 msgstr "Διεπαφή"
 
-#: src/window.cr:1355
+#: src/window.cr:1417
 msgid "Connection profile"
 msgstr "Προφίλ σύνδεσης"
 
-#: src/window.cr:1356 src/window.cr:1403
+#: src/window.cr:1418 src/window.cr:1465
 msgid "Link speed"
 msgstr "Ταχύτητα σύνδεσης"
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Duplex"
 msgstr "Αμφίδρομη λειτουργία"
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Full duplex"
 msgstr "Πλήρης αμφίδρομη"
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Half duplex"
 msgstr "Ημιαμφίδρομη"
 
-#: src/window.cr:1360 src/window.cr:1398 src/window.cr:1410
+#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
 msgid "MAC address"
 msgstr "Διεύθυνση MAC"
 
-#: src/window.cr:1361
+#: src/window.cr:1423
 msgid "Permanent MAC address"
 msgstr "Μόνιμη διεύθυνση MAC"
 
-#: src/window.cr:1362
+#: src/window.cr:1424
 msgid "MTU"
 msgstr "MTU"
 
-#: src/window.cr:1365
+#: src/window.cr:1427
 msgid "SSID"
 msgstr "SSID"
 
-#: src/window.cr:1366
+#: src/window.cr:1428
 msgid "Access point (BSSID)"
 msgstr "Σημείο πρόσβασης (BSSID)"
 
-#: src/window.cr:1367 src/window.cr:1413
+#: src/window.cr:1429 src/window.cr:1475
 msgid "Signal strength"
 msgstr "Ισχύς σήματος"
 
-#: src/window.cr:1368
+#: src/window.cr:1430
 msgid "Frequency"
 msgstr "Συχνότητα"
 
-#: src/window.cr:1369
+#: src/window.cr:1431
 msgid "Security"
 msgstr "Ασφάλεια"
 
-#: src/window.cr:1369
+#: src/window.cr:1431
 msgid "Open network"
 msgstr "Ανοιχτό δίκτυο"
 
-#: src/window.cr:1378
+#: src/window.cr:1440
 msgid "Open printer settings"
 msgstr "Άνοιγμα ρυθμίσεων εκτυπωτή"
 
-#: src/window.cr:1383
+#: src/window.cr:1445
 msgid "Printer"
 msgstr "Εκτυπωτής"
 
-#: src/window.cr:1388
+#: src/window.cr:1450
 msgid "Open Bluetooth settings"
 msgstr "Άνοιγμα ρυθμίσεων Bluetooth"
 
-#: src/window.cr:1390
+#: src/window.cr:1452
 msgid "Bluetooth adapters"
 msgstr "Προσαρμογείς Bluetooth"
 
-#: src/window.cr:1401
+#: src/window.cr:1463
 msgid "Enabled"
 msgstr "Ενεργοποιημένο"
 
-#: src/window.cr:1402
+#: src/window.cr:1464
 msgid "Bluetooth version"
 msgstr "Έκδοση Bluetooth"
 
-#: src/window.cr:1404
+#: src/window.cr:1466
 msgid "Discoverable"
 msgstr "Ανιχνεύσιμο"
 
-#: src/window.cr:1405
+#: src/window.cr:1467
 msgid "Pairable"
 msgstr "Δυνατότητα σύζευξης"
 
-#: src/window.cr:1406
+#: src/window.cr:1468
 msgid "Connected devices"
 msgstr "Συνδεδεμένες συσκευές"
 
-#: src/window.cr:1412
+#: src/window.cr:1474
 msgid "Paired"
 msgstr "Σε σύζευξη"
 
-#: src/window.cr:1421
+#: src/window.cr:1483
 msgid "IP addresses"
 msgstr "Διευθύνσεις IP"
 
-#: src/window.cr:1422
+#: src/window.cr:1484
 msgid "Address configuration"
 msgstr "Διαμόρφωση διεύθυνσης"
 
-#: src/window.cr:1423 src/window.cr:1477
+#: src/window.cr:1485 src/window.cr:1539
 msgid "DHCP"
 msgstr "DHCP"
 
-#: src/window.cr:1424
+#: src/window.cr:1486
 msgid "Gateway"
 msgstr "Πύλη"
 
-#: src/window.cr:1425
+#: src/window.cr:1487
 msgid "DNS servers"
 msgstr "Διακομιστές DNS"
 
-#: src/window.cr:1426
+#: src/window.cr:1488
 msgid "Search domains"
 msgstr "Τομείς αναζήτησης"
 
-#: src/window.cr:1434
+#: src/window.cr:1496
 msgid "Inactive"
 msgstr "Ανενεργό"
 
-#: src/window.cr:1444
+#: src/window.cr:1506
 msgid "%{days} d %{hours} h %{minutes} min"
 msgstr "%{days} ημ. %{hours} ώ %{minutes} λεπτά"
 
-#: src/window.cr:1446
+#: src/window.cr:1508
 msgid "%{hours} h %{minutes} min"
 msgstr "%{hours} ώ %{minutes} λεπτά"
 
-#: src/window.cr:1448
+#: src/window.cr:1510
 msgid "%{minutes} min"
 msgstr "%{minutes} λεπτά"
 
-#: src/window.cr:1454
+#: src/window.cr:1516
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: src/window.cr:1455
+#: src/window.cr:1517
 msgid "Bluetooth PAN"
 msgstr "Bluetooth PAN"
 
-#: src/window.cr:1456
+#: src/window.cr:1518
 msgid "Ethernet (LAN)"
 msgstr "Ethernet (LAN)"
 
-#: src/window.cr:1463
+#: src/window.cr:1525
 msgid "Disconnected"
 msgstr "Αποσυνδεδεμένο"
 
-#: src/window.cr:1464
+#: src/window.cr:1526
 msgid "Connecting"
 msgstr "Σύνδεση"
 
-#: src/window.cr:1465
+#: src/window.cr:1527
 msgid "Disconnecting"
 msgstr "Αποσύνδεση"
 
-#: src/window.cr:1466
+#: src/window.cr:1528
 msgid "Unavailable"
 msgstr "Μη διαθέσιμο"
 
-#: src/window.cr:1467
+#: src/window.cr:1529
 msgid "Unmanaged"
 msgstr "Μη διαχειριζόμενο"
 
-#: src/window.cr:1468
+#: src/window.cr:1530
 msgid "Connection failed"
 msgstr "Αποτυχία σύνδεσης"
 
-#: src/window.cr:1475
+#: src/window.cr:1537
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: src/window.cr:1476
+#: src/window.cr:1538
 msgid "Manual"
 msgstr "Μη αυτόματα"
 
-#: src/window.cr:1478
+#: src/window.cr:1540
 msgid "Link-local"
 msgstr "Τοπική σύνδεση"
 
-#: src/window.cr:1479
+#: src/window.cr:1541
 msgid "Shared"
 msgstr "Κοινόχρηστο"
 
-#: src/window.cr:1480
+#: src/window.cr:1542
 msgid "Disabled"
 msgstr "Απενεργοποιημένο"
 
-#: src/window.cr:1481
+#: src/window.cr:1543
 msgid "Ignored"
 msgstr "Σε παράβλεψη"
+
+#: src/window.cr:1590
+msgid "Could not open %{app}."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του %{app}."
+
+#: src/window.cr:1601 src/window.cr:1609
+msgid "Checking for updates…"
+msgstr "Έλεγχος για ενημερώσεις…"
+
+#: src/window.cr:1633
+msgid "Version %{version} is available"
+msgstr "Η έκδοση %{version} είναι διαθέσιμη"
+
+#: src/window.cr:1634
+msgid "Update…"
+msgstr "Ενημέρωση…"
+
+#: src/window.cr:1642
+msgid "System View is up to date (%{version})."
+msgstr "Το System View είναι ενημερωμένο (%{version})."
+
+#: src/window.cr:1647
+msgid "Could not check for updates: %{reason}"
+msgstr "Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις: %{reason}"
+
+#: src/window.cr:1662
+msgid "Update Available"
+msgstr "Διαθέσιμη ενημέρωση"
+
+#: src/window.cr:1678
+msgid "New Version"
+msgstr "Νέα έκδοση"
+
+#: src/window.cr:1684
+msgid "Package"
+msgstr "Πακέτο"
+
+#: src/window.cr:1691
+msgid "What's New"
+msgstr "Τι νέο υπάρχει"
+
+#: src/window.cr:1747 src/window.cr:1836
+msgid "Later"
+msgstr "Αργότερα"
+
+#: src/window.cr:1751
+msgid "Download & Install"
+msgstr "Λήψη και εγκατάσταση"
+
+#: src/window.cr:1756
+msgid "Restart Now"
+msgstr "Επανεκκίνηση τώρα"
+
+#: src/window.cr:1765
+msgid "Cancelling update…"
+msgstr "Ακύρωση ενημέρωσης…"
+
+#: src/window.cr:1787 src/window.cr:1820
+msgid "Downloading update…"
+msgstr "Λήψη ενημέρωσης…"
+
+#: src/window.cr:1789
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: src/window.cr:1821
+msgid "Verifying SHA-256 checksum…"
+msgstr "Επαλήθευση αθροίσματος ελέγχου SHA-256…"
+
+#: src/window.cr:1822
+msgid "Installing update…"
+msgstr "Εγκατάσταση ενημέρωσης…"
+
+#: src/window.cr:1845
+msgid "Update installed. Restart System View to use version %{version}."
+msgstr ""
+"Η ενημέρωση εγκαταστάθηκε. Επανεκκινήστε το System View για να "
+"χρησιμοποιήσετε την έκδοση %{version}."
+
+#: src/window.cr:1854
+msgid "Update failed."
+msgstr "Η ενημέρωση απέτυχε."
+
+#: src/window.cr:1870
+msgid "In-app updates are only available for the AppImage package."
+msgstr ""
+"Οι ενημερώσεις εντός της εφαρμογής είναι διαθέσιμες μόνο για το πακέτο "
+"AppImage."
+
+#: src/window.cr:1880
+msgid "Open Release Page"
+msgstr "Άνοιγμα σελίδας έκδοσης"
+
+#: src/window.cr:1905
+msgid "Could not open release page."
+msgstr "Δεν ήταν δυνατό το άνοιγμα της σελίδας έκδοσης."
 
 #~ msgid "Refresh"
 #~ msgstr "Ανανέωση"

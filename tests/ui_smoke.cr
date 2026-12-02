@@ -420,7 +420,7 @@ factory = -> do
           menu = widgets.select(Gtk::MenuButton).find { |button| button.tooltip_text == "Main menu" }.not_nil!
           model = menu.menu_model.not_nil!
           actions = (0...model.n_items).map { |i| model.item_attribute_value(i, "action", nil).try(&.to_s(false)) }
-          check(actions == ["'win.about'", "'win.close'"], "main menu no longer contains refresh")
+          check(actions == ["'win.check-updates'", "'win.about'", "'win.close'"], "main menu contains check-updates, about, and close (no refresh)")
           clipboard = Gdk::Display.default.not_nil!.clipboard
           window.lookup_action("copy-overview").not_nil!.activate(nil)
           clipboard.read_text_async(nil) { |_, result| copied_text = clipboard.read_text_finish(result) || ""; nil }
@@ -659,10 +659,97 @@ factory = -> do
           check(groups[0].parent.not_nil!.compute_bounds(box).origin.y == groups[1].parent.not_nil!.compute_bounds(box).origin.y, "GPU groups appear side by side at desktop width")
         end
         screenshot(window, "system-view-graphics")
-        window.lookup_action("refresh").not_nil!.activate(nil)
-        window.close
-        app.quit
-        check(true, "closing during a refresh is safe")
+        # Exercise in-app AppImage updater flow in a secondary window without network access
+        tmp_appimage = File.tempname("system-view-appimage", ".AppImage")
+        File.write(tmp_appimage, "old-appimage")
+        File.chmod(tmp_appimage, 0o755)
+        tmp_state = File.tempname("system-view-update-state", ".json")
+        File.delete(tmp_state) if File.exists?(tmp_state)
+        relaunched = Atomic(Int32).new(0)
+        fake_rel = SystemView::UpdateReleaseInfo.new(
+          version: "9.9.9",
+          tag_name: "9.9.9",
+          release_url: "https://github.com/magynhard/system-view.cr/releases/tag/9.9.9",
+          notes: "- Faster Flatpak publishing\n- In-app AppImage updater",
+          asset_name: "System_View-9.9.9-x86_64.AppImage",
+          asset_url: "https://github.com/magynhard/system-view.cr/releases/download/9.9.9/System_View-9.9.9-x86_64.AppImage",
+          sha256_url: "https://github.com/magynhard/system-view.cr/releases/download/9.9.9/System_View-9.9.9-x86_64.AppImage.sha256",
+          asset_size: 36_000_000_u64
+        )
+        upd_window = SystemView::Window.new(
+          app, files,
+          desktop_name: "GNOME 50.5",
+          firmware_loader: loader,
+          network_loader: network_loader,
+          graphics_loader: graphics_loader,
+          display_loader: display_loader,
+          drive_health_loader: drive_health_loader,
+          audio_session_loader: -> { SystemView::AudioSession.new },
+          printer_loader: -> { SystemView::Printers.new },
+          settings_availability_loader: -> { false },
+          optional_tools_loader: -> { [] of String },
+          disk_view_available_loader: -> { false },
+          update_state: SystemView::UpdateState.new(tmp_state),
+          update_runtime: SystemView::RuntimeKind::AppImage,
+          auto_check_updates: true,
+          update_checker: ->(_c : Gio::Cancellable?) {
+            SystemView::UpdateCheckResult.new(
+              current_version: SystemView::VERSION,
+              update_available: true,
+              release: fake_rel,
+              runtime: SystemView::RuntimeKind::AppImage,
+              appimage_path: tmp_appimage
+            )
+          },
+          update_installer: ->(rel : SystemView::UpdateReleaseInfo, target : String, _c : Gio::Cancellable?, on_prog : Proc(SystemView::UpdateProgress, Nil)) {
+            on_prog.call(SystemView::UpdateProgress.new("downloading", 0.5, "50%"))
+            File.write(target, "new-appimage-#{rel.version}")
+            on_prog.call(SystemView::UpdateProgress.new("done", 1.0, "Done"))
+            target
+          },
+          app_relauncher: ->(_p : String) { relaunched.add(1); true }
+        )
+        upd_window.present
+        upd_phase = 0
+        GLib.timeout(100.milliseconds) do
+          begin
+            upd_widgets = descendants(upd_window)
+            upd_banner = upd_widgets.select(Adw::Banner).find { |b| b.name == "update-banner" }
+            case upd_phase
+            when 0
+              if upd_banner && upd_banner.revealed?
+                check(upd_banner.title.includes?("9.9.9"), "daily startup update check revealed update banner with version")
+                descendants(upd_banner).select(Gtk::Button).first.clicked_signal.emit
+                upd_phase = 1
+              end
+            when 1
+              if install_btn = upd_widgets.select(Gtk::Button).find { |b| b.name == "update-install-button" }
+                check(true, "update dialog opened from banner with Download & Install button")
+                screenshot(upd_window, "system-view-update-dialog")
+                install_btn.clicked_signal.emit
+                upd_phase = 2
+              end
+            when 2
+              if restart_btn = upd_widgets.select(Gtk::Button).find { |b| b.name == "update-restart-button" && b.visible? }
+                check(File.read(tmp_appimage) == "new-appimage-9.9.9", "in-app updater replaced AppImage file cleanly")
+                check(!upd_banner.not_nil!.revealed?, "update banner hidden after update completes")
+                restart_btn.clicked_signal.emit
+                check(relaunched.get == 1, "Restart Now relaunched updated AppImage")
+                File.delete(tmp_appimage) if File.exists?(tmp_appimage)
+                File.delete(tmp_state) if File.exists?(tmp_state)
+                window.lookup_action("refresh").not_nil!.activate(nil)
+                window.close
+                app.quit
+                check(true, "closing during a refresh is safe")
+                upd_phase = 3
+              end
+            end
+            upd_phase < 3
+          rescue err
+            STDERR.puts(err.inspect_with_backtrace)
+            exit(1)
+          end
+        end
         phase = 17
       end
       phase < 17

@@ -173,4 +173,55 @@ describe SystemView::CLI do
       cli_call([flag], firmware_loader: loader) { cli_snapshot }[0].should eq(0)
     end
   end
+
+  it "supports --check-update and --self-update non-interactively without running hardware discovery" do
+    rel = SystemView::UpdateReleaseInfo.new(
+      version: "0.4.6",
+      tag_name: "0.4.6",
+      release_url: "https://github.com/magynhard/system-view.cr/releases/tag/0.4.6",
+      notes: "Updater notes",
+      asset_name: "System_View-0.4.6-x86_64.AppImage",
+      asset_url: "https://github.com/magynhard/system-view.cr/releases/download/0.4.6/System_View-0.4.6-x86_64.AppImage",
+      sha256_url: "https://github.com/magynhard/system-view.cr/releases/download/0.4.6/System_View-0.4.6-x86_64.AppImage.sha256",
+      asset_size: 1024_u64
+    )
+    check_res = SystemView::UpdateCheckResult.new(
+      current_version: "0.4.5",
+      update_available: true,
+      release: rel,
+      runtime: SystemView::RuntimeKind::AppImage,
+      appimage_path: "/tmp/System_View-0.4.5-x86_64.AppImage"
+    )
+    checker = -> { check_res }
+
+    out_io = IO::Memory.new
+    err_io = IO::Memory.new
+    status = SystemView::CLI.run(["--check-update", "--format=json"], out_io, err_io, update_checker: checker) { raise "unexpected scan" }
+    status.should eq(0)
+    err_io.to_s.should be_empty
+    parsed = JSON.parse(out_io.to_s)
+    parsed["update_available"].as_bool.should be_true
+    parsed["latest_version"].as_s.should eq("0.4.6")
+    parsed["can_self_update"].as_bool.should be_true
+
+    # Without --yes, --self-update refuses non-interactive replacement
+    out_no = IO::Memory.new
+    err_no = IO::Memory.new
+    status = SystemView::CLI.run(["--self-update"], out_no, err_no, update_checker: checker) { raise "unexpected scan" }
+    status.should eq(2)
+    err_no.to_s.should contain("--yes")
+
+    # With --yes, --self-update installs and emits JSON result
+    installed_target : String? = nil
+    installer = ->(_r : SystemView::UpdateReleaseInfo, target : String, _cb : Proc(SystemView::UpdateProgress, Nil)) {
+      installed_target = target
+      target
+    }
+    out_yes = IO::Memory.new
+    err_yes = IO::Memory.new
+    status = SystemView::CLI.run(["--self-update", "--yes", "--format=json"], out_yes, err_yes, update_checker: checker, update_installer: installer) { raise "unexpected scan" }
+    status.should eq(0)
+    installed_target.should eq("/tmp/System_View-0.4.5-x86_64.AppImage")
+    JSON.parse(out_yes.to_s)["updated"].as_bool.should be_true
+  end
 end

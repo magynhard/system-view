@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-01 20:05+0100\n"
+"POT-Creation-Date: 2026-12-02 16:00+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,1173 +17,1269 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/window.cr:87
+#: src/window.cr:129
 msgid "Copy system information"
 msgstr "复制系统信息"
 
-#: src/window.cr:90
+#: src/window.cr:132
 msgid "Copy summary"
 msgstr "复制摘要"
 
-#: src/window.cr:91
+#: src/window.cr:133
 msgid "Copy all information"
 msgstr "复制所有信息"
 
-#: src/window.cr:95
+#: src/window.cr:137
 msgid "Main menu"
 msgstr "主菜单"
 
-#: src/window.cr:98
+#: src/window.cr:141
+msgid "Check for Updates"
+msgstr "检查更新"
+
+#: src/window.cr:143
 msgid "About System View"
 msgstr "关于 System View"
 
-#: src/window.cr:99 src/window.cr:624
+#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
 msgid "Close"
 msgstr "关闭"
 
-#: src/window.cr:104
+#: src/window.cr:149
 msgid "Refresh view"
 msgstr "刷新视图"
 
-#: src/window.cr:131
+#: src/window.cr:176
 msgid "Some hardware details are locked"
 msgstr "部分硬件详情已锁定"
 
-#: src/window.cr:134
+#: src/window.cr:179
 msgid "Some features need additional software"
 msgstr "部分功能需要额外软件"
 
-#: src/window.cr:135
+#: src/window.cr:180
 msgid "More information"
 msgstr "更多信息"
 
-#: src/window.cr:179
+#: src/window.cr:238
 msgid "Toggle sidebar"
 msgstr "切换侧边栏"
 
-#: src/window.cr:187
+#: src/window.cr:246
 msgid "Back"
 msgstr "后退"
 
-#: src/window.cr:192
+#: src/window.cr:251
 msgid "Forward"
 msgstr "前进"
 
-#: src/window.cr:215
+#: src/window.cr:274
 msgid "Your system and hardware at a glance."
 msgstr "一目了然地查看系统和硬件信息。"
 
-#: src/window.cr:249
+#: src/window.cr:311
 msgid "Hardware"
 msgstr "硬件"
 
-#: src/window.cr:250
+#: src/window.cr:312
 msgid "Peripherals"
 msgstr "外设"
 
-#: src/window.cr:251 src/window.cr:796 src/window.cr:1097
+#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
 msgid "System"
 msgstr "系统"
 
-#: src/window.cr:268
+#: src/window.cr:330
 msgid "Summary"
 msgstr "摘要"
 
-#: src/window.cr:269 src/window.cr:769 src/window.cr:805
+#: src/window.cr:331 src/window.cr:831 src/window.cr:867
 msgid "Processor"
 msgstr "处理器"
 
-#: src/window.cr:270 src/window.cr:770 src/window.cr:902
+#: src/window.cr:332 src/window.cr:832 src/window.cr:964
 msgid "Mainboard"
 msgstr "主板"
 
-#: src/window.cr:271 src/window.cr:774 src/window.cr:1050 src/window.cr:1052
+#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
 msgid "Memory"
 msgstr "内存"
 
-#: src/window.cr:272 src/window.cr:780 src/window.cr:934 src/window.cr:936
+#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
 msgid "Graphics"
 msgstr "图形"
 
-#: src/window.cr:273 src/window.cr:1205 src/window.cr:1210
+#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
 msgid "Audio"
 msgstr "音频"
 
-#: src/window.cr:274 src/window.cr:1019 src/window.cr:1021
+#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
 msgid "Drives"
 msgstr "驱动器"
 
-#: src/window.cr:275 src/window.cr:786 src/window.cr:1168 src/window.cr:1169
+#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
 msgid "Monitors"
 msgstr "显示器"
 
-#: src/window.cr:276 src/window.cr:1291
+#: src/window.cr:338 src/window.cr:1353
 msgid "Cameras"
 msgstr "摄像头"
 
-#: src/window.cr:277 src/window.cr:1306 src/window.cr:1307
+#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
 msgid "Input Devices"
 msgstr "输入设备"
 
-#: src/window.cr:278 src/window.cr:1378 src/window.cr:1381
+#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
 msgid "Printers"
 msgstr "打印机"
 
-#: src/window.cr:279 src/window.cr:797 src/window.cr:1095 src/window.cr:1098
+#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
 msgid "Operating System"
 msgstr "操作系统"
 
-#: src/window.cr:280 src/window.cr:795 src/window.cr:1343 src/window.cr:1345
+#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
 msgid "Network"
 msgstr "网络"
 
-#: src/window.cr:281 src/window.cr:793 src/window.cr:1388 src/window.cr:1390
+#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
 msgid "Bluetooth"
 msgstr "蓝牙"
 
-#: src/window.cr:282 src/window.cr:1114 src/window.cr:1117
+#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
 msgid "Power"
 msgstr "电源"
 
-#: src/window.cr:283 src/window.cr:1265 src/window.cr:1267
+#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
 msgid "Sensors"
 msgstr "传感器"
 
-#: src/window.cr:372
+#: src/window.cr:434
 msgid "Could not read system information"
 msgstr "无法读取系统信息"
 
-#: src/window.cr:373 src/window.cr:687 src/window.cr:707 src/window.cr:744
-#: src/window.cr:748 src/window.cr:778 src/window.cr:784 src/window.cr:849
-#: src/window.cr:891 src/window.cr:917 src/window.cr:922 src/window.cr:1163
-#: src/window.cr:1381 src/window.cr:1419 src/window.cr:1430 src/window.cr:1434
-#: src/window.cr:1438 src/window.cr:1469 src/window.cr:1482 src/window.cr:1487
+#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
+#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
+#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
+#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
+#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
 msgid "Unknown"
 msgstr "未知"
 
-#: src/window.cr:446
+#: src/window.cr:508
 msgid "Authentication cancelled."
 msgstr "身份验证已取消。"
 
-#: src/window.cr:446 src/window.cr:454
+#: src/window.cr:508 src/window.cr:516
 msgid "Hardware details could not be unlocked."
 msgstr "无法解锁硬件详情。"
 
-#: src/window.cr:478
+#: src/window.cr:540
 msgid "Unlocking…"
 msgstr "正在解锁…"
 
-#: src/window.cr:478
+#: src/window.cr:540
 msgid "Unlock…"
 msgstr "解锁…"
 
-#: src/window.cr:512
+#: src/window.cr:574
 msgid "Reading system information…"
 msgstr "正在读取系统信息…"
 
-#: src/window.cr:551
+#: src/window.cr:613
 msgid "OpenGL information"
 msgstr "OpenGL 信息"
 
-#: src/window.cr:552
+#: src/window.cr:614
 msgid "Vulkan information"
 msgstr "Vulkan 信息"
 
-#: src/window.cr:553
+#: src/window.cr:615
 msgid "Audio server and default devices"
 msgstr "音频服务器和默认设备"
 
-#: src/window.cr:554
+#: src/window.cr:616
 msgid "Bounded background queries"
 msgstr "受限的后台查询"
 
-#: src/window.cr:555
+#: src/window.cr:617
 msgid "Additional processor and memory details"
 msgstr "更多处理器和内存详情"
 
-#: src/window.cr:556
+#: src/window.cr:618
 msgid "Printer information"
 msgstr "打印机信息"
 
-#: src/window.cr:561
+#: src/window.cr:623
 msgid "Optional software"
 msgstr "可选软件"
 
-#: src/window.cr:569
+#: src/window.cr:631
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "Flatpak 只能使用其沙盒内可用的软件。"
 
-#: src/window.cr:575
+#: src/window.cr:637
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr "将这些软件包添加到 NixOS 配置中的 environment.systemPackages："
 
-#: src/window.cr:586
+#: src/window.cr:648
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "使用 sudo nixos-rebuild switch 应用配置。"
 
-#: src/window.cr:593
+#: src/window.cr:655
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
 msgstr "启用 security.polkit.enable 和图形身份验证代理以获取更多硬件详情。"
 
-#: src/window.cr:600
+#: src/window.cr:662
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "运行时应用程序还必须能够使用 CUPS 库。"
 
-#: src/window.cr:606
+#: src/window.cr:668
 msgid "Install using your package manager:"
 msgstr "使用软件包管理器安装："
 
-#: src/window.cr:618
+#: src/window.cr:680
 msgid "Install the missing software using your package manager."
 msgstr "使用软件包管理器安装缺少的软件。"
 
-#: src/window.cr:766
+#: src/window.cr:828
 msgid "Hardware summary"
 msgstr "硬件摘要"
 
-#: src/window.cr:768
+#: src/window.cr:830
 msgid "%{cores} cores · %{threads} threads"
 msgstr "%{cores} 个核心 · %{threads} 个线程"
 
-#: src/window.cr:782 src/window.cr:1021
+#: src/window.cr:844 src/window.cr:1083
 msgid "Storage"
 msgstr "存储"
 
-#: src/window.cr:795 src/window.cr:1057 src/window.cr:1345 src/window.cr:1381
-#: src/window.cr:1390 src/window.cr:1419
+#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
+#: src/window.cr:1452 src/window.cr:1481
 msgid "None"
 msgstr "无"
 
-#: src/window.cr:798 src/window.cr:1099
+#: src/window.cr:860 src/window.cr:1161
 msgid "Kernel"
 msgstr "内核"
 
-#: src/window.cr:799 src/window.cr:1100
+#: src/window.cr:861 src/window.cr:1162
 msgid "Desktop Environment"
 msgstr "桌面环境"
 
-#: src/window.cr:800 src/window.cr:1102
+#: src/window.cr:862 src/window.cr:1164
 msgid "Uptime"
 msgstr "运行时间"
 
-#: src/window.cr:808 src/window.cr:905 src/window.cr:947
+#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
 msgid "Identification"
 msgstr "标识信息"
 
-#: src/window.cr:810 src/window.cr:907 src/window.cr:1031 src/window.cr:1085
-#: src/window.cr:1129 src/window.cr:1179 src/window.cr:1352
+#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
+#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
 msgid "Model"
 msgstr "型号"
 
-#: src/window.cr:811 src/window.cr:906 src/window.cr:1032 src/window.cr:1128
-#: src/window.cr:1178
+#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
+#: src/window.cr:1240
 msgid "Manufacturer"
 msgstr "制造商"
 
-#: src/window.cr:812
+#: src/window.cr:874
 msgid "Architecture"
 msgstr "架构"
 
-#: src/window.cr:813
+#: src/window.cr:875
 msgid "CPU family"
 msgstr "CPU 系列"
 
-#: src/window.cr:814
+#: src/window.cr:876
 msgid "Model ID"
 msgstr "型号 ID"
 
-#: src/window.cr:815
+#: src/window.cr:877
 msgid "Stepping"
 msgstr "步进"
 
-#: src/window.cr:816
+#: src/window.cr:878
 msgid "Topology and socket"
 msgstr "拓扑和插槽"
 
-#: src/window.cr:817
+#: src/window.cr:879
 msgid "Physical cores"
 msgstr "物理核心"
 
-#: src/window.cr:818
+#: src/window.cr:880
 msgid "Logical processors"
 msgstr "逻辑处理器"
 
-#: src/window.cr:819
+#: src/window.cr:881
 msgid "Socket count"
 msgstr "插槽数量"
 
-#: src/window.cr:828 src/window.cr:833
+#: src/window.cr:890 src/window.cr:895
 msgid "Socket"
 msgstr "插槽"
 
-#: src/window.cr:829 src/window.cr:834
+#: src/window.cr:891 src/window.cr:896
 msgid "Socket type"
 msgstr "插槽类型"
 
-#: src/window.cr:832
+#: src/window.cr:894
 msgid "Socket %{number}"
 msgstr "插槽 %{number}"
 
-#: src/window.cr:837
+#: src/window.cr:899
 msgid "Clock speed"
 msgstr "时钟速度"
 
-#: src/window.cr:839
+#: src/window.cr:901
 msgid "Base clock"
 msgstr "基准时钟"
 
-#: src/window.cr:840
+#: src/window.cr:902
 msgid "Minimum clock"
 msgstr "最低时钟"
 
-#: src/window.cr:841 src/window.cr:860
+#: src/window.cr:903 src/window.cr:922
 msgid "Maximum clock"
 msgstr "最高时钟"
 
-#: src/window.cr:842
+#: src/window.cr:904
 msgid "Current clock range"
 msgstr "当前时钟范围"
 
-#: src/window.cr:844
+#: src/window.cr:906
 msgid "Clock control"
 msgstr "时钟控制"
 
-#: src/window.cr:845
+#: src/window.cr:907
 msgid "Available frequency steps"
 msgstr "可用频率档位"
 
-#: src/window.cr:846
+#: src/window.cr:908
 msgid "Frequency driver"
 msgstr "频率驱动程序"
 
-#: src/window.cr:847
+#: src/window.cr:909
 msgid "Governor"
 msgstr "调节器"
 
-#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
+#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
 msgid "Yes"
 msgstr "是"
 
-#: src/window.cr:849 src/window.cr:1039 src/window.cr:1182 src/window.cr:1430
+#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
 msgid "No"
 msgstr "否"
 
-#: src/window.cr:850
+#: src/window.cr:912
 msgid "Boost enabled"
 msgstr "已启用加速"
 
-#: src/window.cr:852
+#: src/window.cr:914
 msgid "Additional processor information"
 msgstr "更多处理器信息"
 
-#: src/window.cr:854 src/window.cr:882
+#: src/window.cr:916 src/window.cr:944
 msgid "%{section} · Socket %{number}"
 msgstr "%{section} · 插槽 %{number}"
 
-#: src/window.cr:857 src/window.cr:1087
+#: src/window.cr:919 src/window.cr:1149
 msgid "Voltage"
 msgstr "电压"
 
-#: src/window.cr:858
+#: src/window.cr:920
 msgid "External clock"
 msgstr "外部时钟"
 
-#: src/window.cr:859
+#: src/window.cr:921
 msgid "Configured clock"
 msgstr "配置时钟"
 
-#: src/window.cr:862
+#: src/window.cr:924
 msgid "Caches"
 msgstr "缓存"
 
-#: src/window.cr:863
+#: src/window.cr:925
 msgid "Cache information"
 msgstr "缓存信息"
 
-#: src/window.cr:866
+#: src/window.cr:928
 msgid "Data"
 msgstr "数据"
 
-#: src/window.cr:867
+#: src/window.cr:929
 msgid "Instructions"
 msgstr "指令"
 
-#: src/window.cr:868
+#: src/window.cr:930
 msgid "Data and instructions"
 msgstr "数据和指令"
 
-#: src/window.cr:871
+#: src/window.cr:933
 msgid "L%{level} cache (%{type})"
 msgstr "L%{level} 缓存（%{type}）"
 
-#: src/window.cr:873
+#: src/window.cr:935
 msgid "%{count} × %{size} · %{total} total"
 msgstr "%{count} × %{size} · 总计 %{total}"
 
-#: src/window.cr:875
+#: src/window.cr:937
 msgid "%{size} cache lines"
 msgstr "%{size} 条缓存行"
 
-#: src/window.cr:876
+#: src/window.cr:938
 msgid "%{ways}-way associative"
 msgstr "%{ways} 路组相联"
 
-#: src/window.cr:880
+#: src/window.cr:942
 msgid "Processor features"
 msgstr "处理器功能"
 
-#: src/window.cr:885
+#: src/window.cr:947
 msgid "Processor Features"
 msgstr "处理器功能"
 
-#: src/window.cr:886
+#: src/window.cr:948
 msgid "Characteristics"
 msgstr "特性"
 
-#: src/window.cr:908 src/window.cr:964
+#: src/window.cr:970 src/window.cr:1026
 msgid "Revision"
 msgstr "修订版本"
 
-#: src/window.cr:909
+#: src/window.cr:971
 msgid "Firmware"
 msgstr "固件"
 
-#: src/window.cr:910
+#: src/window.cr:972
 msgid "BIOS vendor"
 msgstr "BIOS 制造商"
 
-#: src/window.cr:911
+#: src/window.cr:973
 msgid "BIOS version"
 msgstr "BIOS 版本"
 
-#: src/window.cr:912
+#: src/window.cr:974
 msgid "BIOS date"
 msgstr "BIOS 日期"
 
-#: src/window.cr:913
+#: src/window.cr:975
 msgid "Boot and security"
 msgstr "启动和安全"
 
-#: src/window.cr:916
+#: src/window.cr:978
 msgid "Legacy BIOS"
 msgstr "传统 BIOS"
 
-#: src/window.cr:919
+#: src/window.cr:981
 msgid "Boot mode"
 msgstr "启动模式"
 
-#: src/window.cr:920
+#: src/window.cr:982
 msgid "Secure Boot"
 msgstr "安全启动"
 
-#: src/window.cr:924
+#: src/window.cr:986
 msgid "Not detected"
 msgstr "未检测到"
 
-#: src/window.cr:926
+#: src/window.cr:988
 msgid "Detected"
 msgstr "已检测到"
 
-#: src/window.cr:930
+#: src/window.cr:992
 msgid "TPM"
 msgstr "TPM"
 
-#: src/window.cr:936
+#: src/window.cr:998
 msgid "Display controller"
 msgstr "显示控制器"
 
-#: src/window.cr:948
+#: src/window.cr:1010
 msgid "GPU model"
 msgstr "GPU 型号"
 
-#: src/window.cr:949
+#: src/window.cr:1011
 msgid "GPU manufacturer"
 msgstr "GPU 制造商"
 
-#: src/window.cr:950
+#: src/window.cr:1012
 msgid "Card manufacturer"
 msgstr "显卡制造商"
 
-#: src/window.cr:951
+#: src/window.cr:1013
 msgid "Board model"
 msgstr "板卡型号"
 
-#: src/window.cr:952
+#: src/window.cr:1014
 msgid "Model group"
 msgstr "型号组"
 
-#: src/window.cr:959
+#: src/window.cr:1021
 msgid "Connected monitors"
 msgstr "已连接的显示器"
 
-#: src/window.cr:961
+#: src/window.cr:1023
 msgid "PCI and driver"
 msgstr "PCI 和驱动程序"
 
-#: src/window.cr:962
+#: src/window.cr:1024
 msgid "PCI ID"
 msgstr "PCI ID"
 
-#: src/window.cr:963
+#: src/window.cr:1025
 msgid "Subsystem ID"
 msgstr "子系统 ID"
 
-#: src/window.cr:965
+#: src/window.cr:1027
 msgid "PCI address"
 msgstr "PCI 地址"
 
-#: src/window.cr:966 src/window.cr:1363 src/window.cr:1399
+#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
 msgid "Kernel driver"
 msgstr "内核驱动程序"
 
-#: src/window.cr:967
+#: src/window.cr:1029
 msgid "Current PCIe link"
 msgstr "当前 PCIe 链路"
 
-#: src/window.cr:967 src/window.cr:968 src/window.cr:969 src/window.cr:972
-#: src/window.cr:975 src/window.cr:977 src/window.cr:980 src/window.cr:982
-#: src/window.cr:983 src/window.cr:984 src/window.cr:985 src/window.cr:987
-#: src/window.cr:988 src/window.cr:989 src/window.cr:991 src/window.cr:997
-#: src/window.cr:1000 src/window.cr:1041 src/window.cr:1043 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1086 src/window.cr:1117 src/window.cr:1132
-#: src/window.cr:1133 src/window.cr:1134 src/window.cr:1135 src/window.cr:1139
-#: src/window.cr:1142 src/window.cr:1143 src/window.cr:1144 src/window.cr:1145
-#: src/window.cr:1151 src/window.cr:1184 src/window.cr:1185 src/window.cr:1207
-#: src/window.cr:1208 src/window.cr:1209 src/window.cr:1267 src/window.cr:1279
-#: src/window.cr:1286 src/window.cr:1293 src/window.cr:1403
+#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
+#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
+#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
+#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
+#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
+#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
+#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
+#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
+#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
+#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
+#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
 msgid "Not reported"
 msgstr "未报告"
 
-#: src/window.cr:969
+#: src/window.cr:1031
 msgid "Maximum PCIe link"
 msgstr "最大 PCIe 链路"
 
-#: src/window.cr:970
+#: src/window.cr:1032
 msgid "Memory and clocks"
 msgstr "内存和时钟"
 
-#: src/window.cr:971
+#: src/window.cr:1033
 msgid "Dedicated video memory"
 msgstr "专用显存"
 
-#: src/window.cr:972
+#: src/window.cr:1034
 msgid "Current GPU clock"
 msgstr "当前 GPU 时钟"
 
-#: src/window.cr:977
+#: src/window.cr:1039
 msgid "Current video memory clock"
 msgstr "当前显存时钟"
 
-#: src/window.cr:982
+#: src/window.cr:1044
 msgid "GPU utilization"
 msgstr "GPU 使用率"
 
-#: src/window.cr:984
+#: src/window.cr:1046
 msgid "GPU power"
 msgstr "GPU 功耗"
 
-#: src/window.cr:986
+#: src/window.cr:1048
 msgid "Graphics APIs"
 msgstr "图形 API"
 
-#: src/window.cr:987
+#: src/window.cr:1049
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: src/window.cr:988
+#: src/window.cr:1050
 msgid "GLSL"
 msgstr "GLSL"
 
-#: src/window.cr:989
+#: src/window.cr:1051
 msgid "OpenGL ES"
 msgstr "OpenGL ES"
 
-#: src/window.cr:990
+#: src/window.cr:1052
 msgid "OpenGL renderer"
 msgstr "OpenGL 渲染器"
 
-#: src/window.cr:991
+#: src/window.cr:1053
 msgid "Vulkan"
 msgstr "Vulkan"
 
-#: src/window.cr:992
+#: src/window.cr:1054
 msgid "Vulkan driver"
 msgstr "Vulkan 驱动程序"
 
-#: src/window.cr:994
+#: src/window.cr:1056
 msgid "Discrete GPU"
 msgstr "独立 GPU"
 
-#: src/window.cr:995
+#: src/window.cr:1057
 msgid "Integrated GPU"
 msgstr "集成 GPU"
 
-#: src/window.cr:996
+#: src/window.cr:1058
 msgid "Virtual GPU"
 msgstr "虚拟 GPU"
 
-#: src/window.cr:999
+#: src/window.cr:1061
 msgid "Vulkan device type"
 msgstr "Vulkan 设备类型"
 
-#: src/window.cr:1000
+#: src/window.cr:1062
 msgid "Vulkan driver version"
 msgstr "Vulkan 驱动程序版本"
 
-#: src/window.cr:1007
+#: src/window.cr:1069
 msgid "Open Disk View"
 msgstr "打开 Disk View"
 
-#: src/window.cr:1034
+#: src/window.cr:1096
 msgid "Capacity"
 msgstr "容量"
 
-#: src/window.cr:1035 src/window.cr:1301 src/window.cr:1334
+#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
 msgid "Type"
 msgstr "类型"
 
-#: src/window.cr:1037 src/window.cr:1181 src/window.cr:1335
+#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
 msgid "Connection"
 msgstr "连接"
 
-#: src/window.cr:1038 src/window.cr:1300
+#: src/window.cr:1100 src/window.cr:1362
 msgid "Device"
 msgstr "设备"
 
-#: src/window.cr:1039
+#: src/window.cr:1101
 msgid "Removable"
 msgstr "可移动"
 
-#: src/window.cr:1041
+#: src/window.cr:1103
 msgid "Warning"
 msgstr "警告"
 
-#: src/window.cr:1041
+#: src/window.cr:1103
 msgid "OK"
 msgstr "正常"
 
-#: src/window.cr:1042
+#: src/window.cr:1104
 msgid "Status (SMART)"
 msgstr "状态（SMART）"
 
-#: src/window.cr:1043
+#: src/window.cr:1105
 msgid "Temperature"
 msgstr "温度"
 
-#: src/window.cr:1044
+#: src/window.cr:1106
 msgid "Power-on hours"
 msgstr "通电时间"
 
-#: src/window.cr:1045
+#: src/window.cr:1107
 msgid "Last updated"
 msgstr "上次更新"
 
-#: src/window.cr:1053
+#: src/window.cr:1115
 msgid "Installed RAM"
 msgstr "已安装内存"
 
-#: src/window.cr:1054
+#: src/window.cr:1116
 msgid "Usable RAM"
 msgstr "可用内存"
 
-#: src/window.cr:1055
+#: src/window.cr:1117
 msgid "Available RAM"
 msgstr "剩余内存"
 
-#: src/window.cr:1057
+#: src/window.cr:1119
 msgid "Swap"
 msgstr "交换空间"
 
-#: src/window.cr:1061
+#: src/window.cr:1123
 msgid "Module %{number}"
 msgstr "模块 %{number}"
 
-#: src/window.cr:1086
+#: src/window.cr:1148
 msgid "Timings (CL–tRCD–tRP–tRAS)"
 msgstr "时序（CL–tRCD–tRP–tRAS）"
 
-#: src/window.cr:1088
+#: src/window.cr:1150
 msgid "Minimum voltage"
 msgstr "最低电压"
 
-#: src/window.cr:1089
+#: src/window.cr:1151
 msgid "Maximum voltage"
 msgstr "最高电压"
 
-#: src/window.cr:1095
+#: src/window.cr:1157
 msgid "Open system settings"
 msgstr "打开系统设置"
 
-#: src/window.cr:1101
+#: src/window.cr:1163
 msgid "Hostname"
 msgstr "主机名"
 
-#: src/window.cr:1104
+#: src/window.cr:1166
 msgid "Runtime environment"
 msgstr "运行环境"
 
-#: src/window.cr:1105
+#: src/window.cr:1167
 msgid "Session type"
 msgstr "会话类型"
 
-#: src/window.cr:1106
+#: src/window.cr:1168
 msgid "System architecture"
 msgstr "系统架构"
 
-#: src/window.cr:1107
+#: src/window.cr:1169
 msgid "Virtual machine"
 msgstr "虚拟机"
 
-#: src/window.cr:1108
+#: src/window.cr:1170
 msgid "Virtualization"
 msgstr "虚拟化"
 
-#: src/window.cr:1109
+#: src/window.cr:1171
 msgid "Container"
 msgstr "容器"
 
-#: src/window.cr:1110
+#: src/window.cr:1172
 msgid "Application format"
 msgstr "应用格式"
 
-#: src/window.cr:1114
+#: src/window.cr:1176
 msgid "Open power settings"
 msgstr "打开电源设置"
 
-#: src/window.cr:1117
+#: src/window.cr:1179
 msgid "Power information"
 msgstr "电源信息"
 
-#: src/window.cr:1122
+#: src/window.cr:1184
 msgid "Power adapter"
 msgstr "电源适配器"
 
-#: src/window.cr:1123 src/window.cr:1411 src/window.cr:1462
+#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
 msgid "Connected"
 msgstr "已连接"
 
-#: src/window.cr:1127
+#: src/window.cr:1189
 msgid "Battery"
 msgstr "电池"
 
-#: src/window.cr:1130 src/window.cr:1354
+#: src/window.cr:1192 src/window.cr:1416
 msgid "Status"
 msgstr "状态"
 
-#: src/window.cr:1132
+#: src/window.cr:1194
 msgid "Charge"
 msgstr "电量"
 
-#: src/window.cr:1134
+#: src/window.cr:1196
 msgid "Full charge capacity"
 msgstr "满充容量"
 
-#: src/window.cr:1135
+#: src/window.cr:1197
 msgid "Design capacity"
 msgstr "设计容量"
 
-#: src/window.cr:1141
+#: src/window.cr:1203
 msgid "Battery health"
 msgstr "电池健康度"
 
-#: src/window.cr:1142
+#: src/window.cr:1204
 msgid "Charge cycles"
 msgstr "充电周期"
 
-#: src/window.cr:1143
+#: src/window.cr:1205
 msgid "Battery power"
 msgstr "电池功率"
 
-#: src/window.cr:1145 src/window.cr:1151
+#: src/window.cr:1207 src/window.cr:1213
 msgid "0 min"
 msgstr "0 分钟"
 
-#: src/window.cr:1146 src/window.cr:1150
+#: src/window.cr:1208 src/window.cr:1212
 msgid "Estimated time to full"
 msgstr "预计充满时间"
 
-#: src/window.cr:1146 src/window.cr:1150
+#: src/window.cr:1208 src/window.cr:1212
 msgid "Estimated time remaining"
 msgstr "预计剩余时间"
 
-#: src/window.cr:1159
+#: src/window.cr:1221
 msgid "Charging"
 msgstr "正在充电"
 
-#: src/window.cr:1160
+#: src/window.cr:1222
 msgid "Discharging"
 msgstr "正在放电"
 
-#: src/window.cr:1161
+#: src/window.cr:1223
 msgid "Fully charged"
 msgstr "已充满"
 
-#: src/window.cr:1162
+#: src/window.cr:1224
 msgid "Not charging"
 msgstr "未在充电"
 
-#: src/window.cr:1168
+#: src/window.cr:1230
 msgid "Open display settings"
 msgstr "打开显示设置"
 
-#: src/window.cr:1169
+#: src/window.cr:1231
 msgid "Monitor"
 msgstr "显示器"
 
-#: src/window.cr:1180 src/window.cr:1338
+#: src/window.cr:1242 src/window.cr:1400
 msgid "Product ID"
 msgstr "产品 ID"
 
-#: src/window.cr:1182 src/window.cr:1434
+#: src/window.cr:1244 src/window.cr:1496
 msgid "Active"
 msgstr "活动"
 
-#: src/window.cr:1184
+#: src/window.cr:1246
 msgid "Current resolution"
 msgstr "当前分辨率"
 
-#: src/window.cr:1185
+#: src/window.cr:1247
 msgid "Current refresh rate"
 msgstr "当前刷新率"
 
-#: src/window.cr:1186
+#: src/window.cr:1248
 msgid "Preferred resolution"
 msgstr "首选分辨率"
 
-#: src/window.cr:1187
+#: src/window.cr:1249
 msgid "Preferred refresh rate"
 msgstr "首选刷新率"
 
-#: src/window.cr:1190
+#: src/window.cr:1252
 msgid "Display size"
 msgstr "显示尺寸"
 
-#: src/window.cr:1192
+#: src/window.cr:1254
 msgid "Diagonal"
 msgstr "对角线"
 
-#: src/window.cr:1194
+#: src/window.cr:1256
 msgid "Supported resolutions"
 msgstr "支持的分辨率"
 
-#: src/window.cr:1199
+#: src/window.cr:1261
 msgid "Monitor %{number}"
 msgstr "显示器 %{number}"
 
-#: src/window.cr:1200
+#: src/window.cr:1262
 msgid "Primary"
 msgstr "主显示器"
 
-#: src/window.cr:1205
+#: src/window.cr:1267
 msgid "Open sound settings"
 msgstr "打开声音设置"
 
-#: src/window.cr:1206
+#: src/window.cr:1268
 msgid "Audio session"
 msgstr "音频会话"
 
-#: src/window.cr:1207
+#: src/window.cr:1269
 msgid "Audio server"
 msgstr "音频服务器"
 
-#: src/window.cr:1208
+#: src/window.cr:1270
 msgid "Default output"
 msgstr "默认输出"
 
-#: src/window.cr:1209
+#: src/window.cr:1271
 msgid "Default input"
 msgstr "默认输入"
 
-#: src/window.cr:1210
+#: src/window.cr:1272
 msgid "Audio device"
 msgstr "音频设备"
 
-#: src/window.cr:1219 src/window.cr:1299 src/window.cr:1397
+#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
 msgid "Name"
 msgstr "名称"
 
-#: src/window.cr:1220
+#: src/window.cr:1282
 msgid "Device ID"
 msgstr "设备 ID"
 
-#: src/window.cr:1222
+#: src/window.cr:1284
 msgid "Driver"
 msgstr "驱动程序"
 
-#: src/window.cr:1223
+#: src/window.cr:1285
 msgid "Codecs"
 msgstr "编解码器"
 
-#: src/window.cr:1267
+#: src/window.cr:1329
 msgid "Sensor readings"
 msgstr "传感器读数"
 
-#: src/window.cr:1276
+#: src/window.cr:1338
 msgid "Temperature %{number}"
 msgstr "温度 %{number}"
 
-#: src/window.cr:1276
+#: src/window.cr:1338
 msgid "Fan %{number}"
 msgstr "风扇 %{number}"
 
-#: src/window.cr:1293
+#: src/window.cr:1355
 msgid "Video devices"
 msgstr "视频设备"
 
-#: src/window.cr:1301
+#: src/window.cr:1363
 msgid "Video capture"
 msgstr "视频采集"
 
-#: src/window.cr:1307 src/window.cr:1332
+#: src/window.cr:1369 src/window.cr:1394
 msgid "Input device"
 msgstr "输入设备"
 
-#: src/window.cr:1318
+#: src/window.cr:1380
 msgid "Open keyboard settings"
 msgstr "打开键盘设置"
 
-#: src/window.cr:1320
+#: src/window.cr:1382
 msgid "Open mouse and touchpad settings"
 msgstr "打开鼠标和触摸板设置"
 
-#: src/window.cr:1326
+#: src/window.cr:1388
 msgid "Keyboard"
 msgstr "键盘"
 
-#: src/window.cr:1327
+#: src/window.cr:1389
 msgid "Mouse"
 msgstr "鼠标"
 
-#: src/window.cr:1328
+#: src/window.cr:1390
 msgid "Gamepad / Joystick"
 msgstr "游戏手柄 / 摇杆"
 
-#: src/window.cr:1329
+#: src/window.cr:1391
 msgid "Touchpad"
 msgstr "触摸板"
 
-#: src/window.cr:1330
+#: src/window.cr:1392
 msgid "Touchscreen"
 msgstr "触摸屏"
 
-#: src/window.cr:1331
+#: src/window.cr:1393
 msgid "Graphics tablet"
 msgstr "绘图板"
 
-#: src/window.cr:1337
+#: src/window.cr:1399
 msgid "Vendor ID"
 msgstr "供应商 ID"
 
-#: src/window.cr:1343
+#: src/window.cr:1405
 msgid "Open network settings"
 msgstr "打开网络设置"
 
-#: src/window.cr:1345
+#: src/window.cr:1407
 msgid "Network adapters"
 msgstr "网络适配器"
 
-#: src/window.cr:1353
+#: src/window.cr:1415
 msgid "Interface"
 msgstr "接口"
 
-#: src/window.cr:1355
+#: src/window.cr:1417
 msgid "Connection profile"
 msgstr "连接配置文件"
 
-#: src/window.cr:1356 src/window.cr:1403
+#: src/window.cr:1418 src/window.cr:1465
 msgid "Link speed"
 msgstr "链路速度"
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Duplex"
 msgstr "双工"
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Full duplex"
 msgstr "全双工"
 
-#: src/window.cr:1358
+#: src/window.cr:1420
 msgid "Half duplex"
 msgstr "半双工"
 
-#: src/window.cr:1360 src/window.cr:1398 src/window.cr:1410
+#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
 msgid "MAC address"
 msgstr "MAC 地址"
 
-#: src/window.cr:1361
+#: src/window.cr:1423
 msgid "Permanent MAC address"
 msgstr "永久 MAC 地址"
 
-#: src/window.cr:1362
+#: src/window.cr:1424
 msgid "MTU"
 msgstr "MTU"
 
-#: src/window.cr:1365
+#: src/window.cr:1427
 msgid "SSID"
 msgstr "SSID"
 
-#: src/window.cr:1366
+#: src/window.cr:1428
 msgid "Access point (BSSID)"
 msgstr "接入点（BSSID）"
 
-#: src/window.cr:1367 src/window.cr:1413
+#: src/window.cr:1429 src/window.cr:1475
 msgid "Signal strength"
 msgstr "信号强度"
 
-#: src/window.cr:1368
+#: src/window.cr:1430
 msgid "Frequency"
 msgstr "频率"
 
-#: src/window.cr:1369
+#: src/window.cr:1431
 msgid "Security"
 msgstr "安全"
 
-#: src/window.cr:1369
+#: src/window.cr:1431
 msgid "Open network"
 msgstr "开放网络"
 
-#: src/window.cr:1378
+#: src/window.cr:1440
 msgid "Open printer settings"
 msgstr "打开打印机设置"
 
-#: src/window.cr:1383
+#: src/window.cr:1445
 msgid "Printer"
 msgstr "打印机"
 
-#: src/window.cr:1388
+#: src/window.cr:1450
 msgid "Open Bluetooth settings"
 msgstr "打开蓝牙设置"
 
-#: src/window.cr:1390
+#: src/window.cr:1452
 msgid "Bluetooth adapters"
 msgstr "蓝牙适配器"
 
-#: src/window.cr:1401
+#: src/window.cr:1463
 msgid "Enabled"
 msgstr "已启用"
 
-#: src/window.cr:1402
+#: src/window.cr:1464
 msgid "Bluetooth version"
 msgstr "蓝牙版本"
 
-#: src/window.cr:1404
+#: src/window.cr:1466
 msgid "Discoverable"
 msgstr "可被发现"
 
-#: src/window.cr:1405
+#: src/window.cr:1467
 msgid "Pairable"
 msgstr "可配对"
 
-#: src/window.cr:1406
+#: src/window.cr:1468
 msgid "Connected devices"
 msgstr "已连接的设备"
 
-#: src/window.cr:1412
+#: src/window.cr:1474
 msgid "Paired"
 msgstr "已配对"
 
-#: src/window.cr:1421
+#: src/window.cr:1483
 msgid "IP addresses"
 msgstr "IP 地址"
 
-#: src/window.cr:1422
+#: src/window.cr:1484
 msgid "Address configuration"
 msgstr "地址配置"
 
-#: src/window.cr:1423 src/window.cr:1477
+#: src/window.cr:1485 src/window.cr:1539
 msgid "DHCP"
 msgstr "DHCP"
 
-#: src/window.cr:1424
+#: src/window.cr:1486
 msgid "Gateway"
 msgstr "网关"
 
-#: src/window.cr:1425
+#: src/window.cr:1487
 msgid "DNS servers"
 msgstr "DNS 服务器"
 
-#: src/window.cr:1426
+#: src/window.cr:1488
 msgid "Search domains"
 msgstr "搜索域"
 
-#: src/window.cr:1434
+#: src/window.cr:1496
 msgid "Inactive"
 msgstr "未活动"
 
-#: src/window.cr:1444
+#: src/window.cr:1506
 msgid "%{days} d %{hours} h %{minutes} min"
 msgstr "%{days} 天 %{hours} 小时 %{minutes} 分钟"
 
-#: src/window.cr:1446
+#: src/window.cr:1508
 msgid "%{hours} h %{minutes} min"
 msgstr "%{hours} 小时 %{minutes} 分钟"
 
-#: src/window.cr:1448
+#: src/window.cr:1510
 msgid "%{minutes} min"
 msgstr "%{minutes} 分钟"
 
-#: src/window.cr:1454
+#: src/window.cr:1516
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: src/window.cr:1455
+#: src/window.cr:1517
 msgid "Bluetooth PAN"
 msgstr "蓝牙 PAN"
 
-#: src/window.cr:1456
+#: src/window.cr:1518
 msgid "Ethernet (LAN)"
 msgstr "以太网（LAN）"
 
-#: src/window.cr:1463
+#: src/window.cr:1525
 msgid "Disconnected"
 msgstr "已断开"
 
-#: src/window.cr:1464
+#: src/window.cr:1526
 msgid "Connecting"
 msgstr "正在连接"
 
-#: src/window.cr:1465
+#: src/window.cr:1527
 msgid "Disconnecting"
 msgstr "正在断开"
 
-#: src/window.cr:1466
+#: src/window.cr:1528
 msgid "Unavailable"
 msgstr "不可用"
 
-#: src/window.cr:1467
+#: src/window.cr:1529
 msgid "Unmanaged"
 msgstr "未受管理"
 
-#: src/window.cr:1468
+#: src/window.cr:1530
 msgid "Connection failed"
 msgstr "连接失败"
 
-#: src/window.cr:1475
+#: src/window.cr:1537
 msgid "Automatic"
 msgstr "自动"
 
-#: src/window.cr:1476
+#: src/window.cr:1538
 msgid "Manual"
 msgstr "手动"
 
-#: src/window.cr:1478
+#: src/window.cr:1540
 msgid "Link-local"
 msgstr "本地链路"
 
-#: src/window.cr:1479
+#: src/window.cr:1541
 msgid "Shared"
 msgstr "共享"
 
-#: src/window.cr:1480
+#: src/window.cr:1542
 msgid "Disabled"
 msgstr "已禁用"
 
-#: src/window.cr:1481
+#: src/window.cr:1543
 msgid "Ignored"
 msgstr "已忽略"
+
+#: src/window.cr:1590
+msgid "Could not open %{app}."
+msgstr "无法打开 %{app}。"
+
+#: src/window.cr:1601 src/window.cr:1609
+msgid "Checking for updates…"
+msgstr "正在检查更新…"
+
+#: src/window.cr:1633
+msgid "Version %{version} is available"
+msgstr "版本 %{version} 可用"
+
+#: src/window.cr:1634
+msgid "Update…"
+msgstr "更新…"
+
+#: src/window.cr:1642
+msgid "System View is up to date (%{version})."
+msgstr "System View 已是最新版本（%{version}）。"
+
+#: src/window.cr:1647
+msgid "Could not check for updates: %{reason}"
+msgstr "无法检查更新：%{reason}"
+
+#: src/window.cr:1662
+msgid "Update Available"
+msgstr "有可用更新"
+
+#: src/window.cr:1678
+msgid "New Version"
+msgstr "新版本"
+
+#: src/window.cr:1684
+msgid "Package"
+msgstr "软件包"
+
+#: src/window.cr:1691
+msgid "What's New"
+msgstr "更新内容"
+
+#: src/window.cr:1747 src/window.cr:1836
+msgid "Later"
+msgstr "稍后"
+
+#: src/window.cr:1751
+msgid "Download & Install"
+msgstr "下载并安装"
+
+#: src/window.cr:1756
+msgid "Restart Now"
+msgstr "立即重启"
+
+#: src/window.cr:1765
+msgid "Cancelling update…"
+msgstr "正在取消更新…"
+
+#: src/window.cr:1787 src/window.cr:1820
+msgid "Downloading update…"
+msgstr "正在下载更新…"
+
+#: src/window.cr:1789
+msgid "Cancel"
+msgstr "取消"
+
+#: src/window.cr:1821
+msgid "Verifying SHA-256 checksum…"
+msgstr "正在验证 SHA-256 校验和…"
+
+#: src/window.cr:1822
+msgid "Installing update…"
+msgstr "正在安装更新…"
+
+#: src/window.cr:1845
+msgid "Update installed. Restart System View to use version %{version}."
+msgstr "更新已安装。请重启 System View 以使用版本 %{version}。"
+
+#: src/window.cr:1854
+msgid "Update failed."
+msgstr "更新失败。"
+
+#: src/window.cr:1870
+msgid "In-app updates are only available for the AppImage package."
+msgstr "应用内更新仅适用于 AppImage 软件包。"
+
+#: src/window.cr:1880
+msgid "Open Release Page"
+msgstr "打开发布页面"
+
+#: src/window.cr:1905
+msgid "Could not open release page."
+msgstr "无法打开发布页面。"
 
 #~ msgid "Refresh"
 #~ msgstr "刷新"
