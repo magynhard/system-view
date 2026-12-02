@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.6 - 2026-12-02
+
+- Add an in-app AppImage updater with daily background checks, an unobtrusive update banner, release notes dialog, mandatory SHA-256 verification, atomic in-place replacement (with `pkexec` fallback), and one-click restart.
+- Add **Check for Updates** to the main menu (opening GNOME Software or KDE Discover directly on System View's page in Flatpak builds, or checking GitHub Releases in AppImage and native builds) plus `--check-update` and `--self-update` CLI options.
+- Move the view refresh action into a dedicated header bar icon button.
+- Speed up Flatpak repository publication with parallel HTTP/1.1 Keep-Alive SHA-256 verification and FTPS directory caching, and fetch `gettext.cr` from its GitHub mirror.
+
 ## 0.4.5 - 2026-11-29
 
 - Add `--help`, `--version`, and headless `--summary` and `--details` reports in plain text or JSON.
