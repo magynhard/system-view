@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.7 - 2026-12-03
+
+- Fix AppImage builds overriding host GSettings schema defaults (such as distro window `button-layout` overrides for minimize/maximize/close buttons) by removing `GSETTINGS_SCHEMA_DIR` and keeping `$APPDIR/usr/share` as a fallback at the end of `XDG_DATA_DIRS`.
+
 ## 0.4.6 - 2026-12-02
 
 - Add an in-app AppImage updater with daily background checks, an unobtrusive update banner, release notes dialog, mandatory SHA-256 verification, atomic in-place replacement (with `pkexec` fallback), and one-click restart.
