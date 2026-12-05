@@ -1,8 +1,9 @@
 # Packaging
 
 This guide covers building the AppImage and Flatpak packages, publishing GitHub
-releases, and operating the signed Flatpak repository. The version in `shard.yml`
-must match the newest AppStream release.
+releases, and operating the signed Flatpak repository. The version in
+`Directory.Build.props` (and `src/SystemView.Core/VersionInfo.cs`) must match
+the newest AppStream release.
 
 ## AppImage
 
@@ -12,9 +13,9 @@ Requires Docker and an x86_64 host:
 make appimage
 ```
 
-The Ubuntu 24.04 builder downloads SHA-256-pinned compiler/tool archives and
-commit-pinned shards, then generates bindings, checks formatting, runs specs,
-installs the application and bundles GTK/libadwaita with linuxdeploy. It embeds
+The Ubuntu 24.04 builder downloads SHA-256-pinned .NET SDK/tool archives and
+NuGet packages, then checks formatting, runs unit tests, publishes a trimmed
+self-contained application bundle and bundles GTK/libadwaita with linuxdeploy. It embeds
 the application icon, a PCI names database and the libdrm AMD model database.
 The runtime hook preserves
 automatic theme and Wayland/X11 selection. Minimum host glibc is 2.39.
@@ -98,8 +99,9 @@ both architectures on native GitHub-hosted runners.
 
 ## Updating inputs
 
-`packaging/sources.json` records archive hashes and exact shard commits. Keep its
-versions and URLs aligned with `shard.lock`, and update the pins whenever
+`packaging/sources.json` records archive hashes and pinned NuGet package
+hashes. Keep its versions aligned with the `PackageReference` entries in
+`src/**/*.csproj` and `tests/**/*.csproj`, and update the pins whenever
 dependencies change. Build images and runtime branches are not pinned to
 bit-for-bit reproducible OS snapshots.
 
@@ -295,7 +297,7 @@ The OSTree artifacts are not attached to releases.
 
 1. Inspect the working tree, remote, release history and CI. Choose an unused
    numeric version without a `v` prefix.
-2. Update `shard.yml`, `CHANGELOG.md` and the AppStream releases in every supported
+2. Update `Directory.Build.props`, `src/SystemView.Core/VersionInfo.cs`, `CHANGELOG.md` and the AppStream releases in every supported
    language. Preserve historical entries.
 3. Run all checks listed in `AGENTS.md`, including UI tests when relevant. Build
    affected packages locally if their inputs or scripts change.
