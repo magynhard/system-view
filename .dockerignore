@@ -1,10 +1,13 @@
 .git
 .idea
-lib
+.vs
+**/bin
+**/obj
 bin
 build
 dist
 .flatpak-builder
+TestResults
 **/*.mo
 **/*.gresource
 **/__pycache__

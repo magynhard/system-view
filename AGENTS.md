@@ -1,166 +1,173 @@
 # System View
 
-Crystal + GTK4/libadwaita hardware overview for Linux, initially based on Disk
-View's project structure. Use English for code, documentation, release notes and
-commit messages. Use conventional commits. Default branch: `master`.
-Application ID: `de.magynhard.SystemView`.
+C# (.NET 10) + GTK4/libadwaita hardware and system overview for Linux (ported
+from the legacy Crystal codebase preserved on `legacy-cr`). Use English for
+code, documentation, release notes and commit messages. Use conventional
+commits. Default branch: `master`. Application ID: `de.magynhard.SystemView`.
 
-## Development
+## Architecture & Development
 
-- `src/inventory.cr`: immutable inventory records and read-only Linux discovery.
-  Keep it independent of GTK and testable with an injected `LinuxFiles` reader.
-  Installed RAM comes from complete cached udev module sizes, never rounded
-  MemTotal or maximum array capacity. Deduplicate shared CPU caches across SMT.
-- `src/app.cr`: production application activation and window construction. Use
-  `activate_signal.connect`, exercise this class directly in UI smoke tests.
-- `src/window.cr`: native Adwaita UI, adaptive sidebar and background discovery.
-- `src/peripherals.cr`: monitor EDID, ALSA audio and input-device metadata.
-- `src/display_config.cr`: bounded read-only GNOME display state, numbering and
-  primary/current-mode matching; keep preferred EDID timings separate.
-- `src/graphics_diagnostics.cr`: bounded optional unprivileged graphics queries;
-  verify PCI attribution, never confuse loader and physical-device API versions.
-- `src/subprocess_output.cr`: GIO child-process I/O for background workers. Do not
-  use Crystal `Process.run`/IO::Memory pipes while GTK occupies the main thread;
-  their copy fibers depend on the blocked default Crystal scheduler.
-- `src/firmware.cr`: fixed authorized dmidecode query and CPU/RAM result parser.
-- `src/ram_identity.cr`, `data/ram-identifiers.json`: embedded RAM prefix mapping;
-  retain only manufacturer and series, without inferring module generation/type.
-- `src/desktop.cr`: active desktop identity and bounded GNOME Shell version query.
-- `src/network.cr`: physical LAN/Wi-Fi links, bounded read-only NetworkManager
-  and BlueZ queries; keep IP/DNS/DHCP scoped to each interface. Never scan, connect
-  or modify settings. Do not infer Bluetooth bitrate from a version number.
-- `src/gtk_runtime.cr`: keep the GTK loop and GC finalizers on the original
-  application thread; use this entry point instead of the generated `app.run`.
-- `src/gtk_async.cr`: GC-safe GTK4 async launcher wrapper (`Gtk::UriLauncher`).
-- `src/updater.cr`: runtime detection (`AppImage`, `Flatpak`, `Native`),
-  24-hour startup update cooldown (`UpdateState`), GitHub Releases API check
-  (via host `curl`/`wget`/`python3` without OpenSSL linking), GLib SHA-256
-  verification, atomic `$APPIMAGE` replacement (in-process or via `pkexec`),
-  relaunch, and host GNOME Software / Discover detection for Flatpak builds.
-- `src/i18n.cr`: gettext integration; initial languages are English and German.
-- `src/metadata.cr`: application identity, version and embedded icon resources.
-- `spec/`: deterministic discovery tests; never depend on the developer's hardware.
-- `tests/ui_smoke.cr`: Xvfb navigation, layout and refresh checks.
-- `tests/discovery_smoke.cr`: real diagnostic child processes with GTK running;
-  keep this regression check independent of installed graphics tools/hardware.
-- `scripts/`, `packaging/`: pinned AppImage and standalone Flatpak builds.
+- `src/SystemView.Core/`: GTK-free domain models, read-only Linux discovery,
+  CLI, export, i18n and updater. May reference `GirCore.Gio-2.0` (GLib/GIO
+  D-Bus and desktop app info) but MUST NEVER reference `GirCore.Gtk-4.0` or
+  `GirCore.Adw-1`, so headless CLI and unit tests work without a display server.
+  - `Models/`: immutable C# records for snapshots, hardware and peripherals.
+  - `Discovery/LinuxFiles.cs`: injectable read-only filesystem abstraction so
+    discovery stays deterministic and testable without depending on developer
+    hardware.
+  - `Discovery/Inventory.cs`: OS, kernel (`uname`), CPU, mainboard, GPUs,
+    drives, memory, power and runtime discovery. Installed RAM comes from
+    complete cached udev module sizes, never rounded `MemTotal` or maximum
+    array capacity. Deduplicate shared CPU caches across SMT.
+  - `Discovery/Peripherals.cs`: monitor EDID, ALSA audio, input-device, sensor
+    and video-capture metadata.
+  - `Discovery/DisplayConfig.cs`: bounded read-only GNOME display state,
+    numbering and primary/current-mode matching; keep preferred EDID timings
+    separate.
+  - `Discovery/GraphicsDiagnostics.cs`: bounded optional unprivileged graphics
+    queries; verify PCI attribution, never confuse loader and physical-device
+    API versions.
+  - `Discovery/SubprocessRunner.cs`: bounded `System.Diagnostics.Process`
+    execution with timeouts and `CancellationToken` support.
+  - `Discovery/Firmware.cs`: fixed authorized `dmidecode --type 4,17` query
+    via `pkexec` and CPU/RAM result parser.
+  - `Discovery/RamIdentifiers.cs`, `data/ram-identifiers.json`: embedded RAM
+    prefix mapping; retain only manufacturer and series, without inferring
+    module generation/type.
+  - `Discovery/DesktopEnvironment.cs`: active desktop identity and bounded
+    GNOME Shell version query.
+  - `Discovery/NetworkDiscovery.cs`: physical LAN/Wi-Fi links, bounded
+    read-only NetworkManager and BlueZ queries via `Gio.DBusConnection`; keep
+    IP/DNS/DHCP scoped to each interface. Never scan, connect or modify
+    settings. Do not infer Bluetooth bitrate from a version number.
+  - `Discovery/PrinterDiscovery.cs`: CUPS discovery via `NativeLibrary.TryLoad`
+    on `libcups.so.2` inside an isolated bounded helper subprocess
+    (`--system-view-list-printers`), never directly inside the GTK process.
+  - `I18n/I18n.cs`: gettext integration via `[LibraryImport]` against
+    `libc`/`libintl` (`setlocale`, `bindtextdomain`, `bind_textdomain_codeset`,
+    `dgettext`) with `%{name}` placeholder formatting compatible with all
+    existing `.po` files in `po/LINGUAS`.
+  - `Json/SystemViewJsonContext.cs`: `System.Text.Json` source generator
+    context (`[JsonSerializable]`) for all JSON serialization/deserialization.
+  - `Updater/`: runtime detection (`AppImage`, `Flatpak`, `Native`), 24-hour
+    startup cooldown (`UpdateState`), GitHub Releases API check and streaming
+    downloads via `.NET HttpClient`, `SHA256` verification, atomic `$APPIMAGE`
+    replacement (in-process or via `pkexec`), relaunch, and host GNOME Software
+    / Discover detection for Flatpak builds.
+- `src/SystemView/`: native GTK4/libadwaita GUI and application entry point.
+  - `Program.cs`: entry dispatcher (CUPS helper mode, non-root GUI guard, CLI).
+  - `Metadata.cs`: application identity, version and embedded GResource loader.
+  - `App.cs`: `Adw.Application` setup, icon theme resource path and window
+    activation; exercised directly in UI smoke tests.
+  - `MainWindow.cs`, `Sections/`, `Widgets/`: imperative GTK4/libadwaita UI
+    modularized by section, responsive `Adw.OverlaySplitView` with breakpoint,
+    asynchronous discovery and periodic live refresh.
+- `tests/SystemView.Tests/`: deterministic xUnit tests; never depend on the
+  developer's hardware.
+- `tests/SystemView.SmokeTests/`: Xvfb GTK4 navigation, layout, screenshot and
+  refresh checks plus a real child-process discovery smoke test while the GTK
+  main loop is running.
 
-Run `make setup` to install shards and generate GI bindings. Generated bindings,
-executables, compiled catalogs and build outputs are ignored. Do not copy Disk
-View's generated files, Git history, release history or mount-management code.
+Keep discovery asynchronous on background threads (`Task.Run`) and marshal all
+GTK updates back to the GTK main thread via `GLib.Functions.IdleAdd`. Refresh
+preserves the current page. Missing hardware information must not prevent other
+sections from loading. Show hardware facts in the UI without data-source rows
+or implementation notes such as where values were read or how shared caches are
+counted.
 
-Keep discovery asynchronous and GTK updates on its main thread. Refresh preserves
-the current page. Use `AdwOverlaySplitView` with a breakpoint for responsive
-navigation. Missing hardware information must not prevent other sections loading.
-Show hardware facts in the UI, without data-source rows or implementation notes
-such as where values were read or how shared caches are counted.
-Bundle new application icons as embedded resources with application-specific
-names. Do not reference icons from the host system's icon theme or external
-resources; icon appearance must remain consistent across devices.
-CPU and RAM share one unlock state for the lifetime of the window. Present locked
-fields blank and disabled, using a pinned AdwBanner with a primary Unlock button;
-do not request authorization again on page changes or refresh.
-The user-authorized additional-details action may run the fixed read-only
-`dmidecode --type 4,17` command via pkexec. Use numeric type IDs; combined keyword
-names are not accepted by dmidecode. Keep the GUI unprivileged,
-make authorization explicit, cancel on close/timeout and never accept arbitrary
+Bundle all application icons as embedded GResource resources with
+application-specific names (`data/system-view.gresource.xml`). Do not reference
+icons from the host system's icon theme or external resources; icon appearance
+must remain consistent across devices.
+
+CPU and RAM share one unlock state for the lifetime of the window. Present
+locked fields blank and disabled, using a pinned `Adw.Banner` with a primary
+Unlock button; do not request authorization again on page changes or refresh.
+The user-authorized additional-details action may run only the fixed read-only
+`dmidecode --type 4,17` command via `pkexec`. Use numeric type IDs; combined
+keyword names are not accepted by `dmidecode`. Keep the GUI unprivileged, make
+authorization explicit, cancel on close/timeout and never accept arbitrary
 commands or arguments. Do not read raw devices or perform mutating actions.
 
 Keep translatable UI messages translated in every language in `po/LINGUAS`; run
-`make generate_locales` after changing messages. `shard.yml` is the version source;
-keep the newest AppStream release synchronized. Use English source strings.
+`make generate_locales` after changing messages. `Directory.Build.props`
+(`<Version>`) is the version source; keep the newest AppStream release in
+`data/de.magynhard.SystemView.metainfo.xml` synchronized. Use English source
+strings.
 
 Relevant checks:
 
 ```sh
+make build
 make test
 make test-packaging
-crystal tool format --check src/ spec/ tests/*.cr
+make test-ui
 make validate-metadata
 python3 scripts/packaging.py verify
-make build
-make test-ui
+dotnet format SystemView.sln --verify-no-changes
 git diff --check
 ```
 
 Run `make test-ui` after UI changes; it generates screenshots under `build/`.
-When changing dependencies, synchronize `packaging/sources.json` with `shard.lock`.
 
-## GTK4 Crystal binding conventions
+Packaging (`scripts/packaging.py`, `packaging/sources.json`,
+`.github/workflows/linux-packages.yml`) uses SHA-256-pinned .NET 10 SDK
+tarballs and NuGet packages for offline AppImage and Flatpak builds. Never
+create tags, GitHub releases, or Flatpak repository publications unless
+explicitly requested.
 
-### Golden rule for API lookups: do not guess
+## GTK4 & Gir.Core Binding Conventions (Mandatory)
 
-Crystal GTK4 bindings adapt method names and enforce strict types. Never infer
-GTK method names from Python, C or Ruby. The actual generated Crystal classes
-and methods are local under `lib/gi-crystal/src/auto/gtk-4.0/` and, for
-libadwaita, `lib/gi-crystal/src/auto/adw-1/`. On a compiler error or unclear
-signature, inspect those files directly before making the next fix, for example:
+### Strictly GTK4 + latest Gir.Core — NEVER GTK3 / GtkSharp
 
-```sh
-rg 'def set_child|def child=' lib/gi-crystal/src/auto/gtk-4.0/
-rg 'activated_signal' lib/gi-crystal/src/auto/gtk-4.0/
-```
+- **ALWAYS** use the latest stable **`GirCore.Adw-1`** NuGet package (and its
+  transitive `GirCore.Gtk-4.0`, `GirCore.Gio-2.0`, `GirCore.Gdk-4.0`,
+  `GirCore.GLib-2.0` packages) targeting GTK4 and libadwaita 1.
+- **NEVER** install, reference, or import legacy GTK3 or **GtkSharp** packages
+  (`GtkSharp`, `GdkSharp`, `GLibSharp`, `AtkSharp`, `PangoSharp`, `CairoSharp`)
+  or use GTK3-era APIs (`PackStart`, `PackEnd`, `Add`, `ShowAll`,
+  `MessageDialog`, `Dialog.Run`, `Application.Invoke`).
+- Target classic `.NET 10` (`net10.0`) without NativeAOT (`PublishAot` is not
+  used).
+
+### Golden rule for Gir.Core API lookups: do not guess
+
+Gir.Core C# bindings map GObject APIs with specific method names, `New(...)`
+factories, properties and typed `On...` events. Never guess method names from
+C, Python, Crystal or GtkSharp. Inspect the actual exported types and member
+signatures in the installed Gir.Core assemblies under
+`~/.nuget/packages/gircore.*/0.8.1/lib/net10.0/*.dll` (for example via a quick
+reflection lookup against `Adw-1.dll`, `Gtk-4.0.dll`, `Gio-2.0.dll` or
+`GLib-2.0.dll`) before making fixes.
 
 ### Required conventions
 
-1. Use GTK4 only. Use `box.append(widget)`, `window.child = widget` or
-   `container.child = widget`, never GTK3 `pack_start`/`add`. Do not use
-   `widget.show_all`. Use `Gtk::AlertDialog`/`Adw::AlertDialog` rather than the
-   deprecated `Gtk::MessageDialog`/synchronous `dialog.run`.
-2. Connect generated signals with `_signal`, not strings such as
-   `.connect("clicked")`:
-   ```crystal
-   button.clicked_signal.connect do
-     # Handler
-   end
+1. **GTK4 + libadwaita only:** Use `box.Append(widget)`,
+   `window.SetContent(widget)`, `container.SetChild(widget)` / `Child`
+   properties, and `Adw.AlertDialog` instead of deprecated GTK3 APIs.
+2. **Typed Gir.Core events:** Subscribe to generated C# events such as
+   `app.OnActivate += ...`, `button.OnClicked += ...`,
+   `listBox.OnRowSelected += ...`, `window.OnCloseRequest += ...`.
+3. **Imperative UI construction:** Build widgets imperatively in modular C#
+   classes under `src/SystemView/Sections/` and `src/SystemView/Widgets/`.
+4. **Thread safety:** GTK4 is not thread-safe. Never touch widgets from
+   `Task.Run` or thread-pool callbacks. Marshal every UI update back to the GTK
+   main loop with `GLib.Functions.IdleAdd`:
+   ```csharp
+   GLib.Functions.IdleAdd(GLib.Constants.PRIORITY_DEFAULT_IDLE, () =>
+   {
+       label.SetText(result);
+       return false;
+   });
    ```
-3. For GObjects such as those returned by `Gtk::Builder`, use generated
-   `.cast`/`.cast?`, not a plain Crystal `.as(Gtk::Label)` on a C pointer:
-   ```crystal
-   label = Gtk::Label.cast(builder["my_label"])
-   ```
-   Unsafe GVariant/container FFI may instead use the typed wrapper constructor
-   with an explicit transfer, as in `src/network.cr`.
-4. Custom widgets inherit from the appropriate GTK/libadwaita class and use the
-   generated GObject annotations/macros such as `@[GObject::Property]` and
-   `@[GObject::Virtual]` for overrides. Do not hand-write C vtables. Do not assume
-   an `@[Gtk::UiTemplate]` macro exists in these bindings; verify generated/local
-   helpers before use. Verify virtual activation in an application smoke test;
-   prefer explicit signal connections for app lifecycle actions.
-5. GTK4 is not thread-safe. Never access widgets from background fibers. Return
-   all UI updates to the GTK main-loop thread with `GLib.idle_add` (return `false`
-   for one-shot callbacks) or a repeating main-loop source that receives worker
-   results. Raw discovery workers need `Fiber::ExecutionContext::Isolated`.
-   ```crystal
-   GLib.idle_add do
-     label.text = result
-     false
-   end
-   ```
-
-After every code change run `crystal build src/system-view.cr --no-codegen`.
-`src/main.cr` is not this project's entry point. Read the complete compiler
-output, including expected/actual types, use `--error-trace` when needed, and
-inspect the generated signatures before making the next change.
-
-## Releases
-
-The full procedure is in [doc/packaging.md](doc/packaging.md#github-releases).
-When the user requests a release:
-
-1. Inspect Git status/diff, remote state, existing tags/releases and CI. Choose an
-   unused numeric version (no `v` prefix).
-2. Update `shard.yml`, prepend a dated `CHANGELOG.md` entry and add matching
-   AppStream release notes in all supported languages. Preserve history.
-3. Run the checks above and locally test affected package builds.
-4. Commit the intended changes and push to `master`; wait for `Linux packages`
-   on that exact commit to pass both package jobs.
-5. Create/push an annotated numeric version tag on that tested commit. Publish
-   with `gh release create --verify-tag`, an explicit title and release notes.
-6. Watch the release-triggered run with `gh run watch RUN_ID --exit-status`.
-7. Verify the published release contains versioned x86_64 `.AppImage`, `.flatpak`
-   and a separate `.sha256` for each. Return the URL and accurate CI/asset status.
-
-Ordinary pushes/PRs/manual runs only upload workflow artifacts. Published
-releases trigger automatic asset uploads after both package jobs pass. CI does
-not publish to Flathub. Commits, tags and publication require a user request.
+5. **Compile-check after every edit:** Run `dotnet build` after every code
+   change and read the full compiler diagnostics before making the next fix.
+6. **Linux pseudo-files & native env vars:** Never use `File.ReadAllBytes` on
+   `/sys/` or `/proc/` files (Linux reports `st_size=4096` even for shorter
+   values, causing `EndOfStreamException` in .NET); read sequentially via
+   `FileStream.CopyTo(MemoryStream)` as in `LinuxFiles`. Keep `GirCoreInit`
+   (`GLib`/`GObject`/`Gio.Module.Initialize()`) in `SystemView.Core` so
+   headless CLI and unit tests always resolve GLib/GIO shared libraries. When a
+   native library (`libintl`/`libgio`) must observe an updated environment
+   variable in-process, call libc `setenv(3)` in addition to
+   `Environment.SetEnvironmentVariable`.

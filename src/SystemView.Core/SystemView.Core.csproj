@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SystemView.Core</RootNamespace>
+    <AssemblyName>SystemView.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- GLib/GIO bindings only (GTK-free for headless CLI and deterministic unit tests).
+         NEVER reference GTK3 or GtkSharp packages. -->
+    <PackageReference Include="GirCore.Gio-2.0" Version="0.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="../../data/ram-identifiers.json" LogicalName="ram-identifiers.json" />
+  </ItemGroup>
+</Project>

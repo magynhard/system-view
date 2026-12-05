@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SystemView</RootNamespace>
+    <AssemblyName>system-view</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../SystemView.Core/SystemView.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Always use the latest GirCore GTK4 + libadwaita bindings.
+         NEVER install or reference legacy GTK3 or GtkSharp packages. -->
+    <PackageReference Include="GirCore.Adw-1" Version="0.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <GResourceInputs Include="../../data/system-view.gresource.xml;../../data/icons/*.svg" />
+    <EmbeddedResource Include="../../data/system-view.gresource" LogicalName="system-view.gresource" />
+  </ItemGroup>
+
+  <Target Name="CompileGResources" BeforeTargets="AssignTargetPaths;PrepareResources" Inputs="@(GResourceInputs)" Outputs="../../data/system-view.gresource">
+    <Exec Command="glib-compile-resources --sourcedir=../../data --target=../../data/system-view.gresource ../../data/system-view.gresource.xml" />
+  </Target>
+</Project>
