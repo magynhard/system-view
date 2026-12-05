@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 - 2026-12-05
+
+- Port System View from Crystal to C# (.NET 10) using the latest Gir.Core GTK4 and libadwaita bindings while keeping full Linux hardware discovery, CLI, export, updater, and localization parity.
+
 ## 0.4.7 - 2026-12-03
 
 - Fix AppImage builds overriding host GSettings schema defaults (such as distro window `button-layout` overrides for minimize/maximize/close buttons) by removing `GSETTINGS_SCHEMA_DIR` and keeping `$APPDIR/usr/share` as a fallback at the end of `XDG_DATA_DIRS`.

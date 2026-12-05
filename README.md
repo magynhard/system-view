@@ -4,8 +4,8 @@
 
 # System View
 
-[![GitHub Release](https://img.shields.io/github/v/release/magynhard/system-view.cr?style=plastic&color=blue&label=GitHub&logo=github)](https://github.com/magynhard/system-view.cr/releases)
-[![Crystal](https://img.shields.io/badge/_-Crystal-Sub?style=plastic&color=gray&logo=crystal&logoColor=white)](https://crystal-lang.org/)
+[![GitHub Release](https://img.shields.io/github/v/release/magynhard/system-view?style=plastic&color=blue&label=GitHub&logo=github)](https://github.com/magynhard/system-view/releases)
+[![.NET](https://img.shields.io/badge/_-.NET%2010-512BD4?style=plastic&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![GTK](https://img.shields.io/badge/_-GTK4-Sub?style=plastic&color=gray&logo=gtk&logoColor=green)](https://www.gtk.org/)
 [![libadwaita](https://img.shields.io/badge/_-libadwaita-Sub?style=plastic&color=gray&logo=gnome&logoColor=white)](https://gnome.pages.gitlab.gnome.org/libadwaita/)
 [![Linux](https://img.shields.io/badge/_-Linux-Sub?style=plastic&color=gray&logo=linux&logoColor=white)](#requirements)
@@ -47,7 +47,7 @@ flatpak install --user --from https://flatpak.magynhard.de/system-view/de.magynh
 
 ### Install standalone packages
 
-**[Download the latest release](https://github.com/magynhard/system-view.cr/releases/latest)**
+**[Download the latest release](https://github.com/magynhard/system-view/releases/latest)**
 to install a standalone package. These packages do not receive updates from the
 signed repository. To update, download the new release and install the new
 Flatpak bundle or replace the old AppImage.
