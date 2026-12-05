@@ -84,6 +84,8 @@ public static class SubprocessRunner
             throw new ArgumentException("At least one argument (executable) is required.", nameof(arguments));
         }
 
+        cancellationToken.ThrowIfCancellationRequested();
+
         using var cts = timeout.HasValue
             ? CancellationTokenSource.CreateLinkedTokenSource(cancellationToken)
             : null;
@@ -223,6 +225,11 @@ public static class SubprocessRunner
         {
             process.WaitForExitAsync(effectiveToken).GetAwaiter().GetResult();
             Task.WaitAll(stdoutTask, stderrTask);
+            cancellationToken.ThrowIfCancellationRequested();
+            if (effectiveToken.IsCancellationRequested)
+            {
+                return new CommandResult(124, stdoutBuilder.ToString(), stderrBuilder.ToString());
+            }
         }
         catch (OperationCanceledException)
         {
