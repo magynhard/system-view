@@ -35,29 +35,33 @@ class PackagingTests(unittest.TestCase):
             self.assertFalse((snapshot / ".env.local").exists())
             self.assertTrue((snapshot / "safe.txt").exists())
 
-    def test_shard_pins_and_appstream_version_match(self):
+    def test_nuget_pins_and_appstream_version_match(self):
         self.assertRegex(packaging.verify(), r"^\d+\.\d+\.\d+(?:[-+].+)?$")
 
     def test_appstream_references_the_project_screenshot(self):
         metadata = ET.parse(ROOT / "data/de.magynhard.SystemView.metainfo.xml")
         screenshot = metadata.find("./screenshots/screenshot[@type='default']/image")
         self.assertIsNotNone(screenshot)
-        self.assertEqual(screenshot.text, "https://raw.githubusercontent.com/magynhard/system-view.cr/master/doc/screenshot.png")
+        self.assertEqual(screenshot.text, "https://raw.githubusercontent.com/magynhard/system-view/master/doc/screenshot.png")
         self.assertTrue((ROOT / "doc/screenshot.png").is_file())
 
     def test_downloads_have_sha256_and_https(self):
-        sources = [packaging.PINS[name] for name in ("gc", "mesa_demos", "vulkan_tools", "linuxdeploy", "gtk_plugin", "appimage_runtime")]
-        sources += [packaging.PINS["crystal"][arch] for arch in ("x86_64", "aarch64")]
+        sources = [packaging.PINS[name] for name in ("mesa_demos", "vulkan_tools", "linuxdeploy", "gtk_plugin", "appimage_runtime")]
+        sources += [packaging.PINS["dotnet"][arch] for arch in ("x86_64", "aarch64")]
+        sources += list(packaging.PINS["nuget"])
         for source in sources:
             self.assertRegex(source["sha256"], r"^[a-f0-9]{64}$")
             self.assertTrue(source["url"].startswith("https://"))
 
-    def test_lock_drift_is_rejected(self):
+    def test_package_reference_drift_is_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            (root / "shard.lock").write_text((ROOT / "shard.lock").read_text().replace("0.26.0", "0.25.0"))
-            (root / "shard.yml").write_text((ROOT / "shard.yml").read_text())
-            with self.assertRaisesRegex(ValueError, "gi-crystal"):
+            (root / "Directory.Build.props").write_text((ROOT / "Directory.Build.props").read_text())
+            (root / "src/SystemView").mkdir(parents=True)
+            (root / "tests").mkdir(parents=True)
+            csproj = (ROOT / "src/SystemView/SystemView.csproj").read_text().replace("0.8.1", "0.8.0")
+            (root / "src/SystemView/SystemView.csproj").write_text(csproj)
+            with self.assertRaisesRegex(ValueError, "gircore.adw-1"):
                 packaging.verify(root)
 
     def test_manifest_has_read_only_host_access_and_offline_sources(self):
@@ -83,14 +87,14 @@ class PackagingTests(unittest.TestCase):
                 self.assertNotIn(permission, permissions)
             self.assertFalse(manifest["separate-locales"])
             module = manifest["modules"][-1]
-            self.assertEqual([item["name"] for item in manifest["modules"]], ["bdw-gc", "glxinfo", "vulkaninfo", "system-view"])
+            self.assertEqual([item["name"] for item in manifest["modules"]], ["glxinfo", "vulkaninfo", "system-view"])
             self.assertEqual(module["name"], "system-view")
-            git_sources = [source for source in module["sources"] if source["type"] == "git"]
-            self.assertEqual(len(git_sources), len(packaging.PINS["shards"]))
-            for source in git_sources:
-                self.assertRegex(source["commit"], r"^[a-f0-9]{40}$")
+            nuget_sources = [source for source in module["sources"] if source["type"] == "file"]
+            self.assertEqual(len(nuget_sources), len(packaging.PINS["nuget"]))
+            for source in nuget_sources:
+                self.assertRegex(source["sha256"], r"^[a-f0-9]{64}$")
             snapshot = Path(module["sources"][0]["path"])
-            for name in (".git", "lib", "bin", "build", "dist"):
+            for name in (".git", "bin", "obj", "build", "dist"):
                 self.assertFalse((snapshot / name).exists(), name)
 
     def test_appimage_preserves_system_theme_and_display_backend(self):

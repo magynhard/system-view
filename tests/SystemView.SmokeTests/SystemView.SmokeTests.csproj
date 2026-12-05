@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>SystemView.SmokeTests</RootNamespace>
+    <AssemblyName>SystemView.SmokeTests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/SystemView/SystemView.csproj" />
+    <Compile Include="../SystemView.Tests/Support/*.cs" LinkBase="Support" />
+  </ItemGroup>
+</Project>

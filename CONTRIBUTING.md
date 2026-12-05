@@ -2,33 +2,35 @@
 
 ## Development setup
 
-Building from source requires Crystal **1.21+**, Shards, GTK **4.12+**,
-libadwaita **1.5+**, GObject Introspection, gettext, pkg-config and C build tools.
+Building from source requires the **.NET 10 SDK**, GTK **4.12+**,
+libadwaita **1.5+**, `glib-compile-resources`, GNU `gettext`, and desktop
+metadata validators (`appstreamcli`, `desktop-file-validate`).
 
 On Arch Linux / Manjaro:
 
 ```sh
-sudo pacman -S --needed crystal shards gtk4 libadwaita gobject-introspection \
-  gettext pkgconf base-devel gc pcre2 libyaml hwdata appstream desktop-file-utils
+sudo pacman -S --needed dotnet-sdk gtk4 libadwaita gettext hwdata \
+  appstream desktop-file-utils
 ```
 
 On Debian / Ubuntu 24.04 or newer:
 
 ```sh
-sudo apt install build-essential pkg-config libgtk-4-dev libadwaita-1-dev \
-  libgirepository1.0-dev gobject-introspection libgc-dev libpcre2-dev libyaml-dev \
-  gettext pci.ids appstream desktop-file-utils
+sudo apt install libgtk-4-1 libadwaita-1-0 libglib2.0-dev-bin gettext \
+  pci.ids appstream desktop-file-utils
 ```
 
-Install a compatible Crystal compiler and Shards separately if needed. Then run:
+Install the .NET 10 SDK separately if your distribution does not package it.
+Then run:
 
 ```sh
 make setup
 make run
 ```
 
-`make setup` installs dependencies and generates the GTK bindings. `make build`
-creates `bin/system-view`; `make install PREFIX="$HOME/.local"` installs it for
+`make setup` restores NuGet packages. `make build` builds the solution,
+`make publish` creates a standalone self-contained single-file binary at
+`bin/system-view`, and `make install PREFIX="$HOME/.local"` installs it for
 your user.
 
 To start the application in English regardless of the system language:
@@ -57,7 +59,7 @@ Flatpak repository.
 ```sh
 make test
 make test-packaging
-crystal tool format --check src/ spec/ tests/*.cr
+dotnet format SystemView.sln --verify-no-changes
 make validate-metadata
 python3 scripts/packaging.py verify
 make build

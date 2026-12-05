@@ -231,8 +231,8 @@
   </description>
   <launchable type="desktop-id">de.magynhard.SystemView.desktop</launchable>
   <translation type="gettext">de.magynhard.SystemView</translation>
-  <url type="homepage">https://github.com/magynhard/system-view.cr</url>
-  <url type="bugtracker">https://github.com/magynhard/system-view.cr/issues</url>
+  <url type="homepage">https://github.com/magynhard/system-view</url>
+  <url type="bugtracker">https://github.com/magynhard/system-view/issues</url>
   <content_rating type="oars-1.1"/>
   <supports><control>keyboard</control><control>pointing</control><control>touch</control></supports>
   <screenshots>
@@ -281,10 +281,58 @@
       <caption xml:lang="bn">System View-এ হার্ডওয়্যারের সারাংশ ও নেভিগেশন</caption>
       <caption xml:lang="ur">System View میں ہارڈویئر کا خلاصہ اور نیویگیشن</caption>
       <caption xml:lang="ta">System View-இல் வன்பொருள் சுருக்கமும் வழிசெலுத்தலும்</caption>
-      <image>https://raw.githubusercontent.com/magynhard/system-view.cr/master/doc/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/magynhard/system-view/master/doc/screenshot.png</image>
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.5.0" date="2026-12-05">
+      <description>
+        <p>Ported System View to C# (.NET 10) with Gir.Core GTK4 and libadwaita bindings, keeping all hardware sections, CLI reports, updater workflows, and translations.</p>
+        <p xml:lang="de">System View wurde auf C# (.NET 10) mit Gir.Core GTK4- und libadwaita-Bindings portiert und behält alle Hardware-Ansichten, CLI-Berichte, Update-Funktionen und Übersetzungen bei.</p>
+        <p xml:lang="ar">تم نقل System View إلى C# (.NET 10) باستخدام ارتباطات Gir.Core لـ GTK4 وlibadwaita مع الحفاظ على جميع أقسام العتاد وتقارير سطر الأوامر وآليات التحديث والترجمات.</p>
+        <p xml:lang="bg">System View беше портиран на C# (.NET 10) с Gir.Core GTK4 и libadwaita връзки, като запазва всички хардуерни секции, CLI отчети, механизми за обновяване и преводи.</p>
+        <p xml:lang="bn">Gir.Core GTK4 এবং libadwaita বাইন্ডিংসহ System View-কে C# (.NET 10)-এ পোর্ট করা হয়েছে, যেখানে সব হার্ডওয়্যার সেকশন, CLI রিপোর্ট, আপডেটার ও অনুবাদ অক্ষুণ্ণ রাখা হয়েছে।</p>
+        <p xml:lang="cs">System View byl portován do C# (.NET 10) s vazbami Gir.Core pro GTK4 a libadwaita při zachování všech hardwarových sekcí, CLI sestav, aktualizací a překladů.</p>
+        <p xml:lang="da">System View er blevet porteret til C# (.NET 10) med Gir.Core GTK4- og libadwaita-bindinger og bevarer alle hardwaresektioner, CLI-rapporter, opdateringsfunktioner og oversættelser.</p>
+        <p xml:lang="el">Το System View μεταφέρθηκε σε C# (.NET 10) με δεσμεύσεις Gir.Core για GTK4 και libadwaita, διατηρώντας όλες τις ενότητες υλικού, τις αναφορές CLI, τις ενημερώσεις και τις μεταφράσεις.</p>
+        <p xml:lang="es">System View se ha portado a C# (.NET 10) con los enlaces Gir.Core para GTK4 y libadwaita, conservando todas las secciones de hardware, los informes de CLI, las actualizaciones y las traducciones.</p>
+        <p xml:lang="et">System View on porditud C# (.NET 10) platvormile koos Gir.Core GTK4 ja libadwaita sidumistega, säilitades kõik riistvarajaotised, CLI-aruanded, uuendused ja tõlked.</p>
+        <p xml:lang="fa">برنامهٔ System View به C# (.NET 10) با پیوندهای Gir.Core برای GTK4 و libadwaita منتقل شد و تمام بخش‌های سخت‌افزاری، گزارش‌های خط فرمان، سازوکارهای به‌روزرسانی و ترجمه‌ها حفظ شدند.</p>
+        <p xml:lang="fi">System View on siirretty C#:lle (.NET 10) Gir.Core GTK4- ja libadwaita-sidoksilla säilyttäen kaikki laitteisto-osiot, komentoriviraportit, päivitystoiminnot ja käännökset.</p>
+        <p xml:lang="fr">System View a été porté vers C# (.NET 10) avec les liaisons Gir.Core pour GTK4 et libadwaita, en conservant toutes les sections matérielles, les rapports CLI, les mises à jour et les traductions.</p>
+        <p xml:lang="ga">Aistríodh System View go C# (.NET 10) le ceangail Gir.Core GTK4 agus libadwaita, ag caomhnú gach rannóg crua-earraí, tuairiscí CLI, nuashonruithe agus aistriúcháin.</p>
+        <p xml:lang="he">‏System View הוסב ל־C# (.NET 10) עם קישורי Gir.Core ל־GTK4 ול־libadwaita, תוך שמירה על כל סעיפי החומרה, דוחות שורת הפקודה, מנגנוני העדכון והתרגומים.</p>
+        <p xml:lang="hi">System View को Gir.Core GTK4 और libadwaita बाइंडिंग के साथ C# (.NET 10) में पोर्ट किया गया है, जिसमें सभी हार्डवेयर अनुभाग, CLI रिपोर्ट, अपडेटर कार्यप्रवाह और अनुवाद सुरक्षित हैं।</p>
+        <p xml:lang="hr">System View je prenesen na C# (.NET 10) s Gir.Core GTK4 i libadwaita vezanjima, uz očuvanje svih hardverskih odjeljaka, CLI izvještaja, ažuriranja i prijevoda.</p>
+        <p xml:lang="hu">A System View C# (.NET 10) alapokra került Gir.Core GTK4 és libadwaita kötésekkel, megőrizve minden hardveres nézetet, CLI-jelentést, frissítési funkciót és fordítást.</p>
+        <p xml:lang="id">System View telah diporting ke C# (.NET 10) dengan binding Gir.Core GTK4 dan libadwaita, mempertahankan seluruh bagian perangkat keras, laporan CLI, alur pembaruan, dan terjemahan.</p>
+        <p xml:lang="is">System View hefur verið flutt yfir í C# (.NET 10) með Gir.Core GTK4 og libadwaita tengingum, með öllum vélbúnaðarkafla, skipanalínuskýrslum, uppfærsluferlum og þýðingum óbreyttum.</p>
+        <p xml:lang="it">System View è stato portato su C# (.NET 10) con i binding Gir.Core per GTK4 e libadwaita, mantenendo tutte le sezioni hardware, i report CLI, gli aggiornamenti e le traduzioni.</p>
+        <p xml:lang="ja">System View を Gir.Core GTK4 および libadwaita バインディングを用いた C# (.NET 10) へ移植し、すべてのハードウェア項目、CLI レポート、更新機能、翻訳を維持しました。</p>
+        <p xml:lang="ko">System View를 Gir.Core GTK4 및 libadwaita 바인딩을 사용하는 C# (.NET 10)으로 포팅했으며, 모든 하드웨어 섹션, CLI 보고서, 업데이트 기능 및 번역을 유지했습니다.</p>
+        <p xml:lang="lt">„System View“ perkelta į C# (.NET 10) su „Gir.Core“ GTK4 ir „libadwaita“ sąsajomis, išsaugant visas aparatinės įrangos skiltis, CLI ataskaitas, atnaujinimo funkcijas ir vertimus.</p>
+        <p xml:lang="lv">System View ir pārnests uz C# (.NET 10) ar Gir.Core GTK4 un libadwaita sasaistēm, saglabājot visas aparatūras sadaļas, CLI pārskatus, atjaunināšanas darbplūsmas un tulkojumus.</p>
+        <p xml:lang="ms">System View telah dialihkan ke C# (.NET 10) dengan pengikatan Gir.Core GTK4 dan libadwaita, mengekalkan semua bahagian perkakasan, laporan CLI, aliran kemas kini dan terjemahan.</p>
+        <p xml:lang="nb">System View er portert til C# (.NET 10) med Gir.Core GTK4- og libadwaita-bindinger, og beholder alle maskinvareseksjoner, CLI-rapporter, oppdateringsfunksjoner og oversettelser.</p>
+        <p xml:lang="nl">System View is geport naar C# (.NET 10) met Gir.Core GTK4- en libadwaita-bindings, met behoud van alle hardwaresecties, CLI-rapporten, updatefuncties en vertalingen.</p>
+        <p xml:lang="pl">Przeniesiono System View na C# (.NET 10) z powiązaniami Gir.Core dla GTK4 i libadwaita, zachowując wszystkie sekcje sprzętowe, raporty CLI, mechanizmy aktualizacji i tłumaczenia.</p>
+        <p xml:lang="pt">O System View foi portado para C# (.NET 10) com as ligações Gir.Core para GTK4 e libadwaita, mantendo todas as secções de hardware, relatórios CLI, atualizações e traduções.</p>
+        <p xml:lang="pt_BR">O System View foi portado para C# (.NET 10) com bindings Gir.Core para GTK4 e libadwaita, mantendo todas as seções de hardware, relatórios CLI, fluxos de atualização e traduções.</p>
+        <p xml:lang="ro">System View a fost portat în C# (.NET 10) cu legături Gir.Core pentru GTK4 și libadwaita, păstrând toate secțiunile hardware, rapoartele CLI, fluxurile de actualizare și traducerile.</p>
+        <p xml:lang="ru">System View перенесён на C# (.NET 10) с привязками Gir.Core для GTK4 и libadwaita с сохранением всех разделов оборудования, отчётов CLI, функций обновления и переводов.</p>
+        <p xml:lang="sk">System View bol portovaný do C# (.NET 10) s väzbami Gir.Core pre GTK4 a libadwaita pri zachovaní všetkých hardvérových sekcií, CLI zostáv, aktualizácií a prekladov.</p>
+        <p xml:lang="sr">System View је пренесен на C# (.NET 10) са Gir.Core GTK4 и libadwaita везама, уз очување свих хардверских одељака, CLI извештаја, токова ажурирања и превода.</p>
+        <p xml:lang="sv">System View har porterats till C# (.NET 10) med Gir.Core GTK4- och libadwaita-bindningar och behåller alla hårdvarusektioner, CLI-rapporter, uppdateringsflöden och översättningar.</p>
+        <p xml:lang="ta">Gir.Core GTK4 மற்றும் libadwaita பிணைப்புகளுடன் System View C# (.NET 10)-க்கு மாற்றப்பட்டுள்ளது; அனைத்து வன்பொருள் பிரிவுகள், CLI அறிக்கைகள், புதுப்பிப்பு செயல்முறைகள் மற்றும் மொழிபெயர்ப்புகள் தொடர்ந்து வழங்கப்படுகின்றன.</p>
+        <p xml:lang="th">พอร์ต System View ไปยัง C# (.NET 10) ด้วยไบน์ดิง Gir.Core สำหรับ GTK4 และ libadwaita โดยคงส่วนข้อมูลฮาร์ดแวร์ รายงาน CLI ระบบอัปเดต และคำแปลทั้งหมดไว้ครบถ้วน</p>
+        <p xml:lang="tr">System View, Gir.Core GTK4 ve libadwaita bağlayıcılarıyla C# (.NET 10) platformuna taşındı; tüm donanım bölümleri, CLI raporları, güncelleme iş akışları ve çeviriler korundu.</p>
+        <p xml:lang="uk">System View портовано на C# (.NET 10) з прив’язками Gir.Core для GTK4 і libadwaita зі збереженням усіх розділів обладнання, звітів CLI, механізмів оновлення та перекладів.</p>
+        <p xml:lang="ur">System View کو Gir.Core GTK4 اور libadwaita بائنڈنگز کے ساتھ C# (.NET 10) میں پورٹ کر دیا گیا ہے، جبکہ تمام ہارڈویئر حصے، CLI رپورٹس، اپ ڈیٹر ورک فلو اور تراجم برقرار رکھے گئے ہیں۔</p>
+        <p xml:lang="vi">System View đã được chuyển sang C# (.NET 10) với thư viện liên kết Gir.Core GTK4 và libadwaita, giữ nguyên toàn bộ mục phần cứng, báo cáo CLI, quy trình cập nhật và bản dịch.</p>
+        <p xml:lang="zh_CN">System View 已使用 Gir.Core GTK4 与 libadwaita 绑定移植至 C# (.NET 10)，完整保留所有硬件视图、CLI 报告、更新流程与多语言翻译。</p>
+        <p xml:lang="zh_TW">System View 已透過 Gir.Core GTK4 與 libadwaita 繫結移植至 C# (.NET 10)，完整保留所有硬體頁面、CLI 報告、更新流程與多語系翻譯。</p>
+      </description>
+    </release>
     <release version="0.4.7" date="2026-12-03">
       <description>
         <p>Fixed AppImage builds overriding host GSettings schema defaults so desktop window controls (minimize, maximize, close) and distribution defaults are preserved.</p>
