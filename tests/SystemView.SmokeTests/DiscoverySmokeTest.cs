@@ -69,6 +69,7 @@ public static partial class DiscoverySmokeTest
                     NetworkLoader = () => new Connectivity(),
                     DisplayLoader = monitors => DisplayConfig.Enrich(monitors, null),
                     AutoCheckUpdates = false,
+                    AutoInstallCliCommand = false,
                 });
 
                 var ticks = 0;

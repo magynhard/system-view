@@ -16,21 +16,20 @@ public static class UpdateDialogs
         }
 
         var provider = Gtk.CssProvider.New();
-        provider.LoadFromString("""
-            .update-notes-view {
-              font-family: monospace;
-              font-size: 0.9em;
-              padding: 10px;
-              border-radius: 8px;
-              background-color: alpha(currentColor, 0.05);
-            }
-            .update-error-card {
-              padding: 10px 14px;
-              border-radius: 8px;
-              background-color: alpha(@error_color, 0.12);
-              border: 1px solid alpha(@error_color, 0.35);
-            }
-            """);
+        provider.LoadFromString(
+            ".update-notes-view {\n" +
+            "  font-family: monospace;\n" +
+            "  font-size: 0.9em;\n" +
+            "  padding: 10px;\n" +
+            "  border-radius: 8px;\n" +
+            "  background-color: alpha(currentColor, 0.05);\n" +
+            "}\n" +
+            ".update-error-card {\n" +
+            "  padding: 10px 14px;\n" +
+            "  border-radius: 8px;\n" +
+            "  background-color: alpha(@error_color, 0.12);\n" +
+            "  border: 1px solid alpha(@error_color, 0.35);\n" +
+            "}\n");
         Gtk.StyleContext.AddProviderForDisplay(display, provider, Gtk.Constants.STYLE_PROVIDER_PRIORITY_APPLICATION);
     }
 

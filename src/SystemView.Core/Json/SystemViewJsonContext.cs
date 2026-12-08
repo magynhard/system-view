@@ -39,4 +39,5 @@ public sealed class PactlDeviceDto
 [JsonSerializable(typeof(CliUpdateCheckJson))]
 [JsonSerializable(typeof(CliSelfUpdateUpToDateJson))]
 [JsonSerializable(typeof(CliSelfUpdateInstalledJson))]
+[JsonSerializable(typeof(CliCommandStatusJson))]
 public partial class SystemViewJsonContext : JsonSerializerContext;

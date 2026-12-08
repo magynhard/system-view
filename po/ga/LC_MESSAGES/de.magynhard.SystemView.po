@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,218 +17,472 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n==2 ? 1 : 2;\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Cóipeáil faisnéis an chórais"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Cóipeáil an achoimre"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Cóipeáil an fhaisnéis ar fad"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Príomhroghchlár"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Seiceáil le haghaidh Nuashonruithe"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "Maidir le System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Dún"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Athnuaigh an t-amharc"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Tá roinnt sonraí crua-earraí faoi ghlas"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Tá bogearraí breise ag teastáil ó roinnt gnéithe"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Tuilleadh faisnéise"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Scoránaigh an barra taoibh"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Ar ais"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Ar aghaidh"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Do chóras agus do chrua-earraí le sracfhéachaint amháin."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Crua-earraí"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Forimeallaigh"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Córas"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Achoimre"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Próiseálaí"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Máthairchlár"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Cuimhne"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Grafaicí"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Fuaim"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Tiomántáin"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Scáileáin"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Ceamaraí"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Gléasanna ionchuir"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Printéirí"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Córas oibriúcháin"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Líonra"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Cumhacht"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Braiteoirí"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Cóipeáil faisnéis an chórais"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Cóipeáil an achoimre"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Cóipeáil an fhaisnéis ar fad"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Príomhroghchlár"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "Ordú CLI…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Seiceáil le haghaidh Nuashonruithe"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "Maidir le System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Dún"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Athnuaigh an t-amharc"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Tá roinnt sonraí crua-earraí faoi ghlas"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Tá bogearraí breise ag teastáil ó roinnt gnéithe"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Tuilleadh faisnéise"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Scoránaigh an barra taoibh"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Ar ais"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Ar aghaidh"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Crua-earraí"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Forimeallaigh"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Córas"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Níorbh fhéidir faisnéis an chórais a léamh"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Anaithnid"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Cealaíodh an fíordheimhniú."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Níorbh fhéidir sonraí na crua-earraí a dhíghlasáil."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Á ndíghlasáil…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Díghlasáil…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Faisnéis an chórais á léamh…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Níorbh fhéidir %{app} a oscailt."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Ag seiceáil le haghaidh nuashonruithe…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Tá leagan %{version} ar fáil"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Nuashonraigh…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "Tá System View cothrom le dáta (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Níorbh fhéidir nuashonruithe a sheiceáil: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Tá"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Níl"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Gníomhach"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Neamhghníomhach"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} l %{hours} u %{minutes} nóim"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} u %{minutes} nóim"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} nóim"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Nasctha"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Dínasctha"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Ag nascadh"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Ag dícheangal"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Níl sé ar fáil"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Neamhbhainistithe"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Theip ar an nasc"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Uathoibríoch"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Lámhleabhar"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Nasc logánta"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Comhroinnte"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Díchumasaithe"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Neamhaird tugtha air"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Ag luchtú"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Ag díluchtú"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Lánluchtaithe"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Gan luchtú"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "Monatóir %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Príomhúil"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Níor tuairiscíodh"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Do chóras agus do chrua-earraí le sracfhéachaint amháin."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "Faisnéis OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Faisnéis Vulkan"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Freastalaí fuaime agus gléasanna réamhshocraithe"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Fiosruithe teoranta sa chúlra"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Sonraí breise faoin bpróiseálaí agus faoin gcuimhne"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Faisnéis faoin bprintéir"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Bogearraí roghnacha"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "Ní féidir le Flatpak ach bogearraí atá ar fáil ina bhosca gainimh a úsáid."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Cuir na pacáistí seo le environment.systemPackages i do chumraíocht NixOS:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Cuir do chumraíocht i bhfeidhm le sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -236,1057 +490,1052 @@ msgstr ""
 "Cumasaigh security.polkit.enable agus gníomhaire fíordheimhnithe grafach "
 "chun tuilleadh sonraí crua-earraí a fháil."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "Caithfidh leabharlann CUPS a bheith ar fáil don fheidhmchlár le linn a rith "
 "freisin."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Suiteáil le do bhainisteoir pacáistí:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Suiteáil na bogearraí atá in easnamh le do bhainisteoir pacáistí."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Achoimre ar chrua-earraí"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} croí · %{threads} snáithe"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Stóráil"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Dada"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Eithne"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Timpeallacht deisce"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Am oibriúcháin"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Aithint"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Samhail"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Monaróir"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Ailtireacht"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "Teaghlach LAP"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "Aitheantas na samhla"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Stepping"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Topology agus soicéad"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Croíleacáin fhisiciúla"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Próiseálaithe loighciúla"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Líon na soicéad"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Soicéad"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Cineál soicéid"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "Soicéad %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Luas cloig"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Clog bunúsach"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Clog íosta"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Clog uasta"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Raon reatha an chloig"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Rialú cloig"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Céimeanna minicíochta atá ar fáil"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Tiománaí minicíochta"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Rialtóir"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Tá"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Níl"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Tá borradh cumasaithe"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Tuilleadh faisnéise faoin bpróiseálaí"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · Soicéad %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Voltas"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Clog seachtrach"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Clog cumraithe"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Taisceanna"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Faisnéis faoin taisce"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Sonraí"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Treoracha"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Sonraí agus treoracha"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "Taisce L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · %{total} san iomlán"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} líne thaisce"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "Comhthiomsaitheach %{ways} bhealach"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Gnéithe próiseálaí"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Gnéithe próiseálaí"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Saintréithe"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Leasú"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Firmware"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "Díoltóir BIOS"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "Leagan BIOS"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "Dáta BIOS"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Tosú agus slándáil"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "BIOS oidhreachta"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Mód tosaithe"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Tosú Slán"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Níor braitheadh"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Braite"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Rialaitheoir taispeána"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "Samhail GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "Monaróir GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Monaróir cárta"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Samhail cláir"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Grúpa samhlacha"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Monatóirí nasctha"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI agus tiománaí"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "ID PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "ID fochórais"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "Seoladh PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Tiománaí eithne"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Nasc PCIe reatha"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Níor tuairiscíodh"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Nasc PCIe uasta"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Cuimhne agus cloig"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Cuimhne físe tiomnaithe"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Clog GPU reatha"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Clog cuimhne físe reatha"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "Úsáid GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "Cumhacht GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "APIanna grafaice"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "Rindreálaí OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Tiománaí Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "GPU scoite"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "GPU comhtháite"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "GPU fíorúil"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Cineál gléis Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Leagan tiománaí Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Oscail Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Acmhainn"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Cineál"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Ceangal"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Gléas"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Inbhainte"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Rabhadh"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "Ceart go leor"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Stádas (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Teocht"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Uaireanta cumhachta ar siúl"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Nuashonraithe go deireanach"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "RAM suiteáilte"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "RAM inúsáidte"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "RAM ar fáil"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Babhtáil"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "Modúl %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Uainiú (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Voltas íosta"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Voltas uasta"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Oscail socruithe an chórais"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Óstainm"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Timpeallacht rite"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Cineál seisiúin"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Ailtireacht an chórais"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Meaisín fíorúil"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Fíorúlú"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Coimeádán"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Formáid feidhmchláir"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Oscail socruithe cumhachta"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Faisnéis chumhachta"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Cuibheoir cumhachta"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Nasctha"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Ceallra"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Stádas"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Luchtú"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Cumas luchtaithe iomlán"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Cumas deartha"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Sláinte ceallra"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Timthriallta luchtaithe"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Cumhacht ceallra"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 nóim"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Am measta go dtí go mbeidh sé lánluchtaithe"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Am measta fágtha"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Ag luchtú"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Ag díluchtú"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Lánluchtaithe"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Gan luchtú"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Oscail socruithe taispeána"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Monatóir"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "Aitheantas táirge"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Gníomhach"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Taifeach reatha"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Ráta athnuachana reatha"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Taifeach roghnaithe"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Ráta athnuachana roghnaithe"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Méid taispeána"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Trasnán"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Taifigh thacaithe"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "Monatóir %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Príomhúil"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Oscail socruithe fuaime"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Seisiún fuaime"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Freastalaí fuaime"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Aschur réamhshocraithe"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Ionchur réamhshocraithe"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Gléas fuaime"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Ainm"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "Aitheantas gléis"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Tiománaí"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Codecanna"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Léamha braiteora"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Teocht %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "Gaothrán %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Gléasanna físe"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Gabháil físe"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Gléas ionchuir"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Oscail socruithe méarchláir"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Oscail socruithe luiche agus touchpad"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Méarchlár"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Luch"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Gamepad / luamhán stiúrtha"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Touchpad"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Scáileán tadhaill"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Táibléad grafaice"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "Aitheantas díoltóra"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Oscail socruithe líonra"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Cuibheoirí líonra"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Comhéadan"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Próifíl naisc"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Luas naisc"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Déphléacs"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Déphléacs iomlán"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Leathdhéphléacs"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "Seoladh MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Seoladh buan MAC"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Pointe rochtana (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Neart comhartha"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Minicíocht"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Slándáil"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Líonra oscailte"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Oscail socruithe printéara"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Printéir"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Oscail socruithe Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Cuibheoirí Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Cumasaithe"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Leagan Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "In-aimsithe"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Inphéireáilte"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Gléasanna nasctha"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Péireáilte"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "Seoltaí IP"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Cumraíocht seoltaí"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Geata"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "Freastalaithe DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Fearainn chuardaigh"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Neamhghníomhach"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} l %{hours} u %{minutes} nóim"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} u %{minutes} nóim"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} nóim"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Dínasctha"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Ag nascadh"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Ag dícheangal"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Níl sé ar fáil"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Neamhbhainistithe"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Theip ar an nasc"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Uathoibríoch"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Lámhleabhar"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Nasc logánta"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Comhroinnte"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Díchumasaithe"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Neamhaird tugtha air"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Níorbh fhéidir %{app} a oscailt."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Ag seiceáil le haghaidh nuashonruithe…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Tá leagan %{version} ar fáil"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Nuashonraigh…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "Tá System View cothrom le dáta (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Níorbh fhéidir nuashonruithe a sheiceáil: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Nuashonrú ar Fáil"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Leagan Nua"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Pacáiste"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Cad atá Nua"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Níos Déanaí"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Íoslódáil & Suiteáil"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Atosaigh Anois"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Ag cealú an nuashonraithe…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Ag íoslódáil an nuashonraithe…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Cealaigh"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Ag fíorú suim sheiceála SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Ag suiteáil an nuashonraithe…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Suiteáladh an nuashonrú. Atosaigh System View chun leagan %{version} a úsáid."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Theip ar an nuashonrú."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Níl nuashonruithe in-aip ar fáil ach don phacáiste AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Oscail Leathanach na hEisiúna"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Níorbh fhéidir leathanach na heisiúna a oscailt."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Ordú CLI"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Cuireann an t-ordú system-view ar fáil sa teirminéal ionas gur féidir leat orduithe CLI a rith go díreach gan flatpak run ná cosán an AppImage a chlóscríobh."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Stádas"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Úsáideoir reatha"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Ar fud an chórais"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Bain"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Suiteáil ar fud an chórais"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Suiteáil don úsáideoir"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Suiteáilte ar fud an chórais (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Suiteáilte ar fud an chórais, nuashonrú ag teastáil (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Suiteáilte don úsáideoir reatha (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Suiteáilte don úsáideoir reatha, nuashonrú ag teastáil (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Á bainistiú ag suiteáil eile"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Gan suiteáil"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Comhad neamhbhainistithe ann cheana ag %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "As dáta ag %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Gan suiteáil (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Nóta: Níl %{dir} i do PATH faoi láthair. Suiteáil ar fud an chórais nó cuir le do phróifíl bhlaoisce é."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Nuashonraigh don úsáideoir"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Nuashonraigh ar fud an chórais"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Cealaíodh an t-údarú."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Níorbh fhéidir an t-ordú CLI a shuiteáil."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Suiteáladh an t-ordú CLI ag %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Níorbh fhéidir an t-ordú CLI a bhaint."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Baineadh an t-ordú CLI."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Achoimre ar chrua-earraí"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} croí · %{threads} snáithe"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Stóráil"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Dada"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Eithne"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Timpeallacht deisce"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Am oibriúcháin"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Aithint"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Samhail"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Monaróir"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Ailtireacht"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "Teaghlach LAP"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "Aitheantas na samhla"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Stepping"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Topology agus soicéad"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Croíleacáin fhisiciúla"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Próiseálaithe loighciúla"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Líon na soicéad"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Soicéad"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Cineál soicéid"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "Soicéad %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Luas cloig"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Clog bunúsach"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Clog íosta"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Clog uasta"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Raon reatha an chloig"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Rialú cloig"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Céimeanna minicíochta atá ar fáil"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Tiománaí minicíochta"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Rialtóir"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Tá borradh cumasaithe"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Tuilleadh faisnéise faoin bpróiseálaí"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · Soicéad %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Voltas"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Clog seachtrach"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Clog cumraithe"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Taisceanna"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Faisnéis faoin taisce"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Sonraí"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Treoracha"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Sonraí agus treoracha"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "Taisce L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · %{total} san iomlán"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} líne thaisce"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "Comhthiomsaitheach %{ways} bhealach"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Gnéithe próiseálaí"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Gnéithe próiseálaí"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Saintréithe"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Leasú"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "Díoltóir BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "Leagan BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "Dáta BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Tosú agus slándáil"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "BIOS oidhreachta"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Mód tosaithe"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Tosú Slán"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Níor braitheadh"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Braite"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Rialaitheoir taispeána"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "Samhail GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "Monaróir GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Monaróir cárta"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Samhail cláir"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Grúpa samhlacha"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Monatóirí nasctha"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI agus tiománaí"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "ID PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "ID fochórais"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "Seoladh PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Tiománaí eithne"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Nasc PCIe reatha"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Nasc PCIe uasta"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Cuimhne agus cloig"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Cuimhne físe tiomnaithe"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Clog GPU reatha"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Clog cuimhne físe reatha"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "Úsáid GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "Cumhacht GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "APIanna grafaice"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "Rindreálaí OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Tiománaí Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "GPU scoite"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "GPU comhtháite"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "GPU fíorúil"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Cineál gléis Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Leagan tiománaí Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Oscail Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Acmhainn"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Cineál"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Ceangal"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Gléas"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Inbhainte"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Rabhadh"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "Ceart go leor"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Stádas (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Teocht"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Uaireanta cumhachta ar siúl"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Nuashonraithe go deireanach"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "RAM suiteáilte"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "RAM inúsáidte"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "RAM ar fáil"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Babhtáil"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "Modúl %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Uainiú (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Voltas íosta"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Voltas uasta"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Oscail socruithe taispeána"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Monatóir"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "Aitheantas táirge"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Taifeach reatha"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Ráta athnuachana reatha"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Taifeach roghnaithe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Ráta athnuachana roghnaithe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Méid taispeána"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Trasnán"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Taifigh thacaithe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Oscail socruithe fuaime"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Seisiún fuaime"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Freastalaí fuaime"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Aschur réamhshocraithe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Ionchur réamhshocraithe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Gléas fuaime"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Ainm"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "Aitheantas gléis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Tiománaí"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Codecanna"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Gléasanna físe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Gabháil físe"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Gléas ionchuir"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Oscail socruithe méarchláir"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Oscail socruithe luiche agus touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Méarchlár"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Luch"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Gamepad / luamhán stiúrtha"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Scáileán tadhaill"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Táibléad grafaice"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "Aitheantas díoltóra"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Oscail socruithe printéara"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Printéir"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Oscail socruithe an chórais"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Óstainm"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Timpeallacht rite"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Cineál seisiúin"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Ailtireacht an chórais"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Meaisín fíorúil"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Fíorúlú"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Coimeádán"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Formáid feidhmchláir"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Oscail socruithe líonra"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Cuibheoirí líonra"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Comhéadan"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Próifíl naisc"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Luas naisc"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Déphléacs iomlán"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Leathdhéphléacs"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Déphléacs"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "Seoladh MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Seoladh buan MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Pointe rochtana (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Neart comhartha"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Minicíocht"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Slándáil"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Líonra oscailte"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Oscail socruithe Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Cuibheoirí Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Cumasaithe"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Leagan Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "In-aimsithe"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Inphéireáilte"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Gléasanna nasctha"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Péireáilte"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Oscail socruithe cumhachta"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Faisnéis chumhachta"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Cuibheoir cumhachta"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Ceallra"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Luchtú"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Cumas luchtaithe iomlán"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Cumas deartha"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Sláinte ceallra"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Timthriallta luchtaithe"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Cumhacht ceallra"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 nóim"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Am measta go dtí go mbeidh sé lánluchtaithe"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Am measta fágtha"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Léamha braiteora"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Teocht %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "Gaothrán %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "Seoltaí IP"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Cumraíocht seoltaí"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Geata"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "Freastalaithe DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Fearainn chuardaigh"
 
 #~ msgid "Refresh"
 #~ msgstr "Athnuaigh"

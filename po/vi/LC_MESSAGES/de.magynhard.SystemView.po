@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,217 +17,471 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Sao chép thông tin hệ thống"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Sao chép bản tóm tắt"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Sao chép tất cả thông tin"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Menu chính"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Kiểm tra cập nhật"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "Giới thiệu System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Đóng"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Làm mới chế độ xem"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Một số thông tin phần cứng đang bị khóa"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Một số tính năng cần phần mềm bổ sung"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Thông tin thêm"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Bật/tắt thanh bên"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Quay lại"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Tiến tới"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Xem nhanh hệ thống và phần cứng của bạn."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Phần cứng"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Thiết bị ngoại vi"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Hệ thống"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Tóm tắt"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Bộ xử lý"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Bo mạch chủ"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Bộ nhớ"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Đồ họa"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Âm thanh"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Ổ đĩa"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Màn hình"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Camera"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Thiết bị nhập"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Máy in"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Hệ điều hành"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Mạng"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Nguồn điện"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Cảm biến"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Sao chép thông tin hệ thống"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Sao chép bản tóm tắt"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Sao chép tất cả thông tin"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Menu chính"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "Lệnh CLI…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Kiểm tra cập nhật"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "Giới thiệu System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Đóng"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Làm mới chế độ xem"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Một số thông tin phần cứng đang bị khóa"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Một số tính năng cần phần mềm bổ sung"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Thông tin thêm"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Bật/tắt thanh bên"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Quay lại"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Tiến tới"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Phần cứng"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Thiết bị ngoại vi"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Hệ thống"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Không thể đọc thông tin hệ thống"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Không xác định"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Đã hủy xác thực."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Không thể mở khóa thông tin phần cứng."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Đang mở khóa…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Mở khóa…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Đang đọc thông tin hệ thống…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Không thể mở %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Đang kiểm tra cập nhật…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Đã có phiên bản %{version}"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Cập nhật…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View đã ở phiên bản mới nhất (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Không thể kiểm tra cập nhật: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Có"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Không"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Không hoạt động"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} ngày %{hours} giờ %{minutes} phút"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} giờ %{minutes} phút"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} phút"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Đã kết nối"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Đã ngắt kết nối"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Đang kết nối"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Đang ngắt kết nối"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Không khả dụng"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Không được quản lý"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Kết nối thất bại"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Tự động"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Thủ công"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Liên kết cục bộ"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Được chia sẻ"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Đã tắt"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Đã bỏ qua"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Đang sạc"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Đang xả"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Đã sạc đầy"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Không sạc"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "Màn hình %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Chính"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Không được báo cáo"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Xem nhanh hệ thống và phần cứng của bạn."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "Thông tin OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Thông tin Vulkan"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Máy chủ âm thanh và thiết bị mặc định"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Truy vấn nền có giới hạn"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Thông tin bổ sung về bộ xử lý và bộ nhớ"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Thông tin máy in"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Phần mềm tùy chọn"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "Flatpak chỉ có thể dùng phần mềm có sẵn bên trong hộp cát của nó."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Thêm các gói này vào environment.systemPackages trong cấu hình NixOS của bạn:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Áp dụng cấu hình bằng sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -235,1056 +489,1051 @@ msgstr ""
 "Bật security.polkit.enable và tác nhân xác thực đồ họa để xem thêm thông tin "
 "phần cứng."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "Thư viện CUPS cũng phải khả dụng cho ứng dụng khi chạy."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Cài đặt bằng trình quản lý gói:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Cài đặt phần mềm còn thiếu bằng trình quản lý gói."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Tóm tắt phần cứng"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} lõi · %{threads} luồng"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Lưu trữ"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Không có"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Nhân"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Môi trường máy tính"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Thời gian hoạt động"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Nhận dạng"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Mẫu"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Nhà sản xuất"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Kiến trúc"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "Dòng CPU"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "ID mẫu"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Stepping"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Cấu trúc và socket"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Lõi vật lý"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Bộ xử lý logic"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Số socket"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Socket"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Loại socket"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "Socket %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Tốc độ xung nhịp"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Xung nhịp cơ bản"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Xung nhịp tối thiểu"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Xung nhịp tối đa"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Phạm vi xung nhịp hiện tại"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Điều khiển xung nhịp"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Các mức tần số khả dụng"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Trình điều khiển tần số"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Bộ điều chỉnh"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Có"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Không"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Đã bật tăng tốc"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Thông tin bổ sung về bộ xử lý"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · Socket %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Điện áp"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Xung nhịp ngoài"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Xung nhịp đã cấu hình"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Bộ nhớ đệm"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Thông tin bộ nhớ đệm"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Dữ liệu"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Lệnh"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Dữ liệu và lệnh"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "Bộ nhớ đệm L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · tổng %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} dòng bộ nhớ đệm"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "Kết hợp %{ways} chiều"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Tính năng bộ xử lý"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Tính năng bộ xử lý"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Đặc điểm"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Phiên bản"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Firmware"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "Nhà cung cấp BIOS"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "Phiên bản BIOS"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "Ngày BIOS"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Khởi động và bảo mật"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "BIOS cũ"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Chế độ khởi động"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Khởi động an toàn"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Không phát hiện"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Đã phát hiện"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Bộ điều khiển màn hình"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "Mẫu GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "Nhà sản xuất GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Nhà sản xuất card"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Mẫu bo mạch"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Nhóm mẫu"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Màn hình đã kết nối"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI và trình điều khiển"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "ID PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "ID hệ thống con"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "Địa chỉ PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Trình điều khiển nhân"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Liên kết PCIe hiện tại"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Không được báo cáo"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Liên kết PCIe tối đa"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Bộ nhớ và xung nhịp"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Bộ nhớ video chuyên dụng"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Xung nhịp GPU hiện tại"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Xung nhịp bộ nhớ video hiện tại"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "Mức sử dụng GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "Công suất GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "API đồ họa"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "Bộ kết xuất OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Trình điều khiển Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "GPU rời"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "GPU tích hợp"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "GPU ảo"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Loại thiết bị Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Phiên bản trình điều khiển Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Mở Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Dung lượng"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Loại"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Kết nối"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Thiết bị"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Có thể tháo rời"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Cảnh báo"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "Tốt"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Trạng thái (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Nhiệt độ"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Số giờ hoạt động"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Cập nhật lần cuối"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "RAM đã lắp"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "RAM có thể sử dụng"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "RAM còn trống"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Swap"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "Mô-đun %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Độ trễ (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Điện áp tối thiểu"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Điện áp tối đa"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Mở cài đặt hệ thống"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Tên máy chủ"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Môi trường chạy"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Loại phiên"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Kiến trúc hệ thống"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Máy ảo"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Ảo hóa"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Bộ chứa"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Định dạng ứng dụng"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Mở cài đặt nguồn điện"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Thông tin nguồn điện"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Bộ chuyển đổi nguồn"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Đã kết nối"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Pin"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Trạng thái"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Mức sạc"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Dung lượng sạc đầy"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Dung lượng thiết kế"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Tình trạng pin"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Chu kỳ sạc"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Công suất pin"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 phút"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Thời gian ước tính để sạc đầy"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Thời gian còn lại ước tính"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Đang sạc"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Đang xả"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Đã sạc đầy"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Không sạc"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Mở cài đặt màn hình"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Màn hình"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "ID sản phẩm"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Đang hoạt động"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Độ phân giải hiện tại"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Tần số quét hiện tại"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Độ phân giải ưu tiên"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Tần số quét ưu tiên"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Kích thước màn hình"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Đường chéo"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Độ phân giải được hỗ trợ"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "Màn hình %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Chính"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Mở cài đặt âm thanh"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Phiên âm thanh"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Máy chủ âm thanh"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Đầu ra mặc định"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Đầu vào mặc định"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Thiết bị âm thanh"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Tên"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "ID thiết bị"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Trình điều khiển"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Bộ mã hóa/giải mã"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Số liệu cảm biến"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Nhiệt độ %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "Quạt %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Thiết bị video"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Ghi hình video"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Thiết bị nhập"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Mở cài đặt bàn phím"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Mở cài đặt chuột và bàn di"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Bàn phím"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Chuột"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Tay cầm chơi game / cần điều khiển"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Bàn di"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Màn hình cảm ứng"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Bảng vẽ đồ họa"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "ID nhà cung cấp"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Mở cài đặt mạng"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Bộ điều hợp mạng"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Giao diện"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Hồ sơ kết nối"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Tốc độ liên kết"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Song công"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Song công toàn phần"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Bán song công"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "Địa chỉ MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Địa chỉ MAC cố định"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Điểm truy cập (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Cường độ tín hiệu"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Tần số"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Bảo mật"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Mạng mở"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Mở cài đặt máy in"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Máy in"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Mở cài đặt Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Bộ điều hợp Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Đã bật"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Phiên bản Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Có thể phát hiện"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Có thể ghép đôi"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Thiết bị đã kết nối"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Đã ghép đôi"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "Địa chỉ IP"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Cấu hình địa chỉ"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Cổng mạng"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "Máy chủ DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Tên miền tìm kiếm"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Không hoạt động"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} ngày %{hours} giờ %{minutes} phút"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} giờ %{minutes} phút"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} phút"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Đã ngắt kết nối"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Đang kết nối"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Đang ngắt kết nối"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Không khả dụng"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Không được quản lý"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Kết nối thất bại"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Tự động"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Thủ công"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Liên kết cục bộ"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Được chia sẻ"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Đã tắt"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Đã bỏ qua"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Không thể mở %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Đang kiểm tra cập nhật…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Đã có phiên bản %{version}"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Cập nhật…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View đã ở phiên bản mới nhất (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Không thể kiểm tra cập nhật: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Có bản cập nhật mới"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Phiên bản mới"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Gói"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Có gì mới"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Để sau"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Tải xuống & Cài đặt"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Khởi động lại ngay"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Đang hủy cập nhật…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Đang tải xuống bản cập nhật…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Hủy"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Đang xác minh mã kiểm tra SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Đang cài đặt bản cập nhật…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Đã cài đặt bản cập nhật. Khởi động lại System View để sử dụng phiên bản %"
 "{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Cập nhật thất bại."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Cập nhật trong ứng dụng chỉ khả dụng cho gói AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Mở trang phát hành"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Không thể mở trang phát hành."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Lệnh CLI"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Thiết lập lệnh system-view trong terminal để bạn có thể chạy trực tiếp các lệnh CLI mà không cần gõ flatpak run hay đường dẫn AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Trạng thái"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Người dùng hiện tại"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Toàn hệ thống"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Xóa"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Cài cho toàn hệ thống"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Cài cho người dùng"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Đã cài cho toàn hệ thống (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Đã cài cho toàn hệ thống, cần cập nhật (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Đã cài cho người dùng hiện tại (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Đã cài cho người dùng hiện tại, cần cập nhật (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Được quản lý bởi bản cài đặt khác"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Chưa cài đặt"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Đã có tệp không được quản lý tại %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Đã cũ tại %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Chưa cài đặt (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Lưu ý: %{dir} hiện không có trong PATH của bạn. Hãy cài cho toàn hệ thống hoặc thêm vào cấu hình shell."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Cập nhật cho người dùng"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Cập nhật cho toàn hệ thống"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Đã hủy xác thực."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Không thể cài đặt lệnh CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Đã cài đặt lệnh CLI tại %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Không thể gỡ bỏ lệnh CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Đã gỡ bỏ lệnh CLI."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Tóm tắt phần cứng"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} lõi · %{threads} luồng"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Lưu trữ"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Không có"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Nhân"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Môi trường máy tính"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Thời gian hoạt động"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Nhận dạng"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Mẫu"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Nhà sản xuất"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Kiến trúc"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "Dòng CPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "ID mẫu"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Stepping"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Cấu trúc và socket"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Lõi vật lý"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Bộ xử lý logic"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Số socket"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Socket"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Loại socket"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "Socket %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Tốc độ xung nhịp"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Xung nhịp cơ bản"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Xung nhịp tối thiểu"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Xung nhịp tối đa"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Phạm vi xung nhịp hiện tại"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Điều khiển xung nhịp"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Các mức tần số khả dụng"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Trình điều khiển tần số"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Bộ điều chỉnh"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Đã bật tăng tốc"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Thông tin bổ sung về bộ xử lý"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · Socket %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Điện áp"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Xung nhịp ngoài"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Xung nhịp đã cấu hình"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Bộ nhớ đệm"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Thông tin bộ nhớ đệm"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Dữ liệu"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Lệnh"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Dữ liệu và lệnh"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "Bộ nhớ đệm L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · tổng %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} dòng bộ nhớ đệm"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "Kết hợp %{ways} chiều"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Tính năng bộ xử lý"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Tính năng bộ xử lý"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Đặc điểm"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Phiên bản"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "Nhà cung cấp BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "Phiên bản BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "Ngày BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Khởi động và bảo mật"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "BIOS cũ"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Chế độ khởi động"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Khởi động an toàn"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Không phát hiện"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Đã phát hiện"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Bộ điều khiển màn hình"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "Mẫu GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "Nhà sản xuất GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Nhà sản xuất card"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Mẫu bo mạch"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Nhóm mẫu"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Màn hình đã kết nối"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI và trình điều khiển"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "ID PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "ID hệ thống con"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "Địa chỉ PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Trình điều khiển nhân"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Liên kết PCIe hiện tại"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Liên kết PCIe tối đa"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Bộ nhớ và xung nhịp"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Bộ nhớ video chuyên dụng"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Xung nhịp GPU hiện tại"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Xung nhịp bộ nhớ video hiện tại"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "Mức sử dụng GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "Công suất GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "API đồ họa"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "Bộ kết xuất OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Trình điều khiển Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "GPU rời"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "GPU tích hợp"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "GPU ảo"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Loại thiết bị Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Phiên bản trình điều khiển Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Mở Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Dung lượng"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Loại"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Kết nối"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Thiết bị"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Có thể tháo rời"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Cảnh báo"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "Tốt"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Trạng thái (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Nhiệt độ"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Số giờ hoạt động"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Cập nhật lần cuối"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "RAM đã lắp"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "RAM có thể sử dụng"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "RAM còn trống"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Swap"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "Mô-đun %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Độ trễ (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Điện áp tối thiểu"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Điện áp tối đa"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Mở cài đặt màn hình"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Màn hình"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "ID sản phẩm"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Độ phân giải hiện tại"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Tần số quét hiện tại"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Độ phân giải ưu tiên"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Tần số quét ưu tiên"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Kích thước màn hình"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Đường chéo"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Độ phân giải được hỗ trợ"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Mở cài đặt âm thanh"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Phiên âm thanh"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Máy chủ âm thanh"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Đầu ra mặc định"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Đầu vào mặc định"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Thiết bị âm thanh"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Tên"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "ID thiết bị"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Trình điều khiển"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Bộ mã hóa/giải mã"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Thiết bị video"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Ghi hình video"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Thiết bị nhập"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Mở cài đặt bàn phím"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Mở cài đặt chuột và bàn di"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Bàn phím"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Chuột"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Tay cầm chơi game / cần điều khiển"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Bàn di"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Màn hình cảm ứng"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Bảng vẽ đồ họa"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "ID nhà cung cấp"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Mở cài đặt máy in"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Máy in"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Mở cài đặt hệ thống"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Tên máy chủ"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Môi trường chạy"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Loại phiên"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Kiến trúc hệ thống"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Máy ảo"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Ảo hóa"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Bộ chứa"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Định dạng ứng dụng"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Mở cài đặt mạng"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Bộ điều hợp mạng"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Giao diện"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Hồ sơ kết nối"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Tốc độ liên kết"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Song công toàn phần"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Bán song công"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Song công"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "Địa chỉ MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Địa chỉ MAC cố định"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Điểm truy cập (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Cường độ tín hiệu"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Tần số"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Bảo mật"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Mạng mở"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Mở cài đặt Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Bộ điều hợp Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Đã bật"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Phiên bản Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Có thể phát hiện"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Có thể ghép đôi"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Thiết bị đã kết nối"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Đã ghép đôi"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Mở cài đặt nguồn điện"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Thông tin nguồn điện"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Bộ chuyển đổi nguồn"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Pin"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Mức sạc"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Dung lượng sạc đầy"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Dung lượng thiết kế"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Tình trạng pin"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Chu kỳ sạc"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Công suất pin"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 phút"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Thời gian ước tính để sạc đầy"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Thời gian còn lại ước tính"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Số liệu cảm biến"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Nhiệt độ %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "Quạt %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "Địa chỉ IP"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Cấu hình địa chỉ"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Cổng mạng"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "Máy chủ DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Tên miền tìm kiếm"
 
 #~ msgid "Refresh"
 #~ msgstr "Làm mới"

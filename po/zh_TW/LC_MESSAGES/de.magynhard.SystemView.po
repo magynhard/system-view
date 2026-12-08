@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,1269 +17,1518 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "複製系統信息"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "複製摘要"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "複製所有信息"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "主菜單"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "檢查更新"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "關於 System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "關閉"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "重新整理檢視"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "部分硬件詳情已鎖定"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "部分功能需要額外軟件"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "更多信息"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "切換側邊欄"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "後退"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "前進"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "一目瞭然地查看系統和硬件信息。"
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "硬體"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "周邊裝置"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "系統"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "摘要"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "處理器"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "主板"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "內存"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "圖形"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "音頻"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "驅動器"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "顯示器"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "攝影機"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "輸入設備"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "打印機"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "操作系統"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "網絡"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "藍牙"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "電源"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "傳感器"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "複製系統信息"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "複製摘要"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "複製所有信息"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "主菜單"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "CLI 命令…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "檢查更新"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "關於 System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "關閉"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "重新整理檢視"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "部分硬件詳情已鎖定"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "部分功能需要額外軟件"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "更多信息"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "切換側邊欄"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "後退"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "前進"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "硬體"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "周邊裝置"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "系統"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "無法讀取系統信息"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "未知"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "身份驗證已取消。"
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "無法解鎖硬件詳情。"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "正在解鎖…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "解鎖…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "正在讀取系統信息…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "無法開啟 %{app}。"
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "正在檢查更新…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "版本 %{version} 可用"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "更新…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View 已是最新版本（%{version}）。"
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "無法檢查更新：%{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "是"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "否"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "活動"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "未活動"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} 天 %{hours} 小時 %{minutes} 分鐘"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} 小時 %{minutes} 分鐘"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} 分鐘"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "藍牙 PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "以太網（LAN）"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "已連接"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "已斷開"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "正在連接"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "正在斷開"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "不可用"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "未受管理"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "連接失敗"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "自動"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "手動"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "本地鏈路"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "共享"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "已禁用"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "已忽略"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "正在充電"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "正在放電"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "已充滿"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "未在充電"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "顯示器 %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "主顯示器"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "未報告"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "一目瞭然地查看系統和硬件信息。"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "OpenGL 信息"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Vulkan 信息"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "音頻服務器和默認設備"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "受限的後台查詢"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "更多處理器和內存詳情"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "打印機信息"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "可選軟件"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "Flatpak 只能使用其沙盒內可用的軟件。"
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr "將這些軟件包添加到 NixOS 配置中的 environment.systemPackages："
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "使用 sudo nixos-rebuild switch 應用配置。"
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
 msgstr "啓用 security.polkit.enable 和圖形身份驗證代理以獲取更多硬件詳情。"
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "運行時應用程序還必須能夠使用 CUPS 庫。"
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "使用軟件包管理器安裝："
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "使用軟件包管理器安裝缺少的軟件。"
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "硬件摘要"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} 個核心 · %{threads} 個線程"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "存儲"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "無"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "內核"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "桌面環境"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "運行時間"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "標識信息"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "型號"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "製造商"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "架構"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "CPU 系列"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "型號 ID"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "步進"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "拓撲和插槽"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "物理核心"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "邏輯處理器"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "插槽數量"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "插槽"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "插槽類型"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "插槽 %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "時鐘速度"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "基準時鐘"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "最低時鐘"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "最高時鐘"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "當前時鐘範圍"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "時鐘控制"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "可用頻率檔位"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "頻率驅動程序"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "調節器"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "是"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "否"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "已啓用加速"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "更多處理器信息"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · 插槽 %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "電壓"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "外部時鐘"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "配置時鐘"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "緩存"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "緩存信息"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "數據"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "指令"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "數據和指令"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "L%{level} 緩存（%{type}）"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · 總計 %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} 條緩存行"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "%{ways} 路組相聯"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "處理器功能"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "處理器功能"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "特性"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "修訂版本"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "固件"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "BIOS 製造商"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "BIOS 版本"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "BIOS 日期"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "啓動和安全"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "傳統 BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "啓動模式"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "安全啓動"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "未檢測到"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "已檢測到"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "顯示控制器"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "GPU 型號"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "GPU 製造商"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "顯卡製造商"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "板卡型號"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "型號組"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "已連接的顯示器"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI 和驅動程序"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "PCI ID"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "子系統 ID"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "PCI 地址"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "內核驅動程序"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "當前 PCIe 鏈路"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "未報告"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "最大 PCIe 鏈路"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "內存和時鐘"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "專用顯存"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "當前 GPU 時鐘"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "當前顯存時鐘"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "GPU 使用率"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "GPU 功耗"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "圖形 API"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "OpenGL 渲染器"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Vulkan 驅動程序"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "獨立 GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "集成 GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "虛擬 GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Vulkan 設備類型"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Vulkan 驅動程序版本"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "打開 Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "容量"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "類型"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "連接"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "設備"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "可移動"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "警告"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "正常"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "狀態（SMART）"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "溫度"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "通電時間"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "上次更新"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "已安裝內存"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "可用內存"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "剩餘內存"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "交換空間"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "模塊 %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "時序（CL–tRCD–tRP–tRAS）"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "最低電壓"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "最高電壓"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "打開系統設置"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "主機名"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "運行環境"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "會話類型"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "系統架構"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "虛擬機"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "虛擬化"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "容器"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "應用格式"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "打開電源設置"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "電源信息"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "電源適配器"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "已連接"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "電池"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "狀態"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "電量"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "滿充容量"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "設計容量"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "電池健康度"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "充電週期"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "電池功率"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 分鐘"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "預計充滿時間"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "預計剩餘時間"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "正在充電"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "正在放電"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "已充滿"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "未在充電"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "打開顯示設置"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "顯示器"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "產品 ID"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "活動"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "當前分辨率"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "當前刷新率"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "首選分辨率"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "首選刷新率"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "顯示尺寸"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "對角線"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "支持的分辨率"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "顯示器 %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "主顯示器"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "打開聲音設置"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "音頻會話"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "音頻服務器"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "默認輸出"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "默認輸入"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "音頻設備"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "名稱"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "設備 ID"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "驅動程序"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "編解碼器"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "傳感器讀數"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "溫度 %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "風扇 %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "視頻設備"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "視頻採集"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "輸入設備"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "打開鍵盤設置"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "打開鼠標和觸摸板設置"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "鍵盤"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "鼠標"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "游戲手柄 / 搖桿"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "觸摸板"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "觸摸屏"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "繪圖板"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "供應商 ID"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "打開網絡設置"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "網絡適配器"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "接口"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "連接配置文件"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "鏈路速度"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "雙工"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "全雙工"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "半雙工"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "MAC 地址"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "永久 MAC 地址"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "接入點（BSSID）"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "信號強度"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "頻率"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "安全"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "開放網絡"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "打開打印機設置"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "打印機"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "打開藍牙設置"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "藍牙適配器"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "已啓用"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "藍牙版本"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "可被發現"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "可配對"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "已連接的設備"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "已配對"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "IP 地址"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "地址配置"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "網關"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "DNS 服務器"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "搜索域"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "未活動"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} 天 %{hours} 小時 %{minutes} 分鐘"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} 小時 %{minutes} 分鐘"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} 分鐘"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "藍牙 PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "以太網（LAN）"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "已斷開"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "正在連接"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "正在斷開"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "不可用"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "未受管理"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "連接失敗"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "自動"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "手動"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "本地鏈路"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "共享"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "已禁用"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "已忽略"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "無法開啟 %{app}。"
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "正在檢查更新…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "版本 %{version} 可用"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "更新…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View 已是最新版本（%{version}）。"
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "無法檢查更新：%{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "有可用更新"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "新版本"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "套件"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "更新內容"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "稍後"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "下載並安裝"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "立即重新啟動"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "正在取消更新…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "正在下載更新…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "取消"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "正在驗證 SHA-256 校驗和…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "正在安裝更新…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr "更新已安裝。請重新啟動 System View 以使用版本 %{version}。"
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "更新失敗。"
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "應用程式內更新僅適用於 AppImage 套件。"
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "開啟發行頁面"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "無法開啟發行頁面。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI 命令"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "在終端機中提供 system-view 命令，讓您無須輸入 flatpak run 或 AppImage 路徑即可直接執行 CLI 命令。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "狀態"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "目前使用者"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "全系統"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "移除"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "安裝至全系統"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "為使用者安裝"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "已安裝至全系統（%{path}）"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "已安裝至全系統，需要更新（%{path}）"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "已為目前使用者安裝（%{path}）"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "已為目前使用者安裝，需要更新（%{path}）"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "由其他安裝管理"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "未安裝"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "%{path} 已有未受管理的檔案"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "%{path} 已過時"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "未安裝（%{path}）"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "注意：%{dir} 目前不在您的 PATH 中。請安裝至全系統，或將其加入 Shell 設定檔。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "為使用者更新"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "更新全系統版本"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "已取消授權。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "無法安裝 CLI 命令。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "已在 %{path} 安裝 CLI 命令。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "無法移除 CLI 命令。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "已移除 CLI 命令。"
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "硬件摘要"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} 個核心 · %{threads} 個線程"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "存儲"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "無"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "內核"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "桌面環境"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "運行時間"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "標識信息"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "型號"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "製造商"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "架構"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "CPU 系列"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "型號 ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "步進"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "拓撲和插槽"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "物理核心"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "邏輯處理器"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "插槽數量"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "插槽"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "插槽類型"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "插槽 %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "時鐘速度"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "基準時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "最低時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "最高時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "當前時鐘範圍"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "時鐘控制"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "可用頻率檔位"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "頻率驅動程序"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "調節器"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "已啓用加速"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "更多處理器信息"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · 插槽 %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "電壓"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "外部時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "配置時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "緩存"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "緩存信息"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "數據"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "指令"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "數據和指令"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "L%{level} 緩存（%{type}）"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · 總計 %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} 條緩存行"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "%{ways} 路組相聯"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "處理器功能"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "處理器功能"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "特性"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "修訂版本"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "固件"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "BIOS 製造商"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "BIOS 版本"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "BIOS 日期"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "啓動和安全"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "傳統 BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "啓動模式"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "安全啓動"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "未檢測到"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "已檢測到"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "顯示控制器"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "GPU 型號"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "GPU 製造商"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "顯卡製造商"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "板卡型號"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "型號組"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "已連接的顯示器"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI 和驅動程序"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "PCI ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "子系統 ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "PCI 地址"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "內核驅動程序"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "當前 PCIe 鏈路"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "最大 PCIe 鏈路"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "內存和時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "專用顯存"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "當前 GPU 時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "當前顯存時鐘"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "GPU 使用率"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "GPU 功耗"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "圖形 API"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "OpenGL 渲染器"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Vulkan 驅動程序"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "獨立 GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "集成 GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "虛擬 GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Vulkan 設備類型"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Vulkan 驅動程序版本"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "打開 Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "容量"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "類型"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "連接"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "設備"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "可移動"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "警告"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "正常"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "狀態（SMART）"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "溫度"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "通電時間"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "上次更新"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "已安裝內存"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "可用內存"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "剩餘內存"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "交換空間"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "模塊 %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "時序（CL–tRCD–tRP–tRAS）"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "最低電壓"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "最高電壓"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "打開顯示設置"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "顯示器"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "產品 ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "當前分辨率"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "當前刷新率"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "首選分辨率"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "首選刷新率"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "顯示尺寸"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "對角線"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "支持的分辨率"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "打開聲音設置"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "音頻會話"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "音頻服務器"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "默認輸出"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "默認輸入"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "音頻設備"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "名稱"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "設備 ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "驅動程序"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "編解碼器"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "視頻設備"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "視頻採集"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "輸入設備"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "打開鍵盤設置"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "打開鼠標和觸摸板設置"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "鍵盤"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "鼠標"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "游戲手柄 / 搖桿"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "觸摸板"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "觸摸屏"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "繪圖板"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "供應商 ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "打開打印機設置"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "打印機"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "打開系統設置"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "主機名"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "運行環境"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "會話類型"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "系統架構"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "虛擬機"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "虛擬化"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "容器"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "應用格式"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "打開網絡設置"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "網絡適配器"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "接口"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "連接配置文件"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "鏈路速度"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "全雙工"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "半雙工"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "雙工"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "MAC 地址"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "永久 MAC 地址"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "接入點（BSSID）"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "信號強度"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "頻率"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "安全"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "開放網絡"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "打開藍牙設置"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "藍牙適配器"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "已啓用"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "藍牙版本"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "可被發現"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "可配對"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "已連接的設備"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "已配對"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "打開電源設置"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "電源信息"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "電源適配器"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "電池"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "電量"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "滿充容量"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "設計容量"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "電池健康度"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "充電週期"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "電池功率"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 分鐘"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "預計充滿時間"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "預計剩餘時間"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "傳感器讀數"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "溫度 %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "風扇 %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "IP 地址"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "地址配置"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "網關"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "DNS 服務器"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "搜索域"
 
 #~ msgid "Refresh"
 #~ msgstr "刷新"

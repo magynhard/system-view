@@ -114,11 +114,20 @@ system-view --summary
 system-view --details
 system-view --details --format=json
 system-view --details --include-identifiers
+system-view --check-update --format=json
+system-view --self-update --yes
+system-view --cli-command
+system-view --cli-command --install [--system]
+system-view --cli-command --remove
 ```
 
-For Flatpak, use `flatpak run de.magynhard.SystemView` in place of `system-view`
-and put the options after the application ID. For AppImage, pass the options to
-the `.AppImage` executable.
+When you launch the **Flatpak** or **AppImage**, System View automatically sets
+up `~/.local/bin/system-view` (without overwriting unmanaged files), so you can
+run `system-view` directly in your terminal. You can also install it system-wide
+in `/usr/local/bin/system-view` or remove it from the main menu (**CLI Command…**)
+or via `--cli-command`. You can still invoke Flatpak explicitly via
+`flatpak run de.magynhard.SystemView` or pass options directly to the `.AppImage`
+executable.
 
 `--summary` gives a compact hardware and operating-system overview. `--details`
 also covers peripherals, network, Bluetooth, power and sensors. The reports use

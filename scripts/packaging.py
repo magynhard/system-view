@@ -186,6 +186,7 @@ def flatpak_manifest(destination):
             "--device=dri",
             "--filesystem=host-root:ro",
             "--filesystem=/run/udev:ro",
+            "--filesystem=~/.local/bin:create",
             "--talk-name=org.freedesktop.Flatpak",
             "--talk-name=org.gnome.Shell",
             "--talk-name=org.gnome.Mutter.DisplayConfig",

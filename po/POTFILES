@@ -1,6 +1,7 @@
 src/SystemView/MainWindow.cs
 src/SystemView/Widgets/UiBuilder.cs
 src/SystemView/Widgets/UpdateDialogs.cs
+src/SystemView/Widgets/CliCommandDialog.cs
 src/SystemView/Sections/OverviewSection.cs
 src/SystemView/Sections/HardwareSections.cs
 src/SystemView/Sections/PeripheralSections.cs

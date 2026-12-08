@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,219 +17,473 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Rendszerinformációk másolása"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Összefoglaló másolása"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Összes információ másolása"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Főmenü"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Frissítések keresése"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "A System View névjegye"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Bezárás"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Nézet frissítése"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Néhány hardveradat zárolva van"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Néhány funkcióhoz további szoftver szükséges"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "További információ"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Oldalsáv be- vagy kikapcsolása"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Vissza"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Előre"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "A rendszer és a hardver áttekintése egy pillantással."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Hardver"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Perifériák"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Rendszer"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Összefoglaló"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Processzor"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Alaplap"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Memória"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Grafika"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Hang"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Meghajtók"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Monitorok"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Kamerák"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Bemeneti eszközök"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Nyomtatók"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Operációs rendszer"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Hálózat"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Energiaellátás"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Érzékelők"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Rendszerinformációk másolása"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Összefoglaló másolása"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Összes információ másolása"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Főmenü"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "CLI-parancs…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Frissítések keresése"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "A System View névjegye"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Nézet frissítése"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Néhány hardveradat zárolva van"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Néhány funkcióhoz további szoftver szükséges"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "További információ"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Oldalsáv be- vagy kikapcsolása"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Vissza"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Előre"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Hardver"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Perifériák"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Rendszer"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "A rendszerinformációk nem olvashatók"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Ismeretlen"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "A hitelesítés megszakítva."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "A hardveradatok zárolását nem sikerült feloldani."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Feloldás…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Feloldás…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Rendszerinformációk olvasása…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Nem sikerült megnyitni a(z) %{app} alkalmazást."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Frissítések keresése…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Elérhető a(z) %{version} verzió"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Frissítés…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "Az System View naprakész (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Nem sikerült ellenőrizni a frissítéseket: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Igen"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Nem"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Aktív"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Inaktív"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} nap %{hours} óra %{minutes} perc"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} óra %{minutes} perc"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} perc"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Csatlakoztatva"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Leválasztva"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Csatlakozás"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Leválasztás"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Nem érhető el"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Nem felügyelt"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "A csatlakozás nem sikerült"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Automatikus"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Kézi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Helyi kapcsolat"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Megosztott"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Letiltva"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Mellőzve"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Töltés"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Merülés"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Teljesen feltöltve"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Nem töltődik"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "%{number}. monitor"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Elsődleges"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Nincs adat"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "A rendszer és a hardver áttekintése egy pillantással."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "OpenGL-információk"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Vulkan-információk"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Hangkiszolgáló és alapértelmezett eszközök"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Korlátozott háttérlekérdezések"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "További processzor- és memóriainformációk"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Nyomtató-információk"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Választható szoftver"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "A Flatpak csak a saját homokozójában elérhető szoftvereket használhatja."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Adja hozzá ezeket a csomagokat az environment.systemPackages beállításhoz a "
 "NixOS-konfigurációjában:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Alkalmazza a konfigurációt a sudo nixos-rebuild switch paranccsal."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -237,1059 +491,1054 @@ msgstr ""
 "További hardveradatok megjelenítéséhez engedélyezze a security.polkit.enable "
 "beállítást és egy grafikus hitelesítési ügynököt."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "A CUPS-könyvtárnak futásidőben is elérhetőnek kell lennie az alkalmazás "
 "számára."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Telepítés a csomagkezelővel:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Telepítse a hiányzó szoftvert a csomagkezelővel."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Hardver-összefoglaló"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} mag · %{threads} szál"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Tároló"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Nincs"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Kernel"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Asztali környezet"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Üzemidő"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Azonosítás"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Modell"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Gyártó"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Architektúra"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "CPU-család"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "Modellazonosító"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Lépésköz"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Topológia és foglalat"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Fizikai magok"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Logikai processzorok"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Foglalatok száma"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Foglalat"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Foglalattípus"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "%{number}. foglalat"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Órajel"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Alap órajel"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Minimális órajel"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Maximális órajel"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Jelenlegi órajel-tartomány"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Órajel-szabályozás"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Elérhető frekvencialépések"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Frekvenciavezérlő"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Ütemező"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Igen"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Nem"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Turbó engedélyezve"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "További processzor-információk"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · %{number}. foglalat"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Feszültség"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Külső órajel"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Beállított órajel"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Gyorsítótárak"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Gyorsítótár-információk"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Adat"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Utasítások"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Adatok és utasítások"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "L%{level} gyorsítótár (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · összesen %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} gyorsítótár-sor"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "%{ways}-utas asszociativitás"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Processzorfunkciók"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Processzorfunkciók"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Jellemzők"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Verzió"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Firmware"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "BIOS gyártója"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "BIOS-verzió"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "BIOS dátuma"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Rendszerindítás és biztonság"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "Régi BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Rendszerindítási mód"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Biztonságos rendszerindítás"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Nem észlelhető"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Észlelve"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Kijelzővezérlő"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "GPU-modell"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "GPU gyártója"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Kártya gyártója"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Alaplapmodell"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Modellcsoport"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Csatlakoztatott monitorok"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI és illesztőprogram"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "PCI-azonosító"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "Alrendszer-azonosító"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "PCI-cím"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Kernel-illesztőprogram"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Jelenlegi PCIe-kapcsolat"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Nincs adat"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Maximális PCIe-kapcsolat"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Memória és órajelek"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Dedikált videomemória"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Jelenlegi GPU-órajel"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Jelenlegi videomemória-órajel"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "GPU-kihasználtság"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "GPU-teljesítmény"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "Grafikus API-k"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "OpenGL-megjelenítő"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Vulkan-illesztőprogram"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "Különálló GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "Integrált GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "Virtuális GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Vulkan-eszköz típusa"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Vulkan-illesztőprogram verziója"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Disk View megnyitása"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Kapacitás"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Típus"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Csatlakozás"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Eszköz"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Eltávolítható"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Figyelmeztetés"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "Rendben"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Állapot (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Hőmérséklet"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Üzemóra"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Utoljára frissítve"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "Telepített RAM"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "Használható RAM"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "Elérhető RAM"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Lapozóterület"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "%{number}. modul"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Időzítések (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Minimális feszültség"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Maximális feszültség"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Rendszerbeállítások megnyitása"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Gépnév"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Futási környezet"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Munkamenet típusa"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Rendszerarchitektúra"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Virtuális gép"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Virtualizáció"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Konténer"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Alkalmazásformátum"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Energiabeállítások megnyitása"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Energiainformációk"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Hálózati adapter"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Csatlakoztatva"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Akkumulátor"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Állapot"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Töltöttség"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Teljes töltési kapacitás"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Tervezési kapacitás"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Akkumulátor állapota"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Töltési ciklusok"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Akkumulátor teljesítménye"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 perc"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Teljes feltöltésig hátralévő idő"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Becsült hátralévő idő"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Töltés"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Merülés"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Teljesen feltöltve"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Nem töltődik"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Kijelzőbeállítások megnyitása"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Monitor"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "Termékazonosító"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Aktív"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Jelenlegi felbontás"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Jelenlegi frissítési frekvencia"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Előnyben részesített felbontás"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Előnyben részesített frissítési frekvencia"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Kijelző mérete"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Átló"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Támogatott felbontások"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "%{number}. monitor"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Elsődleges"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Hangbeállítások megnyitása"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Hangmunkamenet"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Hangkiszolgáló"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Alapértelmezett kimenet"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Alapértelmezett bemenet"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Hangeszköz"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Név"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "Eszközazonosító"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Illesztőprogram"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Kodekek"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Érzékelőadatok"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Hőmérséklet %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "%{number}. ventilátor"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Videoeszközök"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Videorögzítés"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Bemeneti eszköz"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Billentyűzetbeállítások megnyitása"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Egér- és érintőpad-beállítások megnyitása"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Billentyűzet"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Egér"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Játékvezérlő / joystick"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Érintőpad"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Érintőképernyő"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Rajztábla"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "Gyártóazonosító"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Hálózati beállítások megnyitása"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Hálózati adapterek"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Interfész"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Kapcsolatprofil"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Kapcsolat sebessége"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Duplex"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Teljes duplex"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Fél duplex"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "MAC-cím"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Állandó MAC-cím"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Hozzáférési pont (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Jelerősség"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Frekvencia"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Biztonság"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Nyílt hálózat"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Nyomtatóbeállítások megnyitása"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Nyomtató"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Bluetooth-beállítások megnyitása"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Bluetooth-adapterek"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Engedélyezve"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Bluetooth-verzió"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Felderíthető"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Párosítható"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Csatlakoztatott eszközök"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Párosítva"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "IP-címek"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Címbeállítás"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Átjáró"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "DNS-kiszolgálók"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Keresési tartományok"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Inaktív"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} nap %{hours} óra %{minutes} perc"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} óra %{minutes} perc"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} perc"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Leválasztva"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Csatlakozás"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Leválasztás"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Nem érhető el"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Nem felügyelt"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "A csatlakozás nem sikerült"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Automatikus"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Kézi"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Helyi kapcsolat"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Megosztott"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Letiltva"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Mellőzve"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Nem sikerült megnyitni a(z) %{app} alkalmazást."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Frissítések keresése…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Elérhető a(z) %{version} verzió"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Frissítés…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "Az System View naprakész (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Nem sikerült ellenőrizni a frissítéseket: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Frissítés érhető el"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Új verzió"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Csomag"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Újdonságok"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Később"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Letöltés és telepítés"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Újraindítás most"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Frissítés megszakítása…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Frissítés letöltése…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Mégse"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "SHA-256 ellenőrzőösszeg ellenőrzése…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Frissítés telepítése…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "A frissítés telepítve. A(z) %{version} verzió használatához indítsa újra az "
 "System View alkalmazást."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "A frissítés sikertelen."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr ""
 "Az alkalmazáson belüli frissítések csak az AppImage csomaghoz érhetők el."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Kiadási oldal megnyitása"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Nem sikerült megnyitni a kiadási oldalt."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI-parancs"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Elérhetővé teszi az system-view parancsot a terminálban, így közvetlenül futtathatod a CLI-parancsokat a flatpak run vagy az AppImage elérési útja nélkül."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Állapot"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Jelenlegi felhasználó"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Rendszerszintű"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Telepítés rendszerszinten"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Telepítés felhasználónak"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Rendszerszinten telepítve (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Rendszerszinten telepítve, frissítés szükséges (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Jelenlegi felhasználónak telepítve (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Jelenlegi felhasználónak telepítve, frissítés szükséges (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Másik telepítés kezeli"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Nincs telepítve"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Meglévő nem kezelt fájl itt: %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Elavult itt: %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Nincs telepítve (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Megjegyzés: a(z) %{dir} jelenleg nincs a PATH-ban. Telepítsd rendszerszinten, vagy add hozzá a shell-profilodhoz."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Frissítés felhasználónak"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Frissítés rendszerszinten"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "A hitelesítés meg lett szakítva."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Nem sikerült telepíteni a CLI-parancsot."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI-parancs telepítve ide: %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Nem sikerült eltávolítani a CLI-parancsot."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI-parancs eltávolítva."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Hardver-összefoglaló"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} mag · %{threads} szál"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Tároló"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Nincs"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Kernel"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Asztali környezet"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Üzemidő"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Azonosítás"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Modell"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Gyártó"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Architektúra"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "CPU-család"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "Modellazonosító"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Lépésköz"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Topológia és foglalat"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Fizikai magok"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Logikai processzorok"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Foglalatok száma"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Foglalat"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Foglalattípus"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "%{number}. foglalat"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Alap órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Minimális órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Maximális órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Jelenlegi órajel-tartomány"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Órajel-szabályozás"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Elérhető frekvencialépések"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Frekvenciavezérlő"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Ütemező"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Turbó engedélyezve"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "További processzor-információk"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · %{number}. foglalat"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Feszültség"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Külső órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Beállított órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Gyorsítótárak"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Gyorsítótár-információk"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Adat"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Utasítások"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Adatok és utasítások"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "L%{level} gyorsítótár (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · összesen %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} gyorsítótár-sor"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "%{ways}-utas asszociativitás"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Processzorfunkciók"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Processzorfunkciók"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Jellemzők"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Verzió"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "BIOS gyártója"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "BIOS-verzió"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "BIOS dátuma"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Rendszerindítás és biztonság"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "Régi BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Rendszerindítási mód"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Biztonságos rendszerindítás"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Nem észlelhető"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Észlelve"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Kijelzővezérlő"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "GPU-modell"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "GPU gyártója"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Kártya gyártója"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Alaplapmodell"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Modellcsoport"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Csatlakoztatott monitorok"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI és illesztőprogram"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "PCI-azonosító"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "Alrendszer-azonosító"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "PCI-cím"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Kernel-illesztőprogram"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Jelenlegi PCIe-kapcsolat"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Maximális PCIe-kapcsolat"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Memória és órajelek"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Dedikált videomemória"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Jelenlegi GPU-órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Jelenlegi videomemória-órajel"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "GPU-kihasználtság"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "GPU-teljesítmény"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "Grafikus API-k"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "OpenGL-megjelenítő"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Vulkan-illesztőprogram"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "Különálló GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "Integrált GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "Virtuális GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Vulkan-eszköz típusa"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Vulkan-illesztőprogram verziója"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Disk View megnyitása"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Kapacitás"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Típus"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Csatlakozás"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Eszköz"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Eltávolítható"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Figyelmeztetés"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "Rendben"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Állapot (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Hőmérséklet"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Üzemóra"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Utoljára frissítve"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "Telepített RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "Használható RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "Elérhető RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Lapozóterület"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "%{number}. modul"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Időzítések (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Minimális feszültség"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Maximális feszültség"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Kijelzőbeállítások megnyitása"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Monitor"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "Termékazonosító"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Jelenlegi felbontás"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Jelenlegi frissítési frekvencia"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Előnyben részesített felbontás"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Előnyben részesített frissítési frekvencia"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Kijelző mérete"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Átló"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Támogatott felbontások"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Hangbeállítások megnyitása"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Hangmunkamenet"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Hangkiszolgáló"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Alapértelmezett kimenet"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Alapértelmezett bemenet"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Hangeszköz"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Név"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "Eszközazonosító"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Illesztőprogram"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Kodekek"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Videoeszközök"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Videorögzítés"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Bemeneti eszköz"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Billentyűzetbeállítások megnyitása"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Egér- és érintőpad-beállítások megnyitása"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Billentyűzet"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Egér"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Játékvezérlő / joystick"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Érintőpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Érintőképernyő"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Rajztábla"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "Gyártóazonosító"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Nyomtatóbeállítások megnyitása"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Nyomtató"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Rendszerbeállítások megnyitása"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Gépnév"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Futási környezet"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Munkamenet típusa"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Rendszerarchitektúra"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Virtuális gép"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Virtualizáció"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Konténer"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Alkalmazásformátum"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Hálózati beállítások megnyitása"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Hálózati adapterek"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Interfész"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Kapcsolatprofil"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Kapcsolat sebessége"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Teljes duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Fél duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "MAC-cím"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Állandó MAC-cím"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Hozzáférési pont (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Jelerősség"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Frekvencia"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Biztonság"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Nyílt hálózat"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Bluetooth-beállítások megnyitása"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Bluetooth-adapterek"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Engedélyezve"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Bluetooth-verzió"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Felderíthető"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Párosítható"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Csatlakoztatott eszközök"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Párosítva"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Energiabeállítások megnyitása"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Energiainformációk"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Hálózati adapter"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Akkumulátor"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Töltöttség"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Teljes töltési kapacitás"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Tervezési kapacitás"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Akkumulátor állapota"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Töltési ciklusok"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Akkumulátor teljesítménye"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 perc"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Teljes feltöltésig hátralévő idő"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Becsült hátralévő idő"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Érzékelőadatok"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Hőmérséklet %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "%{number}. ventilátor"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "IP-címek"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Címbeállítás"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Átjáró"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "DNS-kiszolgálók"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Keresési tartományok"
 
 #~ msgid "Refresh"
 #~ msgstr "Frissítés"

@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,217 +17,471 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "העתקת פרטי מערכת"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "העתקת תקציר"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "העתקת כל הפרטים"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "תפריט ראשי"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "בדיקת עדכונים"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "על System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "סגירה"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "רענון התצוגה"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "חלק מפרטי החומרה נעולים"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "חלק מהתכונות דורשות תוכנה נוספת"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "מידע נוסף"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "הצגה או הסתרה של סרגל הצד"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "חזרה"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "קדימה"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "המערכת והחומרה שלך במבט אחד."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "חומרה"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "ציוד היקפי"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "מערכת"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "תקציר"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "מעבד"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "לוח אם"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "זיכרון"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "גרפיקה"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "שמע"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "כוננים"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "צגים"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "מצלמות"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "התקני קלט"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "מדפסות"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "מערכת הפעלה"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "רשת"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "חשמל"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "חיישנים"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "העתקת פרטי מערכת"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "העתקת תקציר"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "העתקת כל הפרטים"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "תפריט ראשי"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "פקודת CLI…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "בדיקת עדכונים"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "על System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "סגירה"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "רענון התצוגה"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "חלק מפרטי החומרה נעולים"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "חלק מהתכונות דורשות תוכנה נוספת"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "מידע נוסף"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "הצגה או הסתרה של סרגל הצד"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "חזרה"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "קדימה"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "חומרה"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "ציוד היקפי"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "מערכת"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "לא ניתן לקרוא את פרטי המערכת"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "לא ידוע"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "האימות בוטל."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "לא ניתן לבטל את נעילת פרטי החומרה."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "מבטל נעילה…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "ביטול נעילה…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "קורא את פרטי המערכת…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "לא ניתן לפתוח את %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "בודק עדכונים…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "גרסה %{version} זמינה"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "עדכון…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View מעודכן לגרסה העדכנית (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "לא ניתן לבדוק עדכונים: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "כן"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "לא"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "פעיל"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "לא פעיל"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} ימים %{hours} שעות %{minutes} דקות"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} שעות %{minutes} דקות"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} דקות"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "מחובר"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "מנותק"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "מתחבר"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "מתנתק"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "לא זמין"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "לא מנוהל"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "החיבור נכשל"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "אוטומטי"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "ידני"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "קישור מקומי"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "משותף"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "מושבת"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "מתעלמים ממנו"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "בטעינה"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "בפריקה"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "טעונה במלואה"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "לא בטעינה"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "צג %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "ראשי"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "לא דווח"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "המערכת והחומרה שלך במבט אחד."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "פרטי OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "פרטי Vulkan"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "שרת שמע והתקני ברירת מחדל"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "שאילתות רקע מוגבלות"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "פרטים נוספים על המעבד והזיכרון"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "פרטי מדפסת"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "תוכנה אופציונלית"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "Flatpak יכול להשתמש רק בתוכנה הזמינה בסביבת ארגז החול שלו."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "יש להוסיף את החבילות האלה אל environment.systemPackages בהגדרות NixOS שלך:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "יש להחיל את ההגדרות באמצעות sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -235,1055 +489,1050 @@ msgstr ""
 "יש להפעיל את security.polkit.enable וסוכן אימות גרפי כדי לקבל פרטי חומרה "
 "נוספים."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "ספריית CUPS חייבת להיות זמינה ליישום גם בזמן הריצה."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "התקנה באמצעות מנהל החבילות:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "יש להתקין את התוכנה החסרה באמצעות מנהל החבילות."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "תקציר חומרה"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} ליבות · %{threads} פתילים"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "אחסון"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "ללא"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "ליבה"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "סביבת שולחן עבודה"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "זמן פעולה"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "זיהוי"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "דגם"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "יצרן"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "ארכיטקטורה"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "משפחת מעבדים"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "מזהה דגם"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Stepping"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "טופולוגיה ושקע"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "ליבות פיזיות"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "מעבדים לוגיים"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "מספר שקעים"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "שקע"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "סוג שקע"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "שקע %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "מהירות שעון"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "שעון בסיס"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "מהירות שעון מינימלית"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "מהירות שעון מרבית"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "טווח שעון נוכחי"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "בקרת שעון"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "שלבי תדר זמינים"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "מנהל התקן תדר"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "מווסת"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "כן"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "לא"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Boost מופעל"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "פרטי מעבד נוספים"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · שקע %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "מתח"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "שעון חיצוני"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "שעון מוגדר"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "מטמונים"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "פרטי מטמון"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "נתונים"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "הוראות"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "נתונים והוראות"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "מטמון L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · סך הכול %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} שורות מטמון"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "אסוציאטיביות %{ways}-כיוונית"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "תכונות המעבד"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "תכונות המעבד"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "מאפיינים"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "גרסה"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "קושחה"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "יצרן BIOS"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "גרסת BIOS"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "תאריך BIOS"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "אתחול ואבטחה"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "BIOS מדור קודם"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "מצב אתחול"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "אתחול מאובטח"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "לא זוהה"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "זוהה"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "בקר תצוגה"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "דגם GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "יצרן GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "יצרן הכרטיס"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "דגם הלוח"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "קבוצת דגמים"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "צגים מחוברים"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI ומנהל התקן"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "מזהה PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "מזהה תת־מערכת"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "כתובת PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "מנהל התקן ליבה"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "קישור PCIe נוכחי"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "לא דווח"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "קישור PCIe מרבי"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "זיכרון ושעונים"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "זיכרון וידאו ייעודי"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "שעון GPU נוכחי"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "שעון זיכרון וידאו נוכחי"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "ניצולת GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "הספק GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "ממשקי API גרפיים"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "מנוע עיבוד OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "מנהל התקן Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "GPU נפרד"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "GPU משולב"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "GPU וירטואלי"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "סוג התקן Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "גרסת מנהל התקן Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "פתיחת Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "קיבולת"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "סוג"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "חיבור"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "התקן"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "ניתן להסרה"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "אזהרה"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "תקין"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "מצב (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "טמפרטורה"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "שעות פעילות"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "עודכן לאחרונה"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "זיכרון RAM מותקן"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "זיכרון RAM שמיש"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "זיכרון RAM זמין"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "זיכרון החלפה"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "מודול %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "תזמונים (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "מתח מינימלי"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "מתח מרבי"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "פתיחת הגדרות המערכת"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "שם מארח"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "סביבת זמן ריצה"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "סוג הפעלה"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "ארכיטקטורת מערכת"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "מכונה וירטואלית"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "וירטואליזציה"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "מכולה"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "פורמט יישום"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "פתיחת הגדרות צריכת חשמל"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "פרטי צריכת חשמל"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "מתאם חשמל"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "מחובר"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "סוללה"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "מצב"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "טעינה"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "קיבולת טעינה מלאה"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "קיבולת מתוכננת"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "מצב הסוללה"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "מחזורי טעינה"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "הספק הסוללה"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 דקות"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "זמן משוער עד לטעינה מלאה"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "זמן משוער שנותר"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "בטעינה"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "בפריקה"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "טעונה במלואה"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "לא בטעינה"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "פתיחת הגדרות תצוגה"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "צג"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "מזהה מוצר"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "פעיל"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "רזולוציה נוכחית"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "קצב רענון נוכחי"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "רזולוציה מועדפת"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "קצב רענון מועדף"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "גודל תצוגה"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "אלכסון"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "רזולוציות נתמכות"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "צג %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "ראשי"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "פתיחת הגדרות שמע"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "הפעלת שמע"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "שרת שמע"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "פלט ברירת מחדל"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "קלט ברירת מחדל"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "התקן שמע"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "שם"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "מזהה התקן"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "מנהל התקן"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "קודקים"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "קריאות חיישנים"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "טמפרטורה %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "מאוורר %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "התקני וידאו"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "לכידת וידאו"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "התקן קלט"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "פתיחת הגדרות מקלדת"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "פתיחת הגדרות עכבר ומשטח מגע"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "מקלדת"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "עכבר"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "משטח משחק / ג׳ויסטיק"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "משטח מגע"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "מסך מגע"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "לוח גרפי"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "מזהה ספק"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "פתיחת הגדרות רשת"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "מתאמי רשת"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "ממשק"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "פרופיל חיבור"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "מהירות קישור"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "דופלקס"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "דופלקס מלא"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "חצי דופלקס"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "כתובת MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "כתובת MAC קבועה"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "נקודת גישה (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "עוצמת אות"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "תדר"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "אבטחה"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "רשת פתוחה"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "פתיחת הגדרות מדפסת"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "מדפסת"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "פתיחת הגדרות Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "מתאמי Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "מופעל"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "גרסת Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "ניתן לגילוי"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "ניתן לצימוד"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "התקנים מחוברים"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "מצומד"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "כתובות IP"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "הגדרת כתובת"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "שער"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "שרתי DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "מתחמי חיפוש"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "לא פעיל"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} ימים %{hours} שעות %{minutes} דקות"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} שעות %{minutes} דקות"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} דקות"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "מנותק"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "מתחבר"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "מתנתק"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "לא זמין"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "לא מנוהל"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "החיבור נכשל"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "אוטומטי"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "ידני"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "קישור מקומי"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "משותף"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "מושבת"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "מתעלמים ממנו"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "לא ניתן לפתוח את %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "בודק עדכונים…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "גרסה %{version} זמינה"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "עדכון…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View מעודכן לגרסה העדכנית (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "לא ניתן לבדוק עדכונים: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "קיים עדכון זמין"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "גרסה חדשה"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "חבילה"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "מה חדש"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "מאוחר יותר"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "הורדה והתקנה"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "הפעלה מחדש עכשיו"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "מבטל עדכון…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "מוריד עדכון…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "ביטול"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "מאמת סיכום ביקורת SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "מתקין עדכון…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "העדכון הותקן. יש להפעיל מחדש את System View כדי להשתמש בגרסה %{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "העדכון נכשל."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "עדכונים מתוך היישום זמינים רק עבור חבילת AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "פתיחת דף הגרסה"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "לא ניתן לפתוח את דף הגרסה."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "פקודת CLI"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "מאפשרת להשתמש בפקודה system-view במסוף כדי להריץ פקודות CLI ישירות בלי להקליד flatpak run או את נתיב ה-AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "מצב"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "משתמש נוכחי"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "לכל המערכת"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "הסרה"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "התקן לכל המערכת"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "התקן למשתמש"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "מותקן לכל המערכת (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "מותקן לכל המערכת, נדרש עדכון (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "מותקן למשתמש הנוכחי (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "מותקן למשתמש הנוכחי, נדרש עדכון (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "מנוהל על ידי התקנה אחרת"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "לא מותקן"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "קיים קובץ לא מנוהל ב-%{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "לא מעודכן ב-%{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "לא מותקן (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "הערה: %{dir} אינו נמצא כעת ב-PATH שלך. התקן לכל המערכת או הוסף אותו לפרופיל המעטפת."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "עדכן למשתמש"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "עדכן לכל המערכת"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "האימות בוטל."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "לא ניתן היה להתקין את פקודת ה-CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "פקודת ה-CLI הותקנה ב-%{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "לא ניתן היה להסיר את פקודת ה-CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "פקודת ה-CLI הוסרה."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "תקציר חומרה"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} ליבות · %{threads} פתילים"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "אחסון"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "ללא"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "ליבה"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "סביבת שולחן עבודה"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "זמן פעולה"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "זיהוי"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "דגם"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "יצרן"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "ארכיטקטורה"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "משפחת מעבדים"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "מזהה דגם"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Stepping"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "טופולוגיה ושקע"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "ליבות פיזיות"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "מעבדים לוגיים"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "מספר שקעים"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "שקע"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "סוג שקע"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "שקע %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "מהירות שעון"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "שעון בסיס"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "מהירות שעון מינימלית"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "מהירות שעון מרבית"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "טווח שעון נוכחי"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "בקרת שעון"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "שלבי תדר זמינים"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "מנהל התקן תדר"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "מווסת"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Boost מופעל"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "פרטי מעבד נוספים"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · שקע %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "מתח"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "שעון חיצוני"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "שעון מוגדר"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "מטמונים"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "פרטי מטמון"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "נתונים"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "הוראות"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "נתונים והוראות"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "מטמון L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · סך הכול %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} שורות מטמון"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "אסוציאטיביות %{ways}-כיוונית"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "תכונות המעבד"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "תכונות המעבד"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "מאפיינים"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "גרסה"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "קושחה"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "יצרן BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "גרסת BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "תאריך BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "אתחול ואבטחה"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "BIOS מדור קודם"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "מצב אתחול"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "אתחול מאובטח"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "לא זוהה"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "זוהה"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "בקר תצוגה"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "דגם GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "יצרן GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "יצרן הכרטיס"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "דגם הלוח"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "קבוצת דגמים"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "צגים מחוברים"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI ומנהל התקן"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "מזהה PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "מזהה תת־מערכת"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "כתובת PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "מנהל התקן ליבה"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "קישור PCIe נוכחי"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "קישור PCIe מרבי"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "זיכרון ושעונים"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "זיכרון וידאו ייעודי"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "שעון GPU נוכחי"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "שעון זיכרון וידאו נוכחי"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "ניצולת GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "הספק GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "ממשקי API גרפיים"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "מנוע עיבוד OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "מנהל התקן Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "GPU נפרד"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "GPU משולב"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "GPU וירטואלי"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "סוג התקן Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "גרסת מנהל התקן Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "פתיחת Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "קיבולת"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "סוג"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "חיבור"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "התקן"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "ניתן להסרה"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "אזהרה"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "תקין"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "מצב (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "טמפרטורה"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "שעות פעילות"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "עודכן לאחרונה"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "זיכרון RAM מותקן"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "זיכרון RAM שמיש"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "זיכרון RAM זמין"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "זיכרון החלפה"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "מודול %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "תזמונים (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "מתח מינימלי"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "מתח מרבי"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "פתיחת הגדרות תצוגה"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "צג"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "מזהה מוצר"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "רזולוציה נוכחית"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "קצב רענון נוכחי"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "רזולוציה מועדפת"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "קצב רענון מועדף"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "גודל תצוגה"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "אלכסון"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "רזולוציות נתמכות"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "פתיחת הגדרות שמע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "הפעלת שמע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "שרת שמע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "פלט ברירת מחדל"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "קלט ברירת מחדל"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "התקן שמע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "שם"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "מזהה התקן"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "מנהל התקן"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "קודקים"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "התקני וידאו"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "לכידת וידאו"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "התקן קלט"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "פתיחת הגדרות מקלדת"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "פתיחת הגדרות עכבר ומשטח מגע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "מקלדת"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "עכבר"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "משטח משחק / ג׳ויסטיק"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "משטח מגע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "מסך מגע"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "לוח גרפי"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "מזהה ספק"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "פתיחת הגדרות מדפסת"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "מדפסת"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "פתיחת הגדרות המערכת"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "שם מארח"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "סביבת זמן ריצה"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "סוג הפעלה"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "ארכיטקטורת מערכת"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "מכונה וירטואלית"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "וירטואליזציה"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "מכולה"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "פורמט יישום"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "פתיחת הגדרות רשת"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "מתאמי רשת"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "ממשק"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "פרופיל חיבור"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "מהירות קישור"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "דופלקס מלא"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "חצי דופלקס"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "דופלקס"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "כתובת MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "כתובת MAC קבועה"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "נקודת גישה (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "עוצמת אות"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "תדר"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "אבטחה"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "רשת פתוחה"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "פתיחת הגדרות Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "מתאמי Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "מופעל"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "גרסת Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "ניתן לגילוי"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "ניתן לצימוד"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "התקנים מחוברים"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "מצומד"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "פתיחת הגדרות צריכת חשמל"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "פרטי צריכת חשמל"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "מתאם חשמל"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "סוללה"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "טעינה"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "קיבולת טעינה מלאה"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "קיבולת מתוכננת"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "מצב הסוללה"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "מחזורי טעינה"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "הספק הסוללה"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 דקות"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "זמן משוער עד לטעינה מלאה"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "זמן משוער שנותר"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "קריאות חיישנים"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "טמפרטורה %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "מאוורר %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "כתובות IP"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "הגדרת כתובת"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "שער"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "שרתי DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "מתחמי חיפוש"
 
 #~ msgid "Refresh"
 #~ msgstr "רענון"

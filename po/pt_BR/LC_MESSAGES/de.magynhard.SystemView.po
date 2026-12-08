@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -18,218 +18,472 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Copiar informações do sistema"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Copiar resumo"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Copiar todas as informações"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Menu principal"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Verificar atualizações"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "Sobre o System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Fechar"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Atualizar a visualização"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Alguns detalhes do hardware estão bloqueados"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Alguns recursos precisam de software adicional"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Mais informações"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Mostrar ou ocultar a barra lateral"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Voltar"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Avançar"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Seu sistema e hardware de uma só vez."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Hardware"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Periféricos"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Sistema"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Resumo"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Processador"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Placa-mãe"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Memória"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Gráficos"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Áudio"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Unidades"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Monitores"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Câmeras"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Dispositivos de entrada"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Impressoras"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Sistema operacional"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Rede"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Energia"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Sensores"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Copiar informações do sistema"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Copiar resumo"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Copiar todas as informações"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Menu principal"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "Comando CLI…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Verificar atualizações"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "Sobre o System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Fechar"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Atualizar a visualização"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Alguns detalhes do hardware estão bloqueados"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Alguns recursos precisam de software adicional"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Mais informações"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Mostrar ou ocultar a barra lateral"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Voltar"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Avançar"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Hardware"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Periféricos"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Sistema"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Não foi possível ler as informações do sistema"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Desconhecido"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Autenticação cancelada."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Não foi possível desbloquear os detalhes do hardware."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Desbloqueando…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Desbloquear…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Lendo informações do sistema…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Não foi possível abrir %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Verificando atualizações…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "A versão %{version} está disponível"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Atualizar…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "O System View está atualizado (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Não foi possível verificar atualizações: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Sim"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Não"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Ativo"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Inativo"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} d %{hours} h %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} h %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "PAN Bluetooth"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Conectado"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Desconectado"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Conectando"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Desconectando"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Indisponível"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Não gerenciado"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Falha na conexão"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Automático"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Manual"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Link-local"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Compartilhado"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Desativado"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Ignorado"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Carregando"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Descarregando"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Totalmente carregada"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Não está carregando"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "Monitor %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Principal"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Não informado"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Seu sistema e hardware de uma só vez."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "Informações do OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Informações do Vulkan"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Servidor de áudio e dispositivos padrão"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Consultas em segundo plano com tempo limitado"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Detalhes adicionais do processador e da memória"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Informações da impressora"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Software opcional"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "O Flatpak só pode usar software disponível dentro da sua área isolada."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Adicione estes pacotes a environment.systemPackages na sua configuração do "
 "NixOS:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Aplique a configuração com sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -237,1059 +491,1054 @@ msgstr ""
 "Ative security.polkit.enable e um agente gráfico de autenticação para obter "
 "detalhes adicionais do hardware."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "A biblioteca CUPS também precisa estar disponível para o aplicativo durante "
 "a execução."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Instale usando seu gerenciador de pacotes:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Instale o software que falta usando seu gerenciador de pacotes."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Resumo do hardware"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} núcleos · %{threads} threads"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Armazenamento"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Nenhum"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Kernel"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Ambiente de desktop"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Tempo de atividade"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Identificação"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Modelo"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Fabricante"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Arquitetura"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "Família da CPU"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "ID do modelo"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Revisão"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Topologia e soquete"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Núcleos físicos"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Processadores lógicos"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Número de soquetes"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Soquete"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Tipo de soquete"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "Soquete %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Velocidade do clock"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Clock base"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Clock mínimo"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Clock máximo"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Faixa de clock atual"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Controle de clock"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Etapas de frequência disponíveis"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Driver de frequência"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Governador"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Sim"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Não"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Boost ativado"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Informações adicionais do processador"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · Soquete %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Tensão"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Clock externo"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Clock configurado"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Caches"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Informações do cache"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Dados"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Instruções"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Dados e instruções"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "Cache L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · %{total} no total"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} linhas de cache"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "Associativo de %{ways} vias"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Recursos do processador"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Recursos do processador"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Características"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Revisão"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Firmware"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "Fabricante da BIOS"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "Versão da BIOS"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "Data da BIOS"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Inicialização e segurança"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "BIOS legada"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Modo de inicialização"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Inicialização segura"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Não detectado"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Detectado"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Controlador gráfico"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "Modelo da GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "Fabricante da GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Fabricante da placa"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Modelo da placa"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Grupo do modelo"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Monitores conectados"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI e driver"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "ID PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "ID do subsistema"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "Endereço PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Driver do kernel"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Link PCIe atual"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Não informado"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Link PCIe máximo"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Memória e clocks"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Memória de vídeo dedicada"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Clock atual da GPU"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Clock atual da memória de vídeo"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "Uso da GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "Potência da GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "APIs gráficas"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "Renderizador OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Driver Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "GPU dedicada"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "GPU integrada"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "GPU virtual"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Tipo de dispositivo Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Versão do driver Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Abrir o Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Capacidade"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Tipo"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Conexão"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Dispositivo"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Removível"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Aviso"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "OK"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Status (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Temperatura"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Horas de funcionamento"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Última atualização"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "RAM instalada"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "RAM utilizável"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "RAM disponível"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Swap"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "Módulo %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Tempos (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Tensão mínima"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Tensão máxima"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Abrir as configurações do sistema"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Nome do host"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Ambiente de execução"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Tipo de sessão"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Arquitetura do sistema"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Máquina virtual"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Virtualização"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Contêiner"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Formato do aplicativo"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Abrir as configurações de energia"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Informações de energia"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Adaptador de energia"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Conectado"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Bateria"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Status"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Carga"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Capacidade de carga completa"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Capacidade de projeto"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Saúde da bateria"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Ciclos de carga"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Potência da bateria"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 min"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Tempo estimado até a carga completa"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Tempo restante estimado"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Carregando"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Descarregando"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Totalmente carregada"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Não está carregando"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Abrir as configurações de tela"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Monitor"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "ID do produto"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Ativo"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Resolução atual"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Taxa de atualização atual"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Resolução preferida"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Taxa de atualização preferida"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Tamanho da tela"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Diagonal"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Resoluções compatíveis"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "Monitor %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Principal"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Abrir as configurações de som"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Sessão de áudio"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Servidor de áudio"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Saída padrão"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Entrada padrão"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Dispositivo de áudio"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Nome"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "ID do dispositivo"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Driver"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Codecs"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Leituras dos sensores"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Temperatura %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "Ventoinha %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Dispositivos de vídeo"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Captura de vídeo"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Dispositivo de entrada"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Abrir as configurações do teclado"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Abrir as configurações do mouse e do touchpad"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Teclado"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Mouse"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Controle / joystick"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Touchpad"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Tela sensível ao toque"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Mesa digitalizadora"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "ID do fabricante"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Abrir as configurações de rede"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Adaptadores de rede"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Interface"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Perfil de conexão"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Velocidade do link"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Duplex"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Full duplex"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Half duplex"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "Endereço MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Endereço MAC permanente"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Ponto de acesso (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Intensidade do sinal"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Frequência"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Segurança"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Rede aberta"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Abrir as configurações da impressora"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Impressora"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Abrir as configurações do Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Adaptadores Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Ativado"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Versão do Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Visível"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Disponível para pareamento"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Dispositivos conectados"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Pareado"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "Endereços IP"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Configuração de endereço"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Gateway"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "Servidores DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Domínios de pesquisa"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Inativo"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} d %{hours} h %{minutes} min"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} h %{minutes} min"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} min"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "PAN Bluetooth"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Desconectado"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Conectando"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Desconectando"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Indisponível"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Não gerenciado"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Falha na conexão"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Automático"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Manual"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Link-local"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Compartilhado"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Desativado"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Ignorado"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Não foi possível abrir %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Verificando atualizações…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "A versão %{version} está disponível"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Atualizar…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "O System View está atualizado (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Não foi possível verificar atualizações: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Atualização disponível"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Nova versão"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Pacote"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Novidades"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Mais tarde"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Baixar e instalar"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Reiniciar agora"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Cancelando atualização…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Baixando atualização…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Verificando soma de verificação SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Instalando atualização…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Atualização instalada. Reinicie o System View para usar a versão %{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Falha na atualização."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr ""
 "As atualizações no aplicativo estão disponíveis apenas para o pacote "
 "AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Abrir página de lançamento"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Não foi possível abrir a página de lançamento."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Comando CLI"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Disponibiliza o comando system-view no terminal para executar comandos CLI diretamente sem digitar flatpak run ou o caminho do AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Status"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Usuário atual"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Todo o sistema"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Remover"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Instalar para todo o sistema"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Instalar para o usuário"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Instalado para todo o sistema (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Instalado para todo o sistema, precisa atualizar (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Instalado para o usuário atual (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Instalado para o usuário atual, precisa atualizar (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Gerenciado por outra instalação"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Não instalado"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Arquivo não gerenciado existente em %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Desatualizado em %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Não instalado (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Nota: %{dir} não está atualmente no seu PATH. Instale para todo o sistema ou adicione-o ao perfil do shell."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Atualizar para o usuário"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Atualizar para todo o sistema"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "A autorização foi cancelada."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Não foi possível instalar o comando CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Comando CLI instalado em %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Não foi possível remover o comando CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Comando CLI removido."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Resumo do hardware"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} núcleos · %{threads} threads"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Armazenamento"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Nenhum"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Kernel"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Ambiente de desktop"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Tempo de atividade"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Identificação"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Modelo"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Fabricante"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Arquitetura"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "Família da CPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "ID do modelo"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Revisão"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Topologia e soquete"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Núcleos físicos"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Processadores lógicos"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Número de soquetes"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Soquete"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Tipo de soquete"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "Soquete %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Velocidade do clock"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Clock base"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Clock mínimo"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Clock máximo"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Faixa de clock atual"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Controle de clock"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Etapas de frequência disponíveis"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Driver de frequência"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Governador"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Boost ativado"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Informações adicionais do processador"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · Soquete %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Tensão"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Clock externo"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Clock configurado"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Caches"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Informações do cache"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Dados"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Instruções"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Dados e instruções"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "Cache L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · %{total} no total"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} linhas de cache"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "Associativo de %{ways} vias"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Recursos do processador"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Recursos do processador"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Características"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Revisão"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "Fabricante da BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "Versão da BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "Data da BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Inicialização e segurança"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "BIOS legada"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Modo de inicialização"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Inicialização segura"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Não detectado"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Detectado"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Controlador gráfico"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "Modelo da GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "Fabricante da GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Fabricante da placa"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Modelo da placa"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Grupo do modelo"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Monitores conectados"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI e driver"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "ID PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "ID do subsistema"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "Endereço PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Driver do kernel"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Link PCIe atual"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Link PCIe máximo"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Memória e clocks"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Memória de vídeo dedicada"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Clock atual da GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Clock atual da memória de vídeo"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "Uso da GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "Potência da GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "APIs gráficas"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "Renderizador OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Driver Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "GPU dedicada"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "GPU integrada"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "GPU virtual"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Tipo de dispositivo Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Versão do driver Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Abrir o Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Capacidade"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Tipo"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Conexão"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Dispositivo"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Removível"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Aviso"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "OK"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Status (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Temperatura"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Horas de funcionamento"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Última atualização"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "RAM instalada"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "RAM utilizável"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "RAM disponível"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Swap"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "Módulo %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Tempos (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Tensão mínima"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Tensão máxima"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Abrir as configurações de tela"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Monitor"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "ID do produto"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Resolução atual"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Taxa de atualização atual"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Resolução preferida"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Taxa de atualização preferida"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Tamanho da tela"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Diagonal"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Resoluções compatíveis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Abrir as configurações de som"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Sessão de áudio"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Servidor de áudio"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Saída padrão"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Entrada padrão"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Dispositivo de áudio"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Nome"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "ID do dispositivo"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Driver"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Codecs"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Dispositivos de vídeo"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Captura de vídeo"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Dispositivo de entrada"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Abrir as configurações do teclado"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Abrir as configurações do mouse e do touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Teclado"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Mouse"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Controle / joystick"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Tela sensível ao toque"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Mesa digitalizadora"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "ID do fabricante"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Abrir as configurações da impressora"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Impressora"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Abrir as configurações do sistema"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Nome do host"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Ambiente de execução"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Tipo de sessão"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Arquitetura do sistema"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Máquina virtual"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Virtualização"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Contêiner"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Formato do aplicativo"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Abrir as configurações de rede"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Adaptadores de rede"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Interface"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Perfil de conexão"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Velocidade do link"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Full duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Half duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "Endereço MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Endereço MAC permanente"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Ponto de acesso (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Intensidade do sinal"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Frequência"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Segurança"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Rede aberta"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Abrir as configurações do Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Adaptadores Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Ativado"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Versão do Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Visível"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Disponível para pareamento"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Dispositivos conectados"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Pareado"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Abrir as configurações de energia"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Informações de energia"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Adaptador de energia"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Bateria"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Carga"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Capacidade de carga completa"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Capacidade de projeto"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Saúde da bateria"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Ciclos de carga"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Potência da bateria"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 min"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Tempo estimado até a carga completa"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Tempo restante estimado"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Leituras dos sensores"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Temperatura %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "Ventoinha %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "Endereços IP"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Configuração de endereço"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Gateway"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "Servidores DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Domínios de pesquisa"
 
 #~ msgid "Refresh"
 #~ msgstr "Atualizar"

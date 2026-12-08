@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -16,216 +16,470 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "انسخ معلومات النظام"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "انسخ الملخص"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "انسخ كل المعلومات"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "القائمة الرئيسية"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "التحقق من التحديثات"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "حول System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "أغلق"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "تحديث العرض"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "بعض تفاصيل العتاد مقفلة"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "تتطلب بعض الميزات برامج إضافية"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "مزيد من المعلومات"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "تبديل الشريط الجانبي"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "رجوع"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "تقدم"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "اطّلع على نظامك وعتادك بنظرة واحدة."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "العتاد"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "الأجهزة الطرفية"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "النظام"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "الملخص"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "المعالج"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "اللوحة الأم"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "الذاكرة"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "الرسوميات"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "الصوت"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "محركات الأقراص"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "الشاشات"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "الكاميرات"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "أجهزة الإدخال"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "الطابعات"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "نظام التشغيل"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "الشبكة"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "الطاقة"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "المستشعرات"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "انسخ معلومات النظام"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "انسخ الملخص"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "انسخ كل المعلومات"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "القائمة الرئيسية"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "أمر سطر الأوامر…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "التحقق من التحديثات"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "حول System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "أغلق"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "تحديث العرض"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "بعض تفاصيل العتاد مقفلة"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "تتطلب بعض الميزات برامج إضافية"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "مزيد من المعلومات"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "تبديل الشريط الجانبي"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "رجوع"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "تقدم"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "العتاد"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "الأجهزة الطرفية"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "النظام"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "تعذرت قراءة معلومات النظام"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "غير معروف"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "أُلغيت المصادقة."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "تعذر فتح تفاصيل العتاد."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "جارٍ إلغاء القفل…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "ألغِ القفل…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "جارٍ قراءة معلومات النظام…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "تعذّر فتح %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "جارٍ التحقق من التحديثات…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "الإصدار %{version} متاح"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "تحديث…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View محدّث إلى آخر إصدار (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "تعذّر التحقق من التحديثات: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "نعم"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "لا"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "نشط"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "غير نشط"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} يوم %{hours} س %{minutes} د"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} س %{minutes} د"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} د"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "متصل"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "غير متصل"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "جارٍ الاتصال"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "جارٍ قطع الاتصال"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "غير متاح"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "غير مُدار"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "فشل الاتصال"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "يدوي"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "ارتباط محلي"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "مشترك"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "معطّل"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "متجاهل"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "جارٍ الشحن"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "جارٍ التفريغ"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "مُشحن بالكامل"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "لا يشحن"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "الشاشة %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "أساسي"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "غير مُبلّغ عنه"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "اطّلع على نظامك وعتادك بنظرة واحدة."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "معلومات OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "معلومات Vulkan"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "خادم الصوت والأجهزة الافتراضية"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "استعلامات خلفية محدودة"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "تفاصيل إضافية عن المعالج والذاكرة"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "معلومات الطابعة"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "برامج اختيارية"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "لا يمكن لـ Flatpak استخدام سوى البرامج المتاحة داخل بيئته المعزولة."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr "أضف هذه الحزم إلى environment.systemPackages في إعداد NixOS لديك:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "طبّق إعداداتك باستخدام sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -233,1054 +487,1049 @@ msgstr ""
 "فعّل security.polkit.enable ووكيل مصادقة رسوميًا للحصول على تفاصيل إضافية عن "
 "العتاد."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "يجب أن تكون مكتبة CUPS متاحة للتطبيق أثناء التشغيل أيضًا."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "ثبّت باستخدام مدير الحزم:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "ثبّت البرامج الناقصة باستخدام مدير الحزم."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "ملخص العتاد"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} أنوية · %{threads} خيطًا"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "التخزين"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "لا شيء"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "النواة"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "بيئة سطح المكتب"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "مدة التشغيل"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "التعريف"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "الطراز"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "الشركة المصنّعة"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "البنية"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "عائلة وحدة المعالجة المركزية"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "معرّف الطراز"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "مراجعة الشريحة"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "البنية والمقبس"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "الأنوية الفعلية"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "المعالجات المنطقية"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "عدد المقابس"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "المقبس"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "نوع المقبس"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "المقبس %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "سرعة الساعة"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "الساعة الأساسية"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "أدنى سرعة للساعة"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "أقصى سرعة للساعة"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "نطاق الساعة الحالي"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "التحكم بالساعة"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "خطوات التردد المتاحة"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "برنامج تشغيل التردد"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "منظّم التردد"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "نعم"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "لا"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "التعزيز مفعّل"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "معلومات إضافية عن المعالج"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · المقبس %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "الجهد"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "الساعة الخارجية"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "الساعة المضبوطة"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "ذاكرات التخزين المؤقت"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "معلومات ذاكرة التخزين المؤقت"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "البيانات"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "التعليمات"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "البيانات والتعليمات"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "ذاكرة التخزين المؤقت L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · الإجمالي %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} سطرًا في ذاكرة التخزين المؤقت"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "ترابطية %{ways} اتجاهات"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "ميزات المعالج"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "ميزات المعالج"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "الخصائص"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "المراجعة"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "البرنامج الثابت"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "الشركة المصنّعة لـ BIOS"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "إصدار BIOS"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "تاريخ BIOS"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "الإقلاع والأمان"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "BIOS قديم"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "وضع الإقلاع"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "الإقلاع الآمن"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "لم يُكتشف"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "تم الاكتشاف"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "متحكم العرض"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "طراز GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "الشركة المصنّعة لـ GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "الشركة المصنّعة للبطاقة"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "طراز اللوحة"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "مجموعة الطراز"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "الشاشات المتصلة"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI وبرنامج التشغيل"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "معرّف PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "معرّف النظام الفرعي"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "عنوان PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "برنامج تشغيل النواة"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "وصلة PCIe الحالية"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "غير مُبلّغ عنه"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "أقصى وصلة PCIe"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "الذاكرة والساعات"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "ذاكرة فيديو مخصصة"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "ساعة GPU الحالية"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "ساعة ذاكرة الفيديو الحالية"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "استخدام GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "طاقة GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "واجهات برمجة الرسوميات"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "مصيّر OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "برنامج تشغيل Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "GPU منفصل"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "GPU مدمج"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "GPU افتراضي"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "نوع جهاز Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "إصدار برنامج تشغيل Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "افتح Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "السعة"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "النوع"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "الاتصال"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "الجهاز"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "قابل للإزالة"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "تحذير"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "سليم"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "الحالة (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "درجة الحرارة"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "ساعات التشغيل"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "آخر تحديث"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "ذاكرة RAM المثبتة"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "ذاكرة RAM القابلة للاستخدام"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "ذاكرة RAM المتاحة"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "الذاكرة البديلة"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "الوحدة %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "التوقيتات (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "أدنى جهد"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "أقصى جهد"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "افتح إعدادات النظام"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "اسم المضيف"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "بيئة التشغيل"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "نوع الجلسة"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "بنية النظام"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "آلة افتراضية"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "الافتراضية"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "حاوية"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "تنسيق التطبيق"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "افتح إعدادات الطاقة"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "معلومات الطاقة"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "محوّل الطاقة"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "متصل"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "البطارية"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "الحالة"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "الشحن"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "سعة الشحن الكامل"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "السعة التصميمية"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "حالة البطارية"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "دورات الشحن"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "قدرة البطارية"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 دقيقة"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "الوقت المتوقع حتى الشحن الكامل"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "الوقت المتبقي المتوقع"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "جارٍ الشحن"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "جارٍ التفريغ"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "مُشحن بالكامل"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "لا يشحن"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "افتح إعدادات الشاشة"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "الشاشة"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "معرّف المنتج"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "نشط"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "الدقة الحالية"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "معدل التحديث الحالي"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "الدقة المفضلة"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "معدل التحديث المفضل"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "حجم الشاشة"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "القطر"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "الدقات المدعومة"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "الشاشة %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "أساسي"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "افتح إعدادات الصوت"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "جلسة الصوت"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "خادم الصوت"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "الإخراج الافتراضي"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "الإدخال الافتراضي"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "جهاز الصوت"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "الاسم"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "معرّف الجهاز"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "برنامج التشغيل"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "المرمّزات"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "قراءات المستشعرات"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "درجة الحرارة %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "المروحة %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "أجهزة الفيديو"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "التقاط الفيديو"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "جهاز إدخال"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "افتح إعدادات لوحة المفاتيح"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "افتح إعدادات الفأرة ولوحة اللمس"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "لوحة المفاتيح"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "الفأرة"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "لوحة ألعاب / عصا تحكم"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "لوحة اللمس"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "شاشة لمس"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "لوحة رسومية"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "معرّف المورّد"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "افتح إعدادات الشبكة"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "محولات الشبكة"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "الواجهة"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "ملف تعريف الاتصال"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "سرعة الاتصال"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "ازدواجية"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "ازدواجية كاملة"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "نصف ازدواجية"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "عنوان MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "عنوان MAC دائم"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "نقطة الوصول (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "قوة الإشارة"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "التردد"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "الأمان"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "شبكة مفتوحة"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "افتح إعدادات الطابعة"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "الطابعة"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "افتح إعدادات Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "محولات Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "مفعّل"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "إصدار Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "قابل للاكتشاف"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "قابل للاقتران"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "الأجهزة المتصلة"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "مقترن"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "عناوين IP"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "إعداد العنوان"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "البوابة"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "خوادم DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "نطاقات البحث"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "غير نشط"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} يوم %{hours} س %{minutes} د"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} س %{minutes} د"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} د"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "غير متصل"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "جارٍ الاتصال"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "جارٍ قطع الاتصال"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "غير متاح"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "غير مُدار"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "فشل الاتصال"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "تلقائي"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "يدوي"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "ارتباط محلي"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "مشترك"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "معطّل"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "متجاهل"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "تعذّر فتح %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "جارٍ التحقق من التحديثات…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "الإصدار %{version} متاح"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "تحديث…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View محدّث إلى آخر إصدار (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "تعذّر التحقق من التحديثات: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "يتوفر تحديث"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "الإصدار الجديد"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "الحزمة"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "ما الجديد"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "لاحقًا"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "تنزيل وتثبيت"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "إعادة التشغيل الآن"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "جارٍ إلغاء التحديث…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "جارٍ تنزيل التحديث…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "إلغاء"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "جارٍ التحقق من المجموع الاختباري SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "جارٍ تثبيت التحديث…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr "تم تثبيت التحديث. أعد تشغيل System View لاستخدام الإصدار %{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "فشل التحديث."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "التحديثات داخل التطبيق متاحة فقط لحزمة AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "فتح صفحة الإصدار"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "تعذّر فتح صفحة الإصدار."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "أمر سطر الأوامر"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "يتيح الأمر system-view في الطرفية لتتمكن من تشغيل أوامر CLI مباشرة دون كتابة flatpak run أو مسار ملف AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "الحالة"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "المستخدم الحالي"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "على مستوى النظام"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "إزالة"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "تثبيت على مستوى النظام"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "تثبيت للمستخدم"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "مثبّت على مستوى النظام (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "مثبّت على مستوى النظام ويحتاج إلى تحديث (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "مثبّت للمستخدم الحالي (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "مثبّت للمستخدم الحالي ويحتاج إلى تحديث (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "تُدار بواسطة تثبيت آخر"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "غير مثبّت"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "يوجد ملف غير مُدار في %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "قديم في %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "غير مثبّت (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "ملاحظة: المجلد %{dir} غير موجود حاليًا في PATH. ثبّت على مستوى النظام أو أضفه إلى ملف تعريف الصدفة."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "تحديث للمستخدم"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "تحديث على مستوى النظام"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "أُلغيت المصادقة."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "تعذّر تثبيت أمر سطر الأوامر."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "تم تثبيت أمر سطر الأوامر في %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "تعذّرت إزالة أمر سطر الأوامر."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "تمت إزالة أمر سطر الأوامر."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "ملخص العتاد"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} أنوية · %{threads} خيطًا"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "التخزين"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "لا شيء"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "النواة"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "بيئة سطح المكتب"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "مدة التشغيل"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "التعريف"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "الطراز"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "الشركة المصنّعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "البنية"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "عائلة وحدة المعالجة المركزية"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "معرّف الطراز"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "مراجعة الشريحة"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "البنية والمقبس"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "الأنوية الفعلية"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "المعالجات المنطقية"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "عدد المقابس"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "المقبس"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "نوع المقبس"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "المقبس %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "سرعة الساعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "الساعة الأساسية"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "أدنى سرعة للساعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "أقصى سرعة للساعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "نطاق الساعة الحالي"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "التحكم بالساعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "خطوات التردد المتاحة"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "برنامج تشغيل التردد"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "منظّم التردد"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "التعزيز مفعّل"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "معلومات إضافية عن المعالج"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · المقبس %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "الجهد"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "الساعة الخارجية"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "الساعة المضبوطة"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "ذاكرات التخزين المؤقت"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "معلومات ذاكرة التخزين المؤقت"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "البيانات"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "التعليمات"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "البيانات والتعليمات"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "ذاكرة التخزين المؤقت L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · الإجمالي %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} سطرًا في ذاكرة التخزين المؤقت"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "ترابطية %{ways} اتجاهات"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "ميزات المعالج"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "ميزات المعالج"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "الخصائص"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "المراجعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "البرنامج الثابت"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "الشركة المصنّعة لـ BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "إصدار BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "تاريخ BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "الإقلاع والأمان"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "BIOS قديم"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "وضع الإقلاع"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "الإقلاع الآمن"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "لم يُكتشف"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "تم الاكتشاف"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "متحكم العرض"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "طراز GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "الشركة المصنّعة لـ GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "الشركة المصنّعة للبطاقة"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "طراز اللوحة"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "مجموعة الطراز"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "الشاشات المتصلة"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI وبرنامج التشغيل"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "معرّف PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "معرّف النظام الفرعي"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "عنوان PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "برنامج تشغيل النواة"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "وصلة PCIe الحالية"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "أقصى وصلة PCIe"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "الذاكرة والساعات"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "ذاكرة فيديو مخصصة"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "ساعة GPU الحالية"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "ساعة ذاكرة الفيديو الحالية"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "استخدام GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "طاقة GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "واجهات برمجة الرسوميات"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "مصيّر OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "برنامج تشغيل Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "GPU منفصل"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "GPU مدمج"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "GPU افتراضي"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "نوع جهاز Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "إصدار برنامج تشغيل Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "افتح Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "السعة"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "النوع"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "الاتصال"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "الجهاز"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "قابل للإزالة"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "تحذير"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "سليم"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "الحالة (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "درجة الحرارة"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "ساعات التشغيل"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "آخر تحديث"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "ذاكرة RAM المثبتة"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "ذاكرة RAM القابلة للاستخدام"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "ذاكرة RAM المتاحة"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "الذاكرة البديلة"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "الوحدة %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "التوقيتات (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "أدنى جهد"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "أقصى جهد"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "افتح إعدادات الشاشة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "الشاشة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "معرّف المنتج"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "الدقة الحالية"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "معدل التحديث الحالي"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "الدقة المفضلة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "معدل التحديث المفضل"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "حجم الشاشة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "القطر"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "الدقات المدعومة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "افتح إعدادات الصوت"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "جلسة الصوت"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "خادم الصوت"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "الإخراج الافتراضي"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "الإدخال الافتراضي"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "جهاز الصوت"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "الاسم"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "معرّف الجهاز"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "برنامج التشغيل"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "المرمّزات"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "أجهزة الفيديو"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "التقاط الفيديو"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "جهاز إدخال"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "افتح إعدادات لوحة المفاتيح"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "افتح إعدادات الفأرة ولوحة اللمس"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "لوحة المفاتيح"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "الفأرة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "لوحة ألعاب / عصا تحكم"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "لوحة اللمس"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "شاشة لمس"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "لوحة رسومية"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "معرّف المورّد"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "افتح إعدادات الطابعة"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "الطابعة"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "افتح إعدادات النظام"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "اسم المضيف"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "بيئة التشغيل"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "نوع الجلسة"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "بنية النظام"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "آلة افتراضية"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "الافتراضية"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "حاوية"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "تنسيق التطبيق"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "افتح إعدادات الشبكة"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "محولات الشبكة"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "الواجهة"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "ملف تعريف الاتصال"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "سرعة الاتصال"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "ازدواجية كاملة"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "نصف ازدواجية"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "ازدواجية"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "عنوان MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "عنوان MAC دائم"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "نقطة الوصول (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "قوة الإشارة"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "التردد"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "الأمان"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "شبكة مفتوحة"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "افتح إعدادات Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "محولات Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "مفعّل"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "إصدار Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "قابل للاكتشاف"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "قابل للاقتران"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "الأجهزة المتصلة"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "مقترن"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "افتح إعدادات الطاقة"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "معلومات الطاقة"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "محوّل الطاقة"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "البطارية"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "الشحن"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "سعة الشحن الكامل"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "السعة التصميمية"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "حالة البطارية"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "دورات الشحن"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "قدرة البطارية"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 دقيقة"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "الوقت المتوقع حتى الشحن الكامل"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "الوقت المتبقي المتوقع"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "قراءات المستشعرات"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "درجة الحرارة %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "المروحة %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "عناوين IP"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "إعداد العنوان"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "البوابة"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "خوادم DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "نطاقات البحث"
 
 #~ msgid "Refresh"
 #~ msgstr "حدّث"

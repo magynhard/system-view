@@ -1,3 +1,4 @@
+using SystemView.Core.Cli;
 using SystemView.Core.Discovery;
 using SystemView.Core.Export;
 using SystemView.Core.Models;
@@ -55,6 +56,8 @@ public sealed class MainWindow
     private readonly Func<UpdateReleaseInfo, string, CancellationToken, Action<UpdateProgress>, string> _updateInstaller;
     private readonly Func<SoftwareCenterInfo, bool> _softwareCenterLauncher;
     private readonly Func<string, bool> _appRelauncher;
+    private readonly CliCommandManager _cliCommandManager;
+    private readonly bool _autoInstallCliCommand;
 
     private readonly List<Gtk.FlowBox> _twoColumnLayouts = [];
     private readonly List<Action<Snapshot>> _liveUpdates = [];
@@ -114,6 +117,8 @@ public sealed class MainWindow
         _updateInstaller = options.UpdateInstaller ?? ((rel, target, ct, onProg) => Updater.InstallAppImageUpdate(rel, target, onProg, ct));
         _softwareCenterLauncher = options.SoftwareCenterLauncher ?? Updater.LaunchSoftwareCenter;
         _appRelauncher = options.AppRelauncher ?? Updater.RelaunchAppImage;
+        _cliCommandManager = options.CliCommandManager ?? new CliCommandManager(runtime: _updateRuntime);
+        _autoInstallCliCommand = options.AutoInstallCliCommand;
 
         Window = Adw.ApplicationWindow.New(app);
         Window.SetTitle("System View");
@@ -186,6 +191,7 @@ public sealed class MainWindow
 
         Reload();
         ScheduleDailyUpdateCheck();
+        ScheduleAutoCliCommandSync();
 
         GLib.Functions.TimeoutAddSeconds(GLib.Constants.PRIORITY_DEFAULT, 1, () =>
         {
@@ -256,6 +262,7 @@ public sealed class MainWindow
         menu.SetTooltipText(Translate("Main menu"));
         menu.SetPrimary(true);
         var model = Gio.Menu.New();
+        model.Append(Translate("CLI Command…"), "win.cli-command");
         if (_updateRuntime != RuntimeKind.Flatpak || _softwareCenter is not null)
         {
             model.Append(Translate("Check for Updates"), "win.check-updates");
@@ -402,6 +409,10 @@ public sealed class MainWindow
 
         _refreshAction.OnActivate += (_, _) => Reload();
         Window.AddAction(_refreshAction);
+
+        var cliCommand = Gio.SimpleAction.New("cli-command", null);
+        cliCommand.OnActivate += (_, _) => CliCommandDialog.Present(Window, _cliCommandManager, () => _closed, ShowToast);
+        Window.AddAction(cliCommand);
 
         var about = Gio.SimpleAction.New("about", null);
         about.OnActivate += (_, _) => UpdateDialogs.PresentAboutDialog(Window);
@@ -1060,5 +1071,16 @@ public sealed class MainWindow
                 UpdateBanner.SetRevealed(false);
             },
             ShowToast);
+    }
+
+    private void ScheduleAutoCliCommandSync()
+    {
+        if (!_autoInstallCliCommand)
+        {
+            return;
+        }
+
+        var manager = _cliCommandManager;
+        _ = Task.Run(() => manager.SyncOnStartup());
     }
 }

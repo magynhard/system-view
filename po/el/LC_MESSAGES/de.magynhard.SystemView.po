@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,220 +17,474 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Αντιγραφή πληροφοριών συστήματος"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Αντιγραφή σύνοψης"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Αντιγραφή όλων των πληροφοριών"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Κύριο μενού"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Έλεγχος για ενημερώσεις"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "Σχετικά με το System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Κλείσιμο"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Ανανέωση προβολής"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Ορισμένες λεπτομέρειες υλικού είναι κλειδωμένες"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Ορισμένες λειτουργίες απαιτούν πρόσθετο λογισμικό"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Περισσότερες πληροφορίες"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Εναλλαγή πλευρικής στήλης"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Πίσω"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Εμπρός"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Το σύστημα και το υλικό σας με μια ματιά."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Υλικό"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Περιφερειακά"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Σύστημα"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Σύνοψη"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Επεξεργαστής"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Μητρική πλακέτα"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Μνήμη"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Γραφικά"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Ήχος"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Μονάδες δίσκων"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Οθόνες"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Κάμερες"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Συσκευές εισόδου"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Εκτυπωτές"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Λειτουργικό σύστημα"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Δίκτυο"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Ισχύς"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Αισθητήρες"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Αντιγραφή πληροφοριών συστήματος"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Αντιγραφή σύνοψης"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Αντιγραφή όλων των πληροφοριών"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Κύριο μενού"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "Εντολή CLI…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Έλεγχος για ενημερώσεις"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "Σχετικά με το System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Κλείσιμο"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Ανανέωση προβολής"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Ορισμένες λεπτομέρειες υλικού είναι κλειδωμένες"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Ορισμένες λειτουργίες απαιτούν πρόσθετο λογισμικό"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Περισσότερες πληροφορίες"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Εναλλαγή πλευρικής στήλης"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Πίσω"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Εμπρός"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Υλικό"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Περιφερειακά"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Σύστημα"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Δεν ήταν δυνατή η ανάγνωση των πληροφοριών συστήματος"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Άγνωστο"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Η πιστοποίηση ακυρώθηκε."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Δεν ήταν δυνατό το ξεκλείδωμα των λεπτομερειών υλικού."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Ξεκλείδωμα…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Ξεκλείδωμα…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Ανάγνωση πληροφοριών συστήματος…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Έλεγχος για ενημερώσεις…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Η έκδοση %{version} είναι διαθέσιμη"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Ενημέρωση…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "Το System View είναι ενημερωμένο (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Ναι"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Όχι"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Ενεργή"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Ανενεργό"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} ημ. %{hours} ώ %{minutes} λεπτά"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} ώ %{minutes} λεπτά"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} λεπτά"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Συνδεδεμένο"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Αποσυνδεδεμένο"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Σύνδεση"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Αποσύνδεση"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Μη διαθέσιμο"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Μη διαχειριζόμενο"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Αποτυχία σύνδεσης"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Αυτόματα"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Μη αυτόματα"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Τοπική σύνδεση"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Κοινόχρηστο"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Απενεργοποιημένο"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Σε παράβλεψη"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Φορτίζει"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Εκφορτίζει"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Πλήρως φορτισμένη"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Δεν φορτίζει"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "Οθόνη %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Κύρια"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Δεν αναφέρεται"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Το σύστημα και το υλικό σας με μια ματιά."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "Πληροφορίες OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Πληροφορίες Vulkan"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Διακομιστής ήχου και προεπιλεγμένες συσκευές"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Περιορισμένα ερωτήματα παρασκηνίου"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Πρόσθετες λεπτομέρειες επεξεργαστή και μνήμης"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Πληροφορίες εκτυπωτή"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Προαιρετικό λογισμικό"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "Το Flatpak μπορεί να χρησιμοποιήσει μόνο λογισμικό που είναι διαθέσιμο μέσα "
 "στο περιβάλλον απομόνωσής του."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Προσθέστε αυτά τα πακέτα στο environment.systemPackages στη διαμόρφωση του "
 "NixOS:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Εφαρμόστε τη διαμόρφωση με sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -238,1061 +492,1056 @@ msgstr ""
 "Ενεργοποιήστε το security.polkit.enable και έναν γραφικό πράκτορα "
 "πιστοποίησης για πρόσθετες λεπτομέρειες υλικού."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "Η βιβλιοθήκη CUPS πρέπει να είναι διαθέσιμη στην εφαρμογή και κατά την "
 "εκτέλεση."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Εγκαταστήστε χρησιμοποιώντας τον διαχειριστή πακέτων:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr ""
 "Εγκαταστήστε το λογισμικό που λείπει χρησιμοποιώντας τον διαχειριστή πακέτων."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Σύνοψη υλικού"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} πυρήνες · %{threads} νήματα"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Αποθήκευση"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Κανένα"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Πυρήνας"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Περιβάλλον επιφάνειας εργασίας"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Χρόνος λειτουργίας"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Ταυτοποίηση"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Μοντέλο"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Κατασκευαστής"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Αρχιτεκτονική"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "Οικογένεια CPU"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "Αναγνωριστικό μοντέλου"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Stepping"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Τοπολογία και υποδοχή"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Φυσικοί πυρήνες"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Λογικοί επεξεργαστές"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Αριθμός υποδοχών"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Υποδοχή"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Τύπος υποδοχής"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "Υποδοχή %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Ταχύτητα ρολογιού"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Βασικό ρολόι"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Ελάχιστη ταχύτητα ρολογιού"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Μέγιστη ταχύτητα ρολογιού"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Τρέχον εύρος ρολογιού"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Έλεγχος ρολογιού"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Διαθέσιμα βήματα συχνότητας"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Οδηγός συχνότητας"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Ρυθμιστής"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Ναι"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Όχι"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Η ενίσχυση είναι ενεργή"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Πρόσθετες πληροφορίες επεξεργαστή"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · Υποδοχή %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Τάση"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Εξωτερικό ρολόι"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Διαμορφωμένο ρολόι"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Κρυφές μνήμες"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Πληροφορίες κρυφής μνήμης"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Δεδομένα"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Εντολές"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Δεδομένα και εντολές"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "Κρυφή μνήμη L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · σύνολο %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} γραμμές κρυφής μνήμης"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "Συσχετιστική %{ways} δρόμων"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Λειτουργίες επεξεργαστή"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Λειτουργίες επεξεργαστή"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Χαρακτηριστικά"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Αναθεώρηση"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Υλικολογισμικό"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "Κατασκευαστής BIOS"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "Έκδοση BIOS"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "Ημερομηνία BIOS"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Εκκίνηση και ασφάλεια"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "Παλιό BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Λειτουργία εκκίνησης"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Ασφαλής εκκίνηση"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Δεν εντοπίστηκε"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Εντοπίστηκε"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Ελεγκτής οθόνης"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "Μοντέλο GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "Κατασκευαστής GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Κατασκευαστής κάρτας"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Μοντέλο πλακέτας"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Ομάδα μοντέλου"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Συνδεδεμένες οθόνες"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI και οδηγός"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "Αναγνωριστικό PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "Αναγνωριστικό υποσυστήματος"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "Διεύθυνση PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Οδηγός πυρήνα"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Τρέχουσα σύνδεση PCIe"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Δεν αναφέρεται"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Μέγιστη σύνδεση PCIe"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Μνήμη και ρολόγια"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Αποκλειστική μνήμη βίντεο"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Τρέχον ρολόι GPU"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Τρέχον ρολόι μνήμης βίντεο"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "Χρήση GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "Ισχύς GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "API γραφικών"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "Αποδοτικό OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Οδηγός Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "Διακριτή GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "Ενσωματωμένη GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "Εικονική GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Τύπος συσκευής Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Έκδοση οδηγού Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Άνοιγμα Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Χωρητικότητα"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Τύπος"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Σύνδεση"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Συσκευή"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Αφαιρούμενο"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Προειδοποίηση"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "Εντάξει"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Κατάσταση (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Θερμοκρασία"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Ώρες λειτουργίας"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Τελευταία ενημέρωση"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "Εγκατεστημένη RAM"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "Χρησιμοποιήσιμη RAM"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "Διαθέσιμη RAM"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Swap"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "Μονάδα %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Χρονισμοί (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Ελάχιστη τάση"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Μέγιστη τάση"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Άνοιγμα ρυθμίσεων συστήματος"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Όνομα κεντρικού υπολογιστή"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Περιβάλλον εκτέλεσης"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Τύπος συνεδρίας"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Αρχιτεκτονική συστήματος"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Εικονική μηχανή"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Εικονικοποίηση"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Κοντέινερ"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Μορφή εφαρμογής"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Άνοιγμα ρυθμίσεων ενέργειας"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Πληροφορίες ενέργειας"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Προσαρμογέας τροφοδοσίας"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Συνδεδεμένο"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Μπαταρία"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Κατάσταση"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Φόρτιση"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Χωρητικότητα πλήρους φόρτισης"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Ονομαστική χωρητικότητα"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Υγεία μπαταρίας"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Κύκλοι φόρτισης"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Ισχύς μπαταρίας"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 λεπτά"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Εκτιμώμενος χρόνος μέχρι την πλήρη φόρτιση"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Εκτιμώμενος χρόνος που απομένει"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Φορτίζει"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Εκφορτίζει"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Πλήρως φορτισμένη"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Δεν φορτίζει"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Άνοιγμα ρυθμίσεων οθόνης"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Οθόνη"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "Αναγνωριστικό προϊόντος"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Ενεργή"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Τρέχουσα ανάλυση"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Τρέχων ρυθμός ανανέωσης"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Προτιμώμενη ανάλυση"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Προτιμώμενος ρυθμός ανανέωσης"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Μέγεθος οθόνης"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Διαγώνιος"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Υποστηριζόμενες αναλύσεις"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "Οθόνη %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Κύρια"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Άνοιγμα ρυθμίσεων ήχου"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Συνεδρία ήχου"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Διακομιστής ήχου"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Προεπιλεγμένη έξοδος"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Προεπιλεγμένη είσοδος"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Συσκευή ήχου"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Όνομα"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "Αναγνωριστικό συσκευής"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Οδηγός"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Κωδικοποιητές"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Μετρήσεις αισθητήρων"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Θερμοκρασία %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "Ανεμιστήρας %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Συσκευές βίντεο"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Λήψη βίντεο"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Συσκευή εισόδου"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Άνοιγμα ρυθμίσεων πληκτρολογίου"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Άνοιγμα ρυθμίσεων ποντικιού και επιφάνειας αφής"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Πληκτρολόγιο"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Ποντίκι"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Χειριστήριο παιχνιδιών / joystick"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Επιφάνεια αφής"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Οθόνη αφής"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Γραφίδα"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "Αναγνωριστικό προμηθευτή"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Άνοιγμα ρυθμίσεων δικτύου"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Προσαρμογείς δικτύου"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Διεπαφή"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Προφίλ σύνδεσης"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Ταχύτητα σύνδεσης"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Αμφίδρομη λειτουργία"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Πλήρης αμφίδρομη"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Ημιαμφίδρομη"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "Διεύθυνση MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Μόνιμη διεύθυνση MAC"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Σημείο πρόσβασης (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Ισχύς σήματος"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Συχνότητα"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Ασφάλεια"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Ανοιχτό δίκτυο"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Άνοιγμα ρυθμίσεων εκτυπωτή"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Εκτυπωτής"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Άνοιγμα ρυθμίσεων Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Προσαρμογείς Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Ενεργοποιημένο"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Έκδοση Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Ανιχνεύσιμο"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Δυνατότητα σύζευξης"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Συνδεδεμένες συσκευές"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Σε σύζευξη"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "Διευθύνσεις IP"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Διαμόρφωση διεύθυνσης"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Πύλη"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "Διακομιστές DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Τομείς αναζήτησης"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Ανενεργό"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} ημ. %{hours} ώ %{minutes} λεπτά"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} ώ %{minutes} λεπτά"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} λεπτά"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Αποσυνδεδεμένο"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Σύνδεση"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Αποσύνδεση"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Μη διαθέσιμο"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Μη διαχειριζόμενο"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Αποτυχία σύνδεσης"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Αυτόματα"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Μη αυτόματα"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Τοπική σύνδεση"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Κοινόχρηστο"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Απενεργοποιημένο"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Σε παράβλεψη"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Δεν ήταν δυνατό το άνοιγμα του %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Έλεγχος για ενημερώσεις…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Η έκδοση %{version} είναι διαθέσιμη"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Ενημέρωση…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "Το System View είναι ενημερωμένο (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Διαθέσιμη ενημέρωση"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Νέα έκδοση"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Πακέτο"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Τι νέο υπάρχει"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Αργότερα"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Λήψη και εγκατάσταση"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Επανεκκίνηση τώρα"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Ακύρωση ενημέρωσης…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Λήψη ενημέρωσης…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Ακύρωση"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Επαλήθευση αθροίσματος ελέγχου SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Εγκατάσταση ενημέρωσης…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Η ενημέρωση εγκαταστάθηκε. Επανεκκινήστε το System View για να "
 "χρησιμοποιήσετε την έκδοση %{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Η ενημέρωση απέτυχε."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr ""
 "Οι ενημερώσεις εντός της εφαρμογής είναι διαθέσιμες μόνο για το πακέτο "
 "AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Άνοιγμα σελίδας έκδοσης"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Δεν ήταν δυνατό το άνοιγμα της σελίδας έκδοσης."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Εντολή CLI"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Κάνει διαθέσιμη την εντολή system-view στο τερματικό ώστε να εκτελείτε εντολές CLI απευθείας χωρίς να πληκτρολογείτε flatpak run ή τη διαδρομή του AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Κατάσταση"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Τρέχων χρήστης"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Σε όλο το σύστημα"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Εγκατάσταση σε όλο το σύστημα"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Εγκατάσταση για τον χρήστη"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Εγκατεστημένο σε όλο το σύστημα (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Εγκατεστημένο σε όλο το σύστημα, απαιτείται ενημέρωση (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Εγκατεστημένο για τον τρέχοντα χρήστη (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Εγκατεστημένο για τον τρέχοντα χρήστη, απαιτείται ενημέρωση (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Διαχειρίζεται από άλλη εγκατάσταση"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Δεν είναι εγκατεστημένο"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Υπάρχει μη διαχειριζόμενο αρχείο στο %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Μη ενημερωμένο στο %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Δεν είναι εγκατεστημένο (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Σημείωση: το %{dir} δεν βρίσκεται αυτή τη στιγμή στο PATH σας. Κάντε εγκατάσταση σε όλο το σύστημα ή προσθέστε το στο προφίλ του κελύφους σας."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Ενημέρωση για τον χρήστη"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Ενημέρωση σε όλο το σύστημα"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Η εξουσιοδότηση ακυρώθηκε."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Δεν ήταν δυνατή η εγκατάσταση της εντολής CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Η εντολή CLI εγκαταστάθηκε στο %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Δεν ήταν δυνατή η αφαίρεση της εντολής CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Η εντολή CLI αφαιρέθηκε."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Σύνοψη υλικού"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} πυρήνες · %{threads} νήματα"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Αποθήκευση"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Κανένα"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Πυρήνας"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Περιβάλλον επιφάνειας εργασίας"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Χρόνος λειτουργίας"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Ταυτοποίηση"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Μοντέλο"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Κατασκευαστής"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Αρχιτεκτονική"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "Οικογένεια CPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "Αναγνωριστικό μοντέλου"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Stepping"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Τοπολογία και υποδοχή"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Φυσικοί πυρήνες"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Λογικοί επεξεργαστές"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Αριθμός υποδοχών"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Υποδοχή"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Τύπος υποδοχής"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "Υποδοχή %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Ταχύτητα ρολογιού"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Βασικό ρολόι"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Ελάχιστη ταχύτητα ρολογιού"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Μέγιστη ταχύτητα ρολογιού"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Τρέχον εύρος ρολογιού"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Έλεγχος ρολογιού"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Διαθέσιμα βήματα συχνότητας"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Οδηγός συχνότητας"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Ρυθμιστής"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Η ενίσχυση είναι ενεργή"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Πρόσθετες πληροφορίες επεξεργαστή"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · Υποδοχή %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Τάση"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Εξωτερικό ρολόι"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Διαμορφωμένο ρολόι"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Κρυφές μνήμες"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Πληροφορίες κρυφής μνήμης"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Δεδομένα"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Εντολές"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Δεδομένα και εντολές"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "Κρυφή μνήμη L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · σύνολο %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} γραμμές κρυφής μνήμης"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "Συσχετιστική %{ways} δρόμων"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Λειτουργίες επεξεργαστή"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Λειτουργίες επεξεργαστή"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Χαρακτηριστικά"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Αναθεώρηση"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Υλικολογισμικό"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "Κατασκευαστής BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "Έκδοση BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "Ημερομηνία BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Εκκίνηση και ασφάλεια"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "Παλιό BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Λειτουργία εκκίνησης"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Ασφαλής εκκίνηση"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Δεν εντοπίστηκε"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Εντοπίστηκε"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Ελεγκτής οθόνης"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "Μοντέλο GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "Κατασκευαστής GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Κατασκευαστής κάρτας"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Μοντέλο πλακέτας"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Ομάδα μοντέλου"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Συνδεδεμένες οθόνες"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI και οδηγός"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "Αναγνωριστικό PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "Αναγνωριστικό υποσυστήματος"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "Διεύθυνση PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Οδηγός πυρήνα"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Τρέχουσα σύνδεση PCIe"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Μέγιστη σύνδεση PCIe"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Μνήμη και ρολόγια"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Αποκλειστική μνήμη βίντεο"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Τρέχον ρολόι GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Τρέχον ρολόι μνήμης βίντεο"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "Χρήση GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "Ισχύς GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "API γραφικών"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "Αποδοτικό OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Οδηγός Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "Διακριτή GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "Ενσωματωμένη GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "Εικονική GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Τύπος συσκευής Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Έκδοση οδηγού Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Άνοιγμα Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Χωρητικότητα"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Τύπος"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Σύνδεση"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Συσκευή"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Αφαιρούμενο"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Προειδοποίηση"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "Εντάξει"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Κατάσταση (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Θερμοκρασία"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Ώρες λειτουργίας"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Τελευταία ενημέρωση"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "Εγκατεστημένη RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "Χρησιμοποιήσιμη RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "Διαθέσιμη RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Swap"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "Μονάδα %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Χρονισμοί (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Ελάχιστη τάση"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Μέγιστη τάση"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Άνοιγμα ρυθμίσεων οθόνης"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Οθόνη"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "Αναγνωριστικό προϊόντος"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Τρέχουσα ανάλυση"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Τρέχων ρυθμός ανανέωσης"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Προτιμώμενη ανάλυση"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Προτιμώμενος ρυθμός ανανέωσης"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Μέγεθος οθόνης"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Διαγώνιος"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Υποστηριζόμενες αναλύσεις"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Άνοιγμα ρυθμίσεων ήχου"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Συνεδρία ήχου"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Διακομιστής ήχου"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Προεπιλεγμένη έξοδος"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Προεπιλεγμένη είσοδος"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Συσκευή ήχου"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Όνομα"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "Αναγνωριστικό συσκευής"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Οδηγός"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Κωδικοποιητές"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Συσκευές βίντεο"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Λήψη βίντεο"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Συσκευή εισόδου"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Άνοιγμα ρυθμίσεων πληκτρολογίου"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Άνοιγμα ρυθμίσεων ποντικιού και επιφάνειας αφής"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Πληκτρολόγιο"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Ποντίκι"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Χειριστήριο παιχνιδιών / joystick"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Επιφάνεια αφής"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Οθόνη αφής"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Γραφίδα"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "Αναγνωριστικό προμηθευτή"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Άνοιγμα ρυθμίσεων εκτυπωτή"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Εκτυπωτής"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Άνοιγμα ρυθμίσεων συστήματος"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Όνομα κεντρικού υπολογιστή"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Περιβάλλον εκτέλεσης"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Τύπος συνεδρίας"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Αρχιτεκτονική συστήματος"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Εικονική μηχανή"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Εικονικοποίηση"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Κοντέινερ"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Μορφή εφαρμογής"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Άνοιγμα ρυθμίσεων δικτύου"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Προσαρμογείς δικτύου"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Διεπαφή"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Προφίλ σύνδεσης"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Ταχύτητα σύνδεσης"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Πλήρης αμφίδρομη"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Ημιαμφίδρομη"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Αμφίδρομη λειτουργία"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "Διεύθυνση MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Μόνιμη διεύθυνση MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Σημείο πρόσβασης (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Ισχύς σήματος"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Συχνότητα"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Ασφάλεια"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Ανοιχτό δίκτυο"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Άνοιγμα ρυθμίσεων Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Προσαρμογείς Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Ενεργοποιημένο"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Έκδοση Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Ανιχνεύσιμο"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Δυνατότητα σύζευξης"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Συνδεδεμένες συσκευές"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Σε σύζευξη"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Άνοιγμα ρυθμίσεων ενέργειας"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Πληροφορίες ενέργειας"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Προσαρμογέας τροφοδοσίας"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Μπαταρία"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Φόρτιση"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Χωρητικότητα πλήρους φόρτισης"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Ονομαστική χωρητικότητα"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Υγεία μπαταρίας"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Κύκλοι φόρτισης"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Ισχύς μπαταρίας"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 λεπτά"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Εκτιμώμενος χρόνος μέχρι την πλήρη φόρτιση"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Εκτιμώμενος χρόνος που απομένει"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Μετρήσεις αισθητήρων"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Θερμοκρασία %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "Ανεμιστήρας %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "Διευθύνσεις IP"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Διαμόρφωση διεύθυνσης"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Πύλη"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "Διακομιστές DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Τομείς αναζήτησης"
 
 #~ msgid "Refresh"
 #~ msgstr "Ανανέωση"

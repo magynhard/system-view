@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,218 +17,472 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "システム情報をコピー"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "概要をコピー"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "すべての情報をコピー"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "メインメニュー"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "更新を確認"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "System View について"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "閉じる"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "表示を更新"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "一部のハードウェア情報はロックされています"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "一部の機能には追加ソフトウェアが必要です"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "詳細情報"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "サイドバーの表示を切り替え"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "戻る"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "進む"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "システムとハードウェアをひと目で確認できます。"
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "ハードウェア"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "周辺機器"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "システム"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "概要"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "プロセッサー"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "マザーボード"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "メモリー"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "グラフィックス"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "オーディオ"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "ドライブ"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "モニター"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "カメラ"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "入力デバイス"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "プリンター"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "オペレーティングシステム"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "ネットワーク"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "電源"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "センサー"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "システム情報をコピー"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "概要をコピー"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "すべての情報をコピー"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "メインメニュー"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "CLI コマンド…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "更新を確認"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "System View について"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "閉じる"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "表示を更新"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "一部のハードウェア情報はロックされています"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "一部の機能には追加ソフトウェアが必要です"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "詳細情報"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "サイドバーの表示を切り替え"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "戻る"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "進む"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "ハードウェア"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "周辺機器"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "システム"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "システム情報を読み取れませんでした"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "不明"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "認証がキャンセルされました。"
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "ハードウェア情報のロックを解除できませんでした。"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "ロックを解除しています…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "ロックを解除…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "システム情報を読み込んでいます…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "%{app} を開けませんでした。"
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "更新を確認中…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "バージョン %{version} が利用可能です"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "更新…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View は最新です (%{version})。"
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "更新を確認できませんでした: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "はい"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "いいえ"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "有効"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "無効"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} 日 %{hours} 時間 %{minutes} 分"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} 時間 %{minutes} 分"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} 分"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "イーサネット (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "接続済み"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "未接続"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "接続中"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "切断中"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "利用不可"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "管理対象外"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "接続に失敗しました"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "自動"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "手動"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "リンクローカル"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "共有"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "無効"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "無視"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "充電中"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "放電中"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "充電完了"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "充電していません"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "モニター %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "プライマリー"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "報告されていません"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "システムとハードウェアをひと目で確認できます。"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "OpenGL 情報"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Vulkan 情報"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "オーディオサーバーと既定のデバイス"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "時間制限付きのバックグラウンドクエリ"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "プロセッサーとメモリーの追加情報"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "プリンター情報"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "オプションのソフトウェア"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "Flatpak はサンドボックス内で利用できるソフトウェアのみ使用できます。"
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "NixOS の設定で environment.systemPackages にこれらのパッケージを追加してくだ"
 "さい:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "sudo nixos-rebuild switch で設定を適用してください。"
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -236,1059 +490,1054 @@ msgstr ""
 "追加のハードウェア情報を表示するには、security.polkit.enable とグラフィカル認"
 "証エージェントを有効にしてください。"
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "実行時に CUPS ライブラリーもアプリケーションから利用できる必要があります。"
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "パッケージマネージャーを使ってインストールしてください:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr ""
 "パッケージマネージャーを使って不足しているソフトウェアをインストールしてくだ"
 "さい。"
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "ハードウェアの概要"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} コア · %{threads} スレッド"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "ストレージ"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "なし"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "カーネル"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "デスクトップ環境"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "稼働時間"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "識別情報"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "モデル"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "メーカー"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "アーキテクチャ"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "CPU ファミリー"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "モデル ID"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "ステッピング"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "トポロジーとソケット"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "物理コア"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "論理プロセッサー"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "ソケット数"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "ソケット"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "ソケットの種類"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "ソケット %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "クロック速度"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "ベースクロック"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "最小クロック"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "最大クロック"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "現在のクロック範囲"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "クロック制御"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "利用可能な周波数段階"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "周波数ドライバー"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "ガバナー"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "はい"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "いいえ"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "ブースト有効"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "プロセッサーの追加情報"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · ソケット %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "電圧"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "外部クロック"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "設定クロック"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "キャッシュ"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "キャッシュ情報"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "データ"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "命令"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "データと命令"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "L%{level} キャッシュ (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · 合計 %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} キャッシュライン"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "%{ways} ウェイ連想"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "プロセッサー機能"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "プロセッサー機能"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "特性"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "リビジョン"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "ファームウェア"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "BIOS メーカー"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "BIOS バージョン"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "BIOS 日付"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "起動とセキュリティ"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "レガシー BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "起動モード"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "セキュアブート"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "検出されません"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "検出済み"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "ディスプレイコントローラー"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "GPU モデル"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "GPU メーカー"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "カードメーカー"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "ボードモデル"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "モデルグループ"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "接続中のモニター"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI とドライバー"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "PCI ID"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "サブシステム ID"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "PCI アドレス"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "カーネルドライバー"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "現在の PCIe リンク"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "報告されていません"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "最大 PCIe リンク"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "メモリーとクロック"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "専用ビデオメモリー"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "現在の GPU クロック"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "現在のビデオメモリークロック"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "GPU 使用率"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "GPU 電力"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "グラフィックス API"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "OpenGL レンダラー"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Vulkan ドライバー"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "ディスクリート GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "統合 GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "仮想 GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Vulkan デバイスの種類"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Vulkan ドライバーのバージョン"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Disk View を開く"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "容量"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "種類"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "接続"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "デバイス"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "取り外し可能"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "警告"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "正常"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "状態 (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "温度"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "電源投入時間"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "最終更新"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "搭載 RAM"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "使用可能な RAM"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "空き RAM"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "スワップ"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "モジュール %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "タイミング (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "最小電圧"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "最大電圧"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "システム設定を開く"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "ホスト名"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "実行環境"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "セッションの種類"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "システムアーキテクチャ"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "仮想マシン"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "仮想化"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "コンテナー"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "アプリケーション形式"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "電源設定を開く"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "電源情報"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "電源アダプター"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "接続済み"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "バッテリー"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "状態"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "充電量"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "満充電容量"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "設計容量"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "バッテリーの状態"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "充電サイクル数"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "バッテリー電力"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 分"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "満充電までの推定時間"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "残り時間の推定"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "充電中"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "放電中"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "充電完了"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "充電していません"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "ディスプレイ設定を開く"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "モニター"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "製品 ID"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "有効"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "現在の解像度"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "現在のリフレッシュレート"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "推奨解像度"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "推奨リフレッシュレート"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "ディスプレイサイズ"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "対角線"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "対応解像度"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "モニター %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "プライマリー"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "サウンド設定を開く"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "オーディオセッション"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "オーディオサーバー"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "既定の出力"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "既定の入力"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "オーディオデバイス"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "名前"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "デバイス ID"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "ドライバー"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "コーデック"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "センサーの読み取り値"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "温度 %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "ファン %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "ビデオデバイス"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "ビデオキャプチャー"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "入力デバイス"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "キーボード設定を開く"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "マウスとタッチパッドの設定を開く"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "キーボード"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "マウス"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "ゲームパッド / ジョイスティック"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "タッチパッド"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "タッチスクリーン"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "グラフィックタブレット"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "ベンダー ID"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "ネットワーク設定を開く"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "ネットワークアダプター"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "インターフェース"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "接続プロファイル"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "リンク速度"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "デュプレックス"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "全二重"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "半二重"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "MAC アドレス"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "永続 MAC アドレス"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "アクセスポイント (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "信号強度"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "周波数"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "セキュリティ"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "オープンネットワーク"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "プリンター設定を開く"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "プリンター"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Bluetooth 設定を開く"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Bluetooth アダプター"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "有効"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Bluetooth バージョン"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "検出可能"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "ペアリング可能"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "接続済みデバイス"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "ペアリング済み"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "IP アドレス"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "アドレス設定"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "ゲートウェイ"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "DNS サーバー"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "検索ドメイン"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "無効"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} 日 %{hours} 時間 %{minutes} 分"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} 時間 %{minutes} 分"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} 分"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "イーサネット (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "未接続"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "接続中"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "切断中"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "利用不可"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "管理対象外"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "接続に失敗しました"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "自動"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "手動"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "リンクローカル"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "共有"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "無効"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "無視"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "%{app} を開けませんでした。"
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "更新を確認中…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "バージョン %{version} が利用可能です"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "更新…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View は最新です (%{version})。"
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "更新を確認できませんでした: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "更新があります"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "新しいバージョン"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "パッケージ"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "更新内容"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "後で"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "ダウンロードしてインストール"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "今すぐ再起動"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "更新をキャンセル中…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "更新をダウンロード中…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "SHA-256 チェックサムを検証中…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "更新をインストール中…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "更新をインストールしました。バージョン %{version} を使用するには System View "
 "を再起動してください。"
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "更新に失敗しました。"
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "アプリ内更新は AppImage パッケージでのみ利用できます。"
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "リリースページを開く"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "リリースページを開けませんでした。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI コマンド"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "flatpak run や AppImage のパスを入力せずにターミナルから直接 CLI コマンドを実行できるよう、system-view コマンドを利用可能にします。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "状態"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "現在のユーザー"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "システム全体"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "削除"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "システム全体にインストール"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "ユーザー用にインストール"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "システム全体にインストール済み (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "システム全体にインストール済み・更新が必要 (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "現在のユーザーにインストール済み (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "現在のユーザーにインストール済み・更新が必要 (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "別のインストールによって管理されています"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "未インストール"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "%{path} に管理対象外のファイルが存在します"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "%{path} は古い状態です"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "未インストール (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "注意: %{dir} は現在 PATH に含まれていません。システム全体にインストールするか、シェルプロファイルに追加してください。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "ユーザー用に更新"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "システム全体を更新"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "認証がキャンセルされました。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "CLI コマンドをインストールできませんでした。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI コマンドを %{path} にインストールしました。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "CLI コマンドを削除できませんでした。"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI コマンドを削除しました。"
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "ハードウェアの概要"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} コア · %{threads} スレッド"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "ストレージ"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "なし"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "カーネル"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "デスクトップ環境"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "稼働時間"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "識別情報"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "モデル"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "メーカー"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "アーキテクチャ"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "CPU ファミリー"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "モデル ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "ステッピング"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "トポロジーとソケット"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "物理コア"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "論理プロセッサー"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "ソケット数"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "ソケット"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "ソケットの種類"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "ソケット %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "クロック速度"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "ベースクロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "最小クロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "最大クロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "現在のクロック範囲"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "クロック制御"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "利用可能な周波数段階"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "周波数ドライバー"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "ガバナー"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "ブースト有効"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "プロセッサーの追加情報"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · ソケット %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "電圧"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "外部クロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "設定クロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "キャッシュ"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "キャッシュ情報"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "データ"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "命令"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "データと命令"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "L%{level} キャッシュ (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · 合計 %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} キャッシュライン"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "%{ways} ウェイ連想"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "プロセッサー機能"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "プロセッサー機能"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "特性"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "リビジョン"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "ファームウェア"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "BIOS メーカー"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "BIOS バージョン"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "BIOS 日付"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "起動とセキュリティ"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "レガシー BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "起動モード"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "セキュアブート"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "検出されません"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "検出済み"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "ディスプレイコントローラー"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "GPU モデル"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "GPU メーカー"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "カードメーカー"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "ボードモデル"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "モデルグループ"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "接続中のモニター"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI とドライバー"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "PCI ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "サブシステム ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "PCI アドレス"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "カーネルドライバー"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "現在の PCIe リンク"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "最大 PCIe リンク"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "メモリーとクロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "専用ビデオメモリー"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "現在の GPU クロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "現在のビデオメモリークロック"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "GPU 使用率"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "GPU 電力"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "グラフィックス API"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "OpenGL レンダラー"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Vulkan ドライバー"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "ディスクリート GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "統合 GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "仮想 GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Vulkan デバイスの種類"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Vulkan ドライバーのバージョン"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Disk View を開く"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "容量"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "種類"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "接続"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "デバイス"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "取り外し可能"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "警告"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "正常"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "状態 (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "温度"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "電源投入時間"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "最終更新"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "搭載 RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "使用可能な RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "空き RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "スワップ"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "モジュール %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "タイミング (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "最小電圧"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "最大電圧"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "ディスプレイ設定を開く"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "モニター"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "製品 ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "現在の解像度"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "現在のリフレッシュレート"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "推奨解像度"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "推奨リフレッシュレート"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "ディスプレイサイズ"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "対角線"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "対応解像度"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "サウンド設定を開く"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "オーディオセッション"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "オーディオサーバー"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "既定の出力"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "既定の入力"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "オーディオデバイス"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "名前"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "デバイス ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "ドライバー"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "コーデック"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "ビデオデバイス"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "ビデオキャプチャー"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "入力デバイス"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "キーボード設定を開く"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "マウスとタッチパッドの設定を開く"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "キーボード"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "マウス"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "ゲームパッド / ジョイスティック"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "タッチパッド"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "タッチスクリーン"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "グラフィックタブレット"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "ベンダー ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "プリンター設定を開く"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "プリンター"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "システム設定を開く"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "ホスト名"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "実行環境"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "セッションの種類"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "システムアーキテクチャ"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "仮想マシン"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "仮想化"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "コンテナー"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "アプリケーション形式"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "ネットワーク設定を開く"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "ネットワークアダプター"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "インターフェース"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "接続プロファイル"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "リンク速度"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "全二重"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "半二重"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "デュプレックス"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "MAC アドレス"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "永続 MAC アドレス"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "アクセスポイント (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "信号強度"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "周波数"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "セキュリティ"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "オープンネットワーク"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Bluetooth 設定を開く"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Bluetooth アダプター"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "有効"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Bluetooth バージョン"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "検出可能"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "ペアリング可能"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "接続済みデバイス"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "ペアリング済み"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "電源設定を開く"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "電源情報"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "電源アダプター"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "バッテリー"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "充電量"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "満充電容量"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "設計容量"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "バッテリーの状態"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "充電サイクル数"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "バッテリー電力"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 分"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "満充電までの推定時間"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "残り時間の推定"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "センサーの読み取り値"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "温度 %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "ファン %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "IP アドレス"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "アドレス設定"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "ゲートウェイ"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "DNS サーバー"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "検索ドメイン"
 
 #~ msgid "Refresh"
 #~ msgstr "更新"

@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -18,218 +18,472 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Kopijuoti sistemos informaciją"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Kopijuoti suvestinę"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Kopijuoti visą informaciją"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Pagrindinis meniu"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Tikrinti, ar yra atnaujinimų"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "Apie „System View“"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Užverti"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Atnaujinti rodinį"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Kai kurios aparatinės įrangos detalės užrakintos"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Kai kurioms funkcijoms reikia papildomos programinės įrangos"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Daugiau informacijos"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Perjungti šoninę juostą"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Atgal"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Pirmyn"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Sistema ir aparatinė įranga vienu žvilgsniu."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Aparatinė įranga"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Išoriniai įrenginiai"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Sistema"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Suvestinė"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Procesorius"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Pagrindinė plokštė"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Atmintis"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Grafika"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Garsas"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Diskai"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Monitoriai"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Kameros"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Įvesties įrenginiai"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Spausdintuvai"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Operacinė sistema"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Tinklas"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Maitinimas"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Jutikliai"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Kopijuoti sistemos informaciją"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Kopijuoti suvestinę"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Kopijuoti visą informaciją"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Pagrindinis meniu"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "CLI komanda…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Tikrinti, ar yra atnaujinimų"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "Apie „System View“"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Užverti"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Atnaujinti rodinį"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Kai kurios aparatinės įrangos detalės užrakintos"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Kai kurioms funkcijoms reikia papildomos programinės įrangos"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Daugiau informacijos"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Perjungti šoninę juostą"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Atgal"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Pirmyn"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Aparatinė įranga"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Išoriniai įrenginiai"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Sistema"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Nepavyko perskaityti sistemos informacijos"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Nežinoma"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Autentifikavimas atšauktas."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Nepavyko atrakinti aparatinės įrangos informacijos."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Atrakinama…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Atrakinti…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Skaitoma sistemos informacija…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Nepavyko atverti %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Tikrinama, ar yra atnaujinimų…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Pasiekiama %{version} versija"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Atnaujinti…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View yra naujausios versijos (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Nepavyko patikrinti, ar yra atnaujinimų: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Taip"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Ne"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Aktyvus"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Neaktyvus"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} d %{hours} val. %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} val. %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Prijungta"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Atjungta"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Jungiamasi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Atjungiama"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Nepasiekiamas"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Nevaldomas"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Nepavyko prisijungti"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Automatiškai"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Rankiniu būdu"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Vietinis saitas"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Bendrinama"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Išjungta"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Nepaisoma"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Įkraunama"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Iškraunama"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Visiškai įkrauta"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Neįkraunama"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "%{number} monitorius"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Pagrindinis"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Nenurodyta"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Sistema ir aparatinė įranga vienu žvilgsniu."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "OpenGL informacija"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Vulkan informacija"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Garso serveris ir numatytieji įrenginiai"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Apribotos foninės užklausos"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Papildoma procesoriaus ir atminties informacija"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Spausdintuvo informacija"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Pasirenkama programinė įranga"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "Flatpak gali naudoti tik savo smėliadėžėje prieinamą programinę įrangą."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Pridėkite šiuos paketus prie NixOS konfigūracijos environment.systemPackages:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Pritaikykite konfigūraciją komanda sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -237,1056 +491,1051 @@ msgstr ""
 "Įjunkite security.polkit.enable ir grafinį autentifikavimo agentą, kad "
 "gautumėte daugiau aparatinės įrangos informacijos."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "CUPS biblioteka turi būti prieinama programai ir vykdymo metu."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Įdiekite naudodami paketų tvarkytuvę:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Trūkstamą programinę įrangą įdiekite naudodami paketų tvarkytuvę."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Aparatinės įrangos suvestinė"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} branduoliai · %{threads} gijos"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Saugykla"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Nėra"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Branduolys"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Darbalaukio aplinka"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Veikimo trukmė"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Identifikavimas"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Modelis"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Gamintojas"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Architektūra"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "CPU šeima"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "Modelio ID"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Versija"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Topologija ir lizdas"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Fiziniai branduoliai"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Loginiai procesoriai"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Lizdų skaičius"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Lizdas"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Lizdo tipas"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "%{number} lizdas"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Laikrodžio greitis"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Bazinis dažnis"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Mažiausias dažnis"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Didžiausias dažnis"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Dabartinis dažnių diapazonas"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Dažnio valdymas"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Galimi dažnio žingsniai"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Dažnio tvarkyklė"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Valdiklis"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Taip"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Ne"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Spartinimas įjungtas"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Papildoma procesoriaus informacija"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · %{number} lizdas"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Įtampa"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Išorinis laikrodis"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Sukonfigūruotas dažnis"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Podėliai"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Podėlio informacija"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Duomenys"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Instrukcijos"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Duomenys ir instrukcijos"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "L%{level} podėlis (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · iš viso %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} podėlio eilutės"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "%{ways} krypčių asociatyvumas"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Procesoriaus funkcijos"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Procesoriaus funkcijos"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Savybės"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Versija"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Programinė aparatinė įranga"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "BIOS gamintojas"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "BIOS versija"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "BIOS data"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Paleidimas ir sauga"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "Senasis BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Paleidimo režimas"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Saugusis paleidimas"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Neaptikta"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Aptikta"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Ekrano valdiklis"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "GPU modelis"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "GPU gamintojas"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Plokštės gamintojas"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Plokštės modelis"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Modelių grupė"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Prijungti monitoriai"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI ir tvarkyklė"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "PCI ID"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "Posistemio ID"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "PCI adresas"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Branduolio tvarkyklė"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Dabartinė PCIe jungtis"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Nenurodyta"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Maksimali PCIe jungtis"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Atmintis ir dažniai"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Skirtoji vaizdo atmintis"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Dabartinis GPU dažnis"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Dabartinis vaizdo atminties dažnis"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "GPU apkrova"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "GPU galia"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "Grafikos API"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "OpenGL atvaizduoklis"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Vulkan tvarkyklė"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "Atskiras GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "Integruotas GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "Virtualus GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Vulkan įrenginio tipas"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Vulkan tvarkyklės versija"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Atidaryti Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Talpa"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Tipas"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Jungtis"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Įrenginys"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Išimamas"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Įspėjimas"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "Gerai"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Būsena (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Temperatūra"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Veikimo valandos"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Paskutinį kartą atnaujinta"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "Įdiegta RAM"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "Naudojama RAM"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "Laisva RAM"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Sukeitimo sritis"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "%{number} modulis"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Laikrodžio nustatymai (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Minimali įtampa"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Maksimali įtampa"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Atidaryti sistemos nustatymus"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Pagrindinio kompiuterio vardas"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Vykdymo aplinka"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Seanso tipas"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Sistemos architektūra"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Virtualioji mašina"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Virtualizacija"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Konteineris"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Programos formatas"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Atidaryti maitinimo nustatymus"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Maitinimo informacija"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Maitinimo adapteris"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Prijungta"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Akumuliatorius"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Būsena"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Įkrova"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Visiško įkrovimo talpa"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Projektinė talpa"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Akumuliatoriaus būklė"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Įkrovimo ciklai"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Akumuliatoriaus galia"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 min"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Numatomas laikas iki visiško įkrovimo"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Numatomas likęs laikas"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Įkraunama"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Iškraunama"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Visiškai įkrauta"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Neįkraunama"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Atidaryti ekrano nustatymus"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Monitorius"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "Produkto ID"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Aktyvus"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Dabartinė raiška"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Dabartinis atnaujinimo dažnis"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Pageidaujama raiška"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Pageidaujamas atnaujinimo dažnis"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Ekrano dydis"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Įstrižainė"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Palaikomos raiškos"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "%{number} monitorius"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Pagrindinis"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Atidaryti garso nustatymus"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Garso seansas"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Garso serveris"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Numatytoji išvestis"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Numatytoji įvestis"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Garso įrenginys"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Pavadinimas"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "Įrenginio ID"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Tvarkyklė"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Kodekai"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Jutiklių rodmenys"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Temperatūra %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "%{number} ventiliatorius"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Vaizdo įrenginiai"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Vaizdo įrašymas"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Įvesties įrenginys"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Atidaryti klaviatūros nustatymus"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Atidaryti pelės ir jutiklinio kilimėlio nustatymus"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Klaviatūra"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Pelė"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Žaidimų valdiklis / vairasvirtė"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Jutiklinis kilimėlis"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Jutiklinis ekranas"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Grafinė planšetė"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "Tiekėjo ID"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Atidaryti tinklo nustatymus"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Tinklo adapteriai"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Sąsaja"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Ryšio profilis"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Ryšio sparta"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Dvipusis"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Visiškas dvipusis"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Pusiau dvipusis"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "MAC adresas"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Nuolatinis MAC adresas"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Prieigos taškas (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Signalo stiprumas"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Dažnis"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Sauga"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Atviras tinklas"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Atidaryti spausdintuvo nustatymus"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Spausdintuvas"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Atidaryti Bluetooth nustatymus"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Bluetooth adapteriai"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Įjungta"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Bluetooth versija"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Aptinkamas"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Galima susieti"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Prijungti įrenginiai"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Susieta"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "IP adresai"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Adreso konfigūracija"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Tinklų sietuvas"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "DNS serveriai"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Paieškos domenai"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Neaktyvus"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} d %{hours} val. %{minutes} min"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} val. %{minutes} min"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} min"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Atjungta"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Jungiamasi"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Atjungiama"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Nepasiekiamas"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Nevaldomas"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Nepavyko prisijungti"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Automatiškai"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Rankiniu būdu"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Vietinis saitas"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Bendrinama"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Išjungta"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Nepaisoma"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Nepavyko atverti %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Tikrinama, ar yra atnaujinimų…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Pasiekiama %{version} versija"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Atnaujinti…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View yra naujausios versijos (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Nepavyko patikrinti, ar yra atnaujinimų: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Yra atnaujinimas"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Nauja versija"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Paketas"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Kas naujo"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Vėliau"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Atsisiųsti ir įdiegti"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Paleisti iš naujo dabar"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Atšaukiamas atnaujinimas…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Atsisiunčiamas atnaujinimas…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Atšaukti"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Tikrinama SHA-256 kontrolinė suma…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Diegiamas atnaujinimas…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Atnaujinimas įdiegtas. Paleiskite System View iš naujo, kad naudotumėte %"
 "{version} versiją."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Atnaujinimas nepavyko."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Atnaujinimai programoje pasiekiami tik AppImage paketui."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Atverti leidimo puslapį"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Nepavyko atverti leidimo puslapio."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI komanda"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Padaro komandą system-view pasiekiamą terminale, kad galėtumėte tiesiogiai vykdyti CLI komandas neįvedant flatpak run ar AppImage kelio."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Būsena"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Dabartinis naudotojas"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Visai sistemai"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Pašalinti"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Įdiegti visai sistemai"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Įdiegti naudotojui"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Įdiegta visai sistemai (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Įdiegta visai sistemai, reikia atnaujinti (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Įdiegta dabartiniam naudotojui (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Įdiegta dabartiniam naudotojui, reikia atnaujinti (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Valdoma kito įdiegimo"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Neįdiegta"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Nevaldomas failas jau yra %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Pasenusi vietoje %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Neįdiegta (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Pastaba: %{dir} šiuo metu nėra jūsų PATH. Įdiekite visai sistemai arba pridėkite katalogą prie apvalkalo profilio."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Atnaujinti naudotojui"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Atnaujinti visai sistemai"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Autorizacija atšaukta."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Nepavyko įdiegti CLI komandos."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI komanda įdiegta vietoje %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Nepavyko pašalinti CLI komandos."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI komanda pašalinta."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Aparatinės įrangos suvestinė"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} branduoliai · %{threads} gijos"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Saugykla"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Nėra"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Branduolys"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Darbalaukio aplinka"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Veikimo trukmė"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Identifikavimas"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Modelis"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Gamintojas"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Architektūra"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "CPU šeima"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "Modelio ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Versija"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Topologija ir lizdas"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Fiziniai branduoliai"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Loginiai procesoriai"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Lizdų skaičius"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Lizdas"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Lizdo tipas"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "%{number} lizdas"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Laikrodžio greitis"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Bazinis dažnis"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Mažiausias dažnis"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Didžiausias dažnis"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Dabartinis dažnių diapazonas"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Dažnio valdymas"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Galimi dažnio žingsniai"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Dažnio tvarkyklė"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Valdiklis"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Spartinimas įjungtas"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Papildoma procesoriaus informacija"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · %{number} lizdas"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Įtampa"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Išorinis laikrodis"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Sukonfigūruotas dažnis"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Podėliai"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Podėlio informacija"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Duomenys"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Instrukcijos"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Duomenys ir instrukcijos"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "L%{level} podėlis (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · iš viso %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} podėlio eilutės"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "%{ways} krypčių asociatyvumas"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Procesoriaus funkcijos"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Procesoriaus funkcijos"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Savybės"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Versija"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Programinė aparatinė įranga"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "BIOS gamintojas"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "BIOS versija"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "BIOS data"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Paleidimas ir sauga"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "Senasis BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Paleidimo režimas"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Saugusis paleidimas"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Neaptikta"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Aptikta"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Ekrano valdiklis"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "GPU modelis"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "GPU gamintojas"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Plokštės gamintojas"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Plokštės modelis"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Modelių grupė"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Prijungti monitoriai"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI ir tvarkyklė"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "PCI ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "Posistemio ID"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "PCI adresas"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Branduolio tvarkyklė"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Dabartinė PCIe jungtis"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Maksimali PCIe jungtis"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Atmintis ir dažniai"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Skirtoji vaizdo atmintis"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Dabartinis GPU dažnis"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Dabartinis vaizdo atminties dažnis"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "GPU apkrova"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "GPU galia"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "Grafikos API"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "OpenGL atvaizduoklis"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Vulkan tvarkyklė"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "Atskiras GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "Integruotas GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "Virtualus GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Vulkan įrenginio tipas"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Vulkan tvarkyklės versija"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Atidaryti Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Talpa"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Tipas"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Jungtis"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Įrenginys"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Išimamas"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Įspėjimas"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "Gerai"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Būsena (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Temperatūra"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Veikimo valandos"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Paskutinį kartą atnaujinta"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "Įdiegta RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "Naudojama RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "Laisva RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Sukeitimo sritis"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "%{number} modulis"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Laikrodžio nustatymai (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Minimali įtampa"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Maksimali įtampa"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Atidaryti ekrano nustatymus"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Monitorius"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "Produkto ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Dabartinė raiška"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Dabartinis atnaujinimo dažnis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Pageidaujama raiška"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Pageidaujamas atnaujinimo dažnis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Ekrano dydis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Įstrižainė"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Palaikomos raiškos"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Atidaryti garso nustatymus"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Garso seansas"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Garso serveris"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Numatytoji išvestis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Numatytoji įvestis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Garso įrenginys"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Pavadinimas"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "Įrenginio ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Tvarkyklė"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Kodekai"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Vaizdo įrenginiai"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Vaizdo įrašymas"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Įvesties įrenginys"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Atidaryti klaviatūros nustatymus"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Atidaryti pelės ir jutiklinio kilimėlio nustatymus"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Klaviatūra"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Pelė"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Žaidimų valdiklis / vairasvirtė"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Jutiklinis kilimėlis"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Jutiklinis ekranas"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Grafinė planšetė"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "Tiekėjo ID"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Atidaryti spausdintuvo nustatymus"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Spausdintuvas"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Atidaryti sistemos nustatymus"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Pagrindinio kompiuterio vardas"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Vykdymo aplinka"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Seanso tipas"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Sistemos architektūra"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Virtualioji mašina"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Virtualizacija"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Konteineris"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Programos formatas"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Atidaryti tinklo nustatymus"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Tinklo adapteriai"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Sąsaja"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Ryšio profilis"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Ryšio sparta"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Visiškas dvipusis"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Pusiau dvipusis"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Dvipusis"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "MAC adresas"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Nuolatinis MAC adresas"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Prieigos taškas (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Signalo stiprumas"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Dažnis"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Sauga"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Atviras tinklas"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Atidaryti Bluetooth nustatymus"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Bluetooth adapteriai"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Įjungta"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Bluetooth versija"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Aptinkamas"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Galima susieti"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Prijungti įrenginiai"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Susieta"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Atidaryti maitinimo nustatymus"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Maitinimo informacija"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Maitinimo adapteris"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Akumuliatorius"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Įkrova"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Visiško įkrovimo talpa"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Projektinė talpa"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Akumuliatoriaus būklė"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Įkrovimo ciklai"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Akumuliatoriaus galia"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 min"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Numatomas laikas iki visiško įkrovimo"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Numatomas likęs laikas"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Jutiklių rodmenys"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Temperatūra %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "%{number} ventiliatorius"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "IP adresai"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Adreso konfigūracija"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Tinklų sietuvas"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "DNS serveriai"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Paieškos domenai"
 
 #~ msgid "Refresh"
 #~ msgstr "Atnaujinti"

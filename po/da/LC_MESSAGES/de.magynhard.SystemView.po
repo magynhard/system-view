@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,217 +17,471 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Kopiér systemoplysninger"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Kopiér oversigt"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Kopiér alle oplysninger"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Hovedmenu"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Søg efter opdateringer"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "Om System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Luk"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Opdatér visningen"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Nogle hardwareoplysninger er låst"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Nogle funktioner kræver yderligere software"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Flere oplysninger"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Slå sidepanelet til eller fra"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Tilbage"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Frem"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Dit system og din hardware på et øjeblik."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Hardware"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Eksterne enheder"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "System"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Oversigt"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Processor"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Bundkort"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Hukommelse"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Grafik"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Lyd"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Drev"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Skærme"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Kameraer"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Inputenheder"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Printere"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Operativsystem"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Netværk"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Strøm"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Sensorer"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Kopiér systemoplysninger"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Kopiér oversigt"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Kopiér alle oplysninger"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Hovedmenu"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "CLI-kommando…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Søg efter opdateringer"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "Om System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Luk"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Opdatér visningen"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Nogle hardwareoplysninger er låst"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Nogle funktioner kræver yderligere software"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Flere oplysninger"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Slå sidepanelet til eller fra"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Tilbage"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Frem"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Hardware"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Eksterne enheder"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "System"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Kunne ikke læse systemoplysninger"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Ukendt"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Godkendelse annulleret."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Hardwareoplysningerne kunne ikke låses op."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Låser op…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Lås op…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Læser systemoplysninger…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Kunne ikke åbne %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Søger efter opdateringer…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Version %{version} er tilgængelig"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Opdatér…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View er opdateret (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Kunne ikke søge efter opdateringer: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Ja"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Nej"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Aktiv"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Inaktiv"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} d %{hours} t %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} t %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Tilsluttet"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Afbrudt"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Opretter forbindelse"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Afbryder forbindelse"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Utilgængelig"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Ikke administreret"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Forbindelsen mislykkedes"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Automatisk"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Manuel"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Link-local"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Delt"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Deaktiveret"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Ignoreret"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Oplader"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Aflader"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Fuldt opladet"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Oplader ikke"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "Skærm %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Primær"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Ikke rapporteret"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Dit system og din hardware på et øjeblik."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "OpenGL-oplysninger"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Vulkan-oplysninger"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Lydserver og standardenheder"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Begrænsede baggrundsforespørgsler"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Yderligere processor- og hukommelsesoplysninger"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Printeroplysninger"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Valgfri software"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr "Flatpak kan kun bruge software, der er tilgængelig i dens sandkasse."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Føj disse pakker til environment.systemPackages i din NixOS-konfiguration:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Anvend din konfiguration med sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -235,1056 +489,1051 @@ msgstr ""
 "Aktivér security.polkit.enable og en grafisk godkendelsesagent for at få "
 "flere hardwareoplysninger."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr ""
 "CUPS-biblioteket skal også være tilgængeligt for programmet under kørsel."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Installér med din pakkehåndtering:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Installér den manglende software med din pakkehåndtering."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Hardwareoversigt"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} kerner · %{threads} tråde"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Lagerplads"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Ingen"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Kerne"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Skrivebordsmiljø"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Oppetid"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Identifikation"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Model"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Producent"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Arkitektur"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "CPU-familie"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "Model-id"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Stepping"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Topologi og sokkel"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Fysiske kerner"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Logiske processorer"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Antal sokler"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Sokkel"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Sokkeltype"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "Sokkel %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Urhastighed"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Basisur"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Mindste urhastighed"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Største urhastighed"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Aktuelt urinterval"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Urstyring"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Tilgængelige frekvenstrin"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Frekvensdriver"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Regulator"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Ja"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Nej"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Boost aktiveret"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Yderligere processoroplysninger"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · sokkel %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Spænding"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Eksternt ur"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Konfigureret ur"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Cacher"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Cacheoplysninger"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Data"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Instruktioner"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Data og instruktioner"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "L%{level}-cache (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · %{total} i alt"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} cachelinjer"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "%{ways}-vejs associativ"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Processorfunktioner"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Processorfunktioner"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Egenskaber"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Revision"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Firmware"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "BIOS-producent"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "BIOS-version"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "BIOS-dato"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Opstart og sikkerhed"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "Ældre BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Opstartstilstand"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Sikker opstart"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Ikke registreret"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Registreret"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Skærmcontroller"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "GPU-model"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "GPU-producent"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Kortproducent"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Kortmodel"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Modelgruppe"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Tilsluttede skærme"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI og driver"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "PCI-id"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "Subsystem-id"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "PCI-adresse"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Kernel-driver"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Aktuelt PCIe-link"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Ikke rapporteret"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Maksimalt PCIe-link"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Hukommelse og urfrekvenser"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Dedikeret videohukommelse"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Aktuel GPU-frekvens"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Aktuel videohukommelsesfrekvens"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "GPU-forbrug"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "GPU-effekt"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "Grafik-API'er"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "OpenGL-renderer"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Vulkan-driver"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "Diskret GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "Integreret GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "Virtuel GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Vulkan-enhedstype"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Vulkan-driverversion"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Åbn Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Kapacitet"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Type"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Forbindelse"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Enhed"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Flytbar"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Advarsel"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "OK"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Status (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Temperatur"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Driftstimer"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Senest opdateret"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "Installeret RAM"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "Brugbar RAM"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "Tilgængelig RAM"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Swap"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "Modul %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Timings (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Mindste spænding"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Største spænding"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Åbn systemindstillinger"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Værtsnavn"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Kørselsmiljø"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Sessionstype"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Systemarkitektur"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Virtuel maskine"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Virtualisering"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Container"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Programformat"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Åbn strømindstillinger"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Strømoplysninger"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Strømadapter"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Tilsluttet"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Batteri"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Status"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Opladning"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Kapacitet ved fuld opladning"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Designkapacitet"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Batteritilstand"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Opladningscyklusser"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Batterieffekt"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 min"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Anslået tid til fuld opladning"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Anslået resterende tid"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Oplader"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Aflader"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Fuldt opladet"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Oplader ikke"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Åbn skærmindstillinger"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Skærm"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "Produkt-id"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Aktiv"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Aktuel opløsning"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Aktuel opdateringshastighed"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Foretrukken opløsning"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Foretrukken opdateringshastighed"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Skærmstørrelse"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Diagonal"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Understøttede opløsninger"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "Skærm %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Primær"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Åbn lydindstillinger"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Lydsession"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Lydserver"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Standardoutput"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Standardinput"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Lydenhed"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Navn"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "Enheds-id"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Driver"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Codecs"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Sensoraflæsninger"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Temperatur %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "Blæser %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Videoenheder"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Videooptagelse"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Inputenhed"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Åbn tastaturindstillinger"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Åbn indstillinger for mus og touchpad"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Tastatur"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Mus"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Gamepad / joystick"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Touchpad"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Berøringsskærm"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Grafisk tegneplade"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "Leverandør-id"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Åbn netværksindstillinger"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Netværkskort"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Grænseflade"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Forbindelsesprofil"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Forbindelseshastighed"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Duplex"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Fuld duplex"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Halv duplex"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "MAC-adresse"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Permanent MAC-adresse"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Adgangspunkt (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Signalstyrke"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Frekvens"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Sikkerhed"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Åbent netværk"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Åbn printerindstillinger"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Printer"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Åbn Bluetooth-indstillinger"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Bluetooth-adaptere"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Aktiveret"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Bluetooth-version"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Synlig"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Kan parres"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Tilsluttede enheder"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Parret"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "IP-adresser"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Adressekonfiguration"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Gateway"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "DNS-servere"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Søgedomæner"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Inaktiv"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} d %{hours} t %{minutes} min"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} t %{minutes} min"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} min"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Afbrudt"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Opretter forbindelse"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Afbryder forbindelse"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Utilgængelig"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Ikke administreret"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Forbindelsen mislykkedes"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Automatisk"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Manuel"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Link-local"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Delt"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Deaktiveret"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Ignoreret"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Kunne ikke åbne %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Søger efter opdateringer…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Version %{version} er tilgængelig"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Opdatér…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View er opdateret (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Kunne ikke søge efter opdateringer: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Opdatering tilgængelig"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Ny version"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Pakke"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Nyheder"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Senere"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Hent og installér"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Genstart nu"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Annullerer opdatering…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Henter opdatering…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Annullér"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Verificerer SHA-256-kontrolsum…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Installerer opdatering…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Opdatering installeret. Genstart System View for at bruge version %{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Opdateringen mislykkedes."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Opdateringer i appen er kun tilgængelige for AppImage-pakken."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Åbn udgivelsesside"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Kunne ikke åbne udgivelsessiden."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI-kommando"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Gør kommandoen system-view tilgængelig i terminalen, så du kan køre CLI-kommandoer direkte uden at skrive flatpak run eller stien til AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Status"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Nuværende bruger"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "For hele systemet"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Fjern"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Installer for hele systemet"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Installer for bruger"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Installeret for hele systemet (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Installeret for hele systemet, kræver opdatering (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Installeret for nuværende bruger (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Installeret for nuværende bruger, kræver opdatering (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Administreres af en anden installation"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Ikke installeret"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Eksisterende ikke-administreret fil ved %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Forældet ved %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Ikke installeret (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Bemærk: %{dir} findes ikke i din PATH i øjeblikket. Installer for hele systemet, eller tilføj mappen til din shell-profil."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Opdater for bruger"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Opdater for hele systemet"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Godkendelsen blev annulleret."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Kunne ikke installere CLI-kommandoen."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI-kommando installeret ved %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Kunne ikke fjerne CLI-kommandoen."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI-kommando fjernet."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Hardwareoversigt"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} kerner · %{threads} tråde"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Lagerplads"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Ingen"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Kerne"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Skrivebordsmiljø"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Oppetid"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Identifikation"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Model"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Producent"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Arkitektur"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "CPU-familie"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "Model-id"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Stepping"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Topologi og sokkel"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Fysiske kerner"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Logiske processorer"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Antal sokler"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Sokkel"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Sokkeltype"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "Sokkel %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Urhastighed"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Basisur"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Mindste urhastighed"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Største urhastighed"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Aktuelt urinterval"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Urstyring"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Tilgængelige frekvenstrin"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Frekvensdriver"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Regulator"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Boost aktiveret"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Yderligere processoroplysninger"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · sokkel %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Spænding"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Eksternt ur"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Konfigureret ur"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Cacher"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Cacheoplysninger"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Data"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Instruktioner"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Data og instruktioner"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "L%{level}-cache (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · %{total} i alt"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} cachelinjer"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "%{ways}-vejs associativ"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Processorfunktioner"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Processorfunktioner"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Egenskaber"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Revision"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "BIOS-producent"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "BIOS-version"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "BIOS-dato"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Opstart og sikkerhed"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "Ældre BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Opstartstilstand"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Sikker opstart"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Ikke registreret"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Registreret"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Skærmcontroller"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "GPU-model"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "GPU-producent"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Kortproducent"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Kortmodel"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Modelgruppe"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Tilsluttede skærme"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI og driver"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "PCI-id"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "Subsystem-id"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "PCI-adresse"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Kernel-driver"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Aktuelt PCIe-link"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Maksimalt PCIe-link"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Hukommelse og urfrekvenser"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Dedikeret videohukommelse"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Aktuel GPU-frekvens"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Aktuel videohukommelsesfrekvens"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "GPU-forbrug"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "GPU-effekt"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "Grafik-API'er"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "OpenGL-renderer"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Vulkan-driver"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "Diskret GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "Integreret GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "Virtuel GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Vulkan-enhedstype"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Vulkan-driverversion"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Åbn Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Kapacitet"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Type"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Forbindelse"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Enhed"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Flytbar"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Advarsel"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "OK"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Status (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Temperatur"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Driftstimer"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Senest opdateret"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "Installeret RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "Brugbar RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "Tilgængelig RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Swap"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "Modul %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Timings (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Mindste spænding"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Største spænding"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Åbn skærmindstillinger"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Skærm"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "Produkt-id"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Aktuel opløsning"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Aktuel opdateringshastighed"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Foretrukken opløsning"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Foretrukken opdateringshastighed"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Skærmstørrelse"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Diagonal"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Understøttede opløsninger"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Åbn lydindstillinger"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Lydsession"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Lydserver"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Standardoutput"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Standardinput"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Lydenhed"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Navn"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "Enheds-id"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Driver"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Codecs"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Videoenheder"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Videooptagelse"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Inputenhed"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Åbn tastaturindstillinger"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Åbn indstillinger for mus og touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Tastatur"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Mus"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Gamepad / joystick"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Berøringsskærm"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Grafisk tegneplade"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "Leverandør-id"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Åbn printerindstillinger"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Printer"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Åbn systemindstillinger"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Værtsnavn"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Kørselsmiljø"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Sessionstype"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Systemarkitektur"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Virtuel maskine"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Virtualisering"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Container"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Programformat"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Åbn netværksindstillinger"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Netværkskort"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Grænseflade"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Forbindelsesprofil"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Forbindelseshastighed"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Fuld duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Halv duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "MAC-adresse"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Permanent MAC-adresse"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Adgangspunkt (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Signalstyrke"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Frekvens"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Sikkerhed"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Åbent netværk"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Åbn Bluetooth-indstillinger"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Bluetooth-adaptere"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Aktiveret"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Bluetooth-version"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Synlig"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Kan parres"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Tilsluttede enheder"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Parret"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Åbn strømindstillinger"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Strømoplysninger"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Strømadapter"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Batteri"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Opladning"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Kapacitet ved fuld opladning"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Designkapacitet"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Batteritilstand"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Opladningscyklusser"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Batterieffekt"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 min"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Anslået tid til fuld opladning"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Anslået resterende tid"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Sensoraflæsninger"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Temperatur %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "Blæser %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "IP-adresser"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Adressekonfiguration"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Gateway"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "DNS-servere"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Søgedomæner"
 
 #~ msgid "Refresh"
 #~ msgstr "Opdatér"

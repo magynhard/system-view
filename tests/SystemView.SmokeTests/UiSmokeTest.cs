@@ -1,4 +1,5 @@
 using SystemView.Core;
+using SystemView.Core.Cli;
 using SystemView.Core.Discovery;
 using SystemView.Core.I18n;
 using SystemView.Core.Models;
@@ -105,6 +106,7 @@ public static class UiSmokeTest
                     SettingsOpener = panel => settingsRequests.Add(panel),
                     UpdateRuntime = RuntimeKind.Native,
                     AutoCheckUpdates = false,
+                    AutoInstallCliCommand = false,
                 });
 
                 var window = mainWindow.Window;
@@ -335,7 +337,7 @@ public static class UiSmokeTest
                                     var menuActions = Enumerable.Range(0, model.GetNItems())
                                         .Select(i => model.GetItemAttributeValue(i, "action", null)?.Print(false))
                                         .ToList();
-                                    SmokeHelpers.Check(menuActions.SequenceEqual(["'win.check-updates'", "'win.about'", "'win.close'"]), "main menu contains check-updates, about, and close");
+                                    SmokeHelpers.Check(menuActions.SequenceEqual(["'win.cli-command'", "'win.check-updates'", "'win.about'", "'win.close'"]), "main menu contains cli-command, check-updates, about, and close");
 
                                     var clipboard = Gdk.Display.GetDefault()!.GetClipboard();
                                     window.LookupAction("copy-overview")!.Activate(null);
@@ -579,6 +581,13 @@ public static class UiSmokeTest
         }
 
         var tmpState = Path.Combine(Path.GetTempPath(), $"system-view-update-state-{Guid.NewGuid():N}.json");
+        var tmpCliRoot = Path.Combine(Path.GetTempPath(), $"system-view-cli-smoke-{Guid.NewGuid():N}");
+        var tmpCliMgr = new CliCommandManager(
+            userBinDir: Path.Combine(tmpCliRoot, "user-bin"),
+            systemBinDir: Path.Combine(tmpCliRoot, "sys-bin"),
+            optOutPath: Path.Combine(tmpCliRoot, "config", "cli-command-disabled"),
+            runtime: RuntimeKind.AppImage,
+            execTarget: tmpAppImage);
         var relaunched = 0;
 
         var fakeRel = new UpdateReleaseInfo(
@@ -608,6 +617,8 @@ public static class UiSmokeTest
             UpdateState = new UpdateState(tmpState),
             UpdateRuntime = RuntimeKind.AppImage,
             AutoCheckUpdates = true,
+            CliCommandManager = tmpCliMgr,
+            AutoInstallCliCommand = true,
             UpdateChecker = _ => new UpdateCheckResult(VersionInfo.Version, true, fakeRel, RuntimeKind.AppImage, tmpAppImage),
             UpdateInstaller = (rel, target, _, onProg) =>
             {
@@ -667,12 +678,14 @@ public static class UiSmokeTest
                             var restartBtn = updWidgets.OfType<Gtk.Button>().FirstOrDefault(b => b.GetName() == "update-restart-button" && b.GetVisible());
                             if (restartBtn is not null)
                             {
+                                SmokeHelpers.Check(CliCommandManager.IsManagedWrapper(tmpCliMgr.UserCommandPath), "AppImage startup auto-installed managed CLI wrapper");
                                 SmokeHelpers.Check(File.ReadAllText(tmpAppImage) == "new-appimage-9.9.9", "in-app updater replaced AppImage file cleanly");
                                 SmokeHelpers.Check(!updBanner.GetRevealed(), "update banner hidden after update completes");
                                 SmokeHelpers.Click(restartBtn);
                                 SmokeHelpers.Check(Volatile.Read(ref relaunched) == 1, "Restart Now relaunched updated AppImage");
                                 if (File.Exists(tmpAppImage)) File.Delete(tmpAppImage);
                                 if (File.Exists(tmpState)) File.Delete(tmpState);
+                                if (Directory.Exists(tmpCliRoot)) Directory.Delete(tmpCliRoot, recursive: true);
                                 primaryWindow.Window.LookupAction("refresh")!.Activate(null);
                                 primaryWindow.Window.Close();
                                 gtkApp.Quit();

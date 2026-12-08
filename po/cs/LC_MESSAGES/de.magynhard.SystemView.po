@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: System View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view.cr/issues\n"
-"POT-Creation-Date: 2026-12-02 16:00+0100\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/system-view/issues\n"
+"POT-Creation-Date: 2026-12-08 06:28+0100\n"
 "PO-Revision-Date: 2026-11-19 07:37+0100\n"
 "Last-Translator: OpenCode\n"
 "Language-Team: System View translators\n"
@@ -17,218 +17,472 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
-#: src/window.cr:129
-msgid "Copy system information"
-msgstr "Kopírovat informace o systému"
-
-#: src/window.cr:132
-msgid "Copy summary"
-msgstr "Kopírovat souhrn"
-
-#: src/window.cr:133
-msgid "Copy all information"
-msgstr "Kopírovat všechny informace"
-
-#: src/window.cr:137
-msgid "Main menu"
-msgstr "Hlavní nabídka"
-
-#: src/window.cr:141
-msgid "Check for Updates"
-msgstr "Zkontrolovat aktualizace"
-
-#: src/window.cr:143
-msgid "About System View"
-msgstr "O aplikaci System View"
-
-#: src/window.cr:144 src/window.cr:686 src/window.cr:1876
-msgid "Close"
-msgstr "Zavřít"
-
-#: src/window.cr:149
-msgid "Refresh view"
-msgstr "Obnovit zobrazení"
-
-#: src/window.cr:176
-msgid "Some hardware details are locked"
-msgstr "Některé informace o hardwaru jsou uzamčené"
-
-#: src/window.cr:179
-msgid "Some features need additional software"
-msgstr "Některé funkce vyžadují další software"
-
-#: src/window.cr:180
-msgid "More information"
-msgstr "Další informace"
-
-#: src/window.cr:238
-msgid "Toggle sidebar"
-msgstr "Přepnout postranní panel"
-
-#: src/window.cr:246
-msgid "Back"
-msgstr "Zpět"
-
-#: src/window.cr:251
-msgid "Forward"
-msgstr "Vpřed"
-
-#: src/window.cr:274
-msgid "Your system and hardware at a glance."
-msgstr "Systém a hardware přehledně na jednom místě."
-
-#: src/window.cr:311
-msgid "Hardware"
-msgstr "Hardware"
-
-#: src/window.cr:312
-msgid "Peripherals"
-msgstr "Periferie"
-
-#: src/window.cr:313 src/window.cr:858 src/window.cr:1159
-msgid "System"
-msgstr "Systém"
-
-#: src/window.cr:330
+#: src/SystemView/MainWindow.cs:154
 msgid "Summary"
 msgstr "Souhrn"
 
-#: src/window.cr:331 src/window.cr:831 src/window.cr:867
+#: src/SystemView/MainWindow.cs:155
+#: src/SystemView/Sections/OverviewSection.cs:36
+#: src/SystemView/Sections/HardwareSections.cs:13
 msgid "Processor"
 msgstr "Procesor"
 
-#: src/window.cr:332 src/window.cr:832 src/window.cr:964
+#: src/SystemView/MainWindow.cs:156
+#: src/SystemView/Sections/OverviewSection.cs:39
+#: src/SystemView/Sections/HardwareSections.cs:154
 msgid "Mainboard"
 msgstr "Základní deska"
 
-#: src/window.cr:333 src/window.cr:836 src/window.cr:1112 src/window.cr:1114
+#: src/SystemView/MainWindow.cs:157
+#: src/SystemView/Sections/OverviewSection.cs:55
+#: src/SystemView/Sections/HardwareSections.cs:361
+#: src/SystemView/Sections/HardwareSections.cs:364
 msgid "Memory"
 msgstr "Paměť"
 
-#: src/window.cr:334 src/window.cr:842 src/window.cr:996 src/window.cr:998
+#: src/SystemView/MainWindow.cs:158
+#: src/SystemView/Sections/OverviewSection.cs:67
+#: src/SystemView/Sections/HardwareSections.cs:199
+#: src/SystemView/Sections/HardwareSections.cs:202
 msgid "Graphics"
 msgstr "Grafika"
 
-#: src/window.cr:335 src/window.cr:1267 src/window.cr:1272
+#: src/SystemView/MainWindow.cs:159
+#: src/SystemView/Sections/PeripheralSections.cs:50
+#: src/SystemView/Sections/PeripheralSections.cs:58
 msgid "Audio"
 msgstr "Zvuk"
 
-#: src/window.cr:336 src/window.cr:1081 src/window.cr:1083
+#: src/SystemView/MainWindow.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:324
+#: src/SystemView/Sections/HardwareSections.cs:327
 msgid "Drives"
 msgstr "Disky"
 
-#: src/window.cr:337 src/window.cr:848 src/window.cr:1230 src/window.cr:1231
+#: src/SystemView/MainWindow.cs:161
+#: src/SystemView/Sections/OverviewSection.cs:75
+#: src/SystemView/Sections/PeripheralSections.cs:11
+#: src/SystemView/Sections/PeripheralSections.cs:14
 msgid "Monitors"
 msgstr "Monitory"
 
-#: src/window.cr:338 src/window.cr:1353
+#: src/SystemView/MainWindow.cs:162
+#: src/SystemView/Sections/PeripheralSections.cs:76
 msgid "Cameras"
 msgstr "Kamery"
 
-#: src/window.cr:339 src/window.cr:1368 src/window.cr:1369
+#: src/SystemView/MainWindow.cs:163
+#: src/SystemView/Sections/PeripheralSections.cs:98
+#: src/SystemView/Sections/PeripheralSections.cs:101
 msgid "Input Devices"
 msgstr "Vstupní zařízení"
 
-#: src/window.cr:340 src/window.cr:1440 src/window.cr:1443
+#: src/SystemView/MainWindow.cs:164
+#: src/SystemView/Sections/PeripheralSections.cs:137
+#: src/SystemView/Sections/PeripheralSections.cs:141
 msgid "Printers"
 msgstr "Tiskárny"
 
-#: src/window.cr:341 src/window.cr:859 src/window.cr:1157 src/window.cr:1160
+#: src/SystemView/MainWindow.cs:165
+#: src/SystemView/Sections/OverviewSection.cs:102
+#: src/SystemView/Sections/SystemSections.cs:13
+#: src/SystemView/Sections/SystemSections.cs:16
 msgid "Operating System"
 msgstr "Operační systém"
 
-#: src/window.cr:342 src/window.cr:857 src/window.cr:1405 src/window.cr:1407
+#: src/SystemView/MainWindow.cs:166
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/SystemSections.cs:36
+#: src/SystemView/Sections/SystemSections.cs:39
 msgid "Network"
 msgstr "Síť"
 
-#: src/window.cr:343 src/window.cr:855 src/window.cr:1450 src/window.cr:1452
+#: src/SystemView/MainWindow.cs:167
+#: src/SystemView/Sections/OverviewSection.cs:96
+#: src/SystemView/Sections/SystemSections.cs:100
+#: src/SystemView/Sections/SystemSections.cs:103
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: src/window.cr:344 src/window.cr:1176 src/window.cr:1179
+#: src/SystemView/MainWindow.cs:168
+#: src/SystemView/Sections/SystemSections.cs:147
+#: src/SystemView/Sections/SystemSections.cs:151
 msgid "Power"
 msgstr "Napájení"
 
-#: src/window.cr:345 src/window.cr:1327 src/window.cr:1329
+#: src/SystemView/MainWindow.cs:169
+#: src/SystemView/Sections/SystemSections.cs:222
+#: src/SystemView/Sections/SystemSections.cs:225
 msgid "Sensors"
 msgstr "Senzory"
 
-#: src/window.cr:434
+#: src/SystemView/MainWindow.cs:253
+msgid "Copy system information"
+msgstr "Kopírovat informace o systému"
+
+#: src/SystemView/MainWindow.cs:256
+msgid "Copy summary"
+msgstr "Kopírovat souhrn"
+
+#: src/SystemView/MainWindow.cs:257
+msgid "Copy all information"
+msgstr "Kopírovat všechny informace"
+
+#: src/SystemView/MainWindow.cs:262
+msgid "Main menu"
+msgstr "Hlavní nabídka"
+
+#: src/SystemView/MainWindow.cs:265
+msgid "CLI Command…"
+msgstr "Příkaz CLI…"
+
+#: src/SystemView/MainWindow.cs:268
+msgid "Check for Updates"
+msgstr "Zkontrolovat aktualizace"
+
+#: src/SystemView/MainWindow.cs:271
+msgid "About System View"
+msgstr "O aplikaci System View"
+
+#: src/SystemView/MainWindow.cs:272 src/SystemView/Widgets/UpdateDialogs.cs:150
+#: src/SystemView/Widgets/UpdateDialogs.cs:413
+msgid "Close"
+msgstr "Zavřít"
+
+#: src/SystemView/MainWindow.cs:276
+msgid "Refresh view"
+msgstr "Obnovit zobrazení"
+
+#: src/SystemView/MainWindow.cs:313
+msgid "Some hardware details are locked"
+msgstr "Některé informace o hardwaru jsou uzamčené"
+
+#: src/SystemView/MainWindow.cs:317
+msgid "Some features need additional software"
+msgstr "Některé funkce vyžadují další software"
+
+#: src/SystemView/MainWindow.cs:318
+msgid "More information"
+msgstr "Další informace"
+
+#: src/SystemView/MainWindow.cs:367
+msgid "Toggle sidebar"
+msgstr "Přepnout postranní panel"
+
+#: src/SystemView/MainWindow.cs:386
+msgid "Back"
+msgstr "Zpět"
+
+#: src/SystemView/MainWindow.cs:392
+msgid "Forward"
+msgstr "Vpřed"
+
+#: src/SystemView/MainWindow.cs:465
+msgid "Hardware"
+msgstr "Hardware"
+
+#: src/SystemView/MainWindow.cs:466
+msgid "Peripherals"
+msgstr "Periferie"
+
+#: src/SystemView/MainWindow.cs:467
+#: src/SystemView/Sections/OverviewSection.cs:101
+#: src/SystemView/Sections/SystemSections.cs:15
+msgid "System"
+msgstr "Systém"
+
+#: src/SystemView/MainWindow.cs:667
 msgid "Could not read system information"
 msgstr "Nelze přečíst informace o systému"
 
-#: src/window.cr:435 src/window.cr:749 src/window.cr:769 src/window.cr:806
-#: src/window.cr:810 src/window.cr:840 src/window.cr:846 src/window.cr:911
-#: src/window.cr:953 src/window.cr:979 src/window.cr:984 src/window.cr:1225
-#: src/window.cr:1443 src/window.cr:1481 src/window.cr:1492 src/window.cr:1496
-#: src/window.cr:1500 src/window.cr:1531 src/window.cr:1544 src/window.cr:1549
+#: src/SystemView/MainWindow.cs:668 src/SystemView/Widgets/UiBuilder.cs:157
+#: src/SystemView/Widgets/UiBuilder.cs:188
+#: src/SystemView/Widgets/UiBuilder.cs:228
+#: src/SystemView/Widgets/UiBuilder.cs:231
+#: src/SystemView/Widgets/UiBuilder.cs:237
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Widgets/UiBuilder.cs:266
+#: src/SystemView/Widgets/UiBuilder.cs:299
+#: src/SystemView/Widgets/UiBuilder.cs:311
+#: src/SystemView/Widgets/UiBuilder.cs:318
+#: src/SystemView/Widgets/UiBuilder.cs:332
+#: src/SystemView/Sections/OverviewSection.cs:65
+#: src/SystemView/Sections/OverviewSection.cs:74
+#: src/SystemView/Sections/HardwareSections.cs:116
+#: src/SystemView/Sections/HardwareSections.cs:172
+#: src/SystemView/Sections/HardwareSections.cs:179
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:256
 msgid "Unknown"
 msgstr "Neznámé"
 
-#: src/window.cr:508
+#: src/SystemView/MainWindow.cs:773
 msgid "Authentication cancelled."
 msgstr "Ověřování bylo zrušeno."
 
-#: src/window.cr:508 src/window.cr:516
+#: src/SystemView/MainWindow.cs:777
 msgid "Hardware details could not be unlocked."
 msgstr "Informace o hardwaru nelze odemknout."
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlocking…"
 msgstr "Odemykání…"
 
-#: src/window.cr:540
+#: src/SystemView/MainWindow.cs:807
 msgid "Unlock…"
 msgstr "Odemknout…"
 
-#: src/window.cr:574
+#: src/SystemView/MainWindow.cs:850
 msgid "Reading system information…"
 msgstr "Načítání informací o systému…"
 
-#: src/window.cr:613
+#: src/SystemView/MainWindow.cs:968
+msgid "Could not open %{app}."
+msgstr "Nepodařilo se otevřít %{app}."
+
+#: src/SystemView/MainWindow.cs:983 src/SystemView/MainWindow.cs:995
+msgid "Checking for updates…"
+msgstr "Vyhledávání aktualizací…"
+
+#: src/SystemView/MainWindow.cs:1029
+msgid "Version %{version} is available"
+msgstr "Je k dispozici verze %{version}"
+
+#: src/SystemView/MainWindow.cs:1030
+msgid "Update…"
+msgstr "Aktualizovat…"
+
+#: src/SystemView/MainWindow.cs:1044
+msgid "System View is up to date (%{version})."
+msgstr "System View je aktuální (%{version})."
+
+#: src/SystemView/MainWindow.cs:1050
+msgid "Could not check for updates: %{reason}"
+msgstr "Nepodařilo se zkontrolovat aktualizace: %{reason}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Yes"
+msgstr "Ano"
+
+#: src/SystemView/Widgets/UiBuilder.cs:257
+#: src/SystemView/Sections/HardwareSections.cs:345
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "No"
+msgstr "Ne"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+#: src/SystemView/Sections/PeripheralSections.cs:28
+msgid "Active"
+msgstr "Aktivní"
+
+#: src/SystemView/Widgets/UiBuilder.cs:260
+msgid "Inactive"
+msgstr "Neaktivní"
+
+#: src/SystemView/Widgets/UiBuilder.cs:275
+msgid "%{days} d %{hours} h %{minutes} min"
+msgstr "%{days} d %{hours} h %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:279
+msgid "%{hours} h %{minutes} min"
+msgstr "%{hours} h %{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:280
+msgid "%{minutes} min"
+msgstr "%{minutes} min"
+
+#: src/SystemView/Widgets/UiBuilder.cs:285
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: src/SystemView/Widgets/UiBuilder.cs:286
+msgid "Bluetooth PAN"
+msgstr "Bluetooth PAN"
+
+#: src/SystemView/Widgets/UiBuilder.cs:287
+msgid "Ethernet (LAN)"
+msgstr "Ethernet (LAN)"
+
+#: src/SystemView/Widgets/UiBuilder.cs:292
+#: src/SystemView/Sections/SystemSections.cs:135
+#: src/SystemView/Sections/SystemSections.cs:160
+msgid "Connected"
+msgstr "Připojeno"
+
+#: src/SystemView/Widgets/UiBuilder.cs:293
+msgid "Disconnected"
+msgstr "Odpojeno"
+
+#: src/SystemView/Widgets/UiBuilder.cs:294
+msgid "Connecting"
+msgstr "Připojování"
+
+#: src/SystemView/Widgets/UiBuilder.cs:295
+msgid "Disconnecting"
+msgstr "Odpojování"
+
+#: src/SystemView/Widgets/UiBuilder.cs:296
+msgid "Unavailable"
+msgstr "Nedostupné"
+
+#: src/SystemView/Widgets/UiBuilder.cs:297
+msgid "Unmanaged"
+msgstr "Nespravované"
+
+#: src/SystemView/Widgets/UiBuilder.cs:298
+msgid "Connection failed"
+msgstr "Připojení se nezdařilo"
+
+#: src/SystemView/Widgets/UiBuilder.cs:304
+msgid "Automatic"
+msgstr "Automaticky"
+
+#: src/SystemView/Widgets/UiBuilder.cs:305
+msgid "Manual"
+msgstr "Ručně"
+
+#: src/SystemView/Widgets/UiBuilder.cs:306
+#: src/SystemView/Sections/SystemSections.cs:260
+msgid "DHCP"
+msgstr "DHCP"
+
+#: src/SystemView/Widgets/UiBuilder.cs:307
+msgid "Link-local"
+msgstr "Link-local"
+
+#: src/SystemView/Widgets/UiBuilder.cs:308
+msgid "Shared"
+msgstr "Sdílené"
+
+#: src/SystemView/Widgets/UiBuilder.cs:309
+msgid "Disabled"
+msgstr "Zakázáno"
+
+#: src/SystemView/Widgets/UiBuilder.cs:310
+msgid "Ignored"
+msgstr "Ignorováno"
+
+#: src/SystemView/Widgets/UiBuilder.cs:328
+msgid "Charging"
+msgstr "Nabíjí se"
+
+#: src/SystemView/Widgets/UiBuilder.cs:329
+msgid "Discharging"
+msgstr "Vybíjí se"
+
+#: src/SystemView/Widgets/UiBuilder.cs:330
+msgid "Fully charged"
+msgstr "Plně nabito"
+
+#: src/SystemView/Widgets/UiBuilder.cs:331
+msgid "Not charging"
+msgstr "Nenabíjí se"
+
+#: src/SystemView/Widgets/UiBuilder.cs:337
+msgid "Monitor %{number}"
+msgstr "Monitor %{number}"
+
+#: src/SystemView/Widgets/UiBuilder.cs:338
+msgid "Primary"
+msgstr "Primární"
+
+#: src/SystemView/Widgets/UiBuilder.cs:346
+#: src/SystemView/Sections/HardwareSections.cs:239
+#: src/SystemView/Sections/HardwareSections.cs:243
+#: src/SystemView/Sections/HardwareSections.cs:245
+#: src/SystemView/Sections/HardwareSections.cs:249
+#: src/SystemView/Sections/HardwareSections.cs:253
+#: src/SystemView/Sections/HardwareSections.cs:255
+#: src/SystemView/Sections/HardwareSections.cs:259
+#: src/SystemView/Sections/HardwareSections.cs:261
+#: src/SystemView/Sections/HardwareSections.cs:265
+#: src/SystemView/Sections/HardwareSections.cs:267
+#: src/SystemView/Sections/HardwareSections.cs:271
+#: src/SystemView/Sections/HardwareSections.cs:275
+#: src/SystemView/Sections/HardwareSections.cs:276
+#: src/SystemView/Sections/HardwareSections.cs:277
+#: src/SystemView/Sections/HardwareSections.cs:283
+#: src/SystemView/Sections/HardwareSections.cs:294
+#: src/SystemView/Sections/HardwareSections.cs:297
+#: src/SystemView/Sections/HardwareSections.cs:349
+#: src/SystemView/Sections/HardwareSections.cs:353
+#: src/SystemView/Sections/HardwareSections.cs:354
+#: src/SystemView/Sections/HardwareSections.cs:355
+#: src/SystemView/Sections/HardwareSections.cs:420
+#: src/SystemView/Sections/PeripheralSections.cs:31
+#: src/SystemView/Sections/PeripheralSections.cs:32
+#: src/SystemView/Sections/PeripheralSections.cs:52
+#: src/SystemView/Sections/PeripheralSections.cs:53
+#: src/SystemView/Sections/PeripheralSections.cs:54
+#: src/SystemView/Sections/PeripheralSections.cs:79
+#: src/SystemView/Sections/SystemSections.cs:125
+#: src/SystemView/Sections/SystemSections.cs:151
+#: src/SystemView/Sections/SystemSections.cs:181
+#: src/SystemView/Sections/SystemSections.cs:185
+#: src/SystemView/Sections/SystemSections.cs:188
+#: src/SystemView/Sections/SystemSections.cs:189
+#: src/SystemView/Sections/SystemSections.cs:193
+#: src/SystemView/Sections/SystemSections.cs:195
+#: src/SystemView/Sections/SystemSections.cs:197
+#: src/SystemView/Sections/SystemSections.cs:201
+#: src/SystemView/Sections/SystemSections.cs:206
+#: src/SystemView/Sections/SystemSections.cs:215
+#: src/SystemView/Sections/SystemSections.cs:225
+#: src/SystemView/Sections/SystemSections.cs:248
+msgid "Not reported"
+msgstr "Neuvedeno"
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:46
+msgid "Your system and hardware at a glance."
+msgstr "Systém a hardware přehledně na jednom místě."
+
+#: src/SystemView/Widgets/UpdateDialogs.cs:58
 msgid "OpenGL information"
 msgstr "Informace o OpenGL"
 
-#: src/window.cr:614
+#: src/SystemView/Widgets/UpdateDialogs.cs:59
 msgid "Vulkan information"
 msgstr "Informace o Vulkanu"
 
-#: src/window.cr:615
+#: src/SystemView/Widgets/UpdateDialogs.cs:60
 msgid "Audio server and default devices"
 msgstr "Zvukový server a výchozí zařízení"
 
-#: src/window.cr:616
+#: src/SystemView/Widgets/UpdateDialogs.cs:61
 msgid "Bounded background queries"
 msgstr "Časově omezené dotazy na pozadí"
 
-#: src/window.cr:617
+#: src/SystemView/Widgets/UpdateDialogs.cs:62
 msgid "Additional processor and memory details"
 msgstr "Další informace o procesoru a paměti"
 
-#: src/window.cr:618
+#: src/SystemView/Widgets/UpdateDialogs.cs:63
 msgid "Printer information"
 msgstr "Informace o tiskárně"
 
-#: src/window.cr:623
+#: src/SystemView/Widgets/UpdateDialogs.cs:69
 msgid "Optional software"
 msgstr "Volitelný software"
 
-#: src/window.cr:631
+#: src/SystemView/Widgets/UpdateDialogs.cs:80
 msgid "The Flatpak can only use software available inside its sandbox."
 msgstr ""
 "Flatpak může používat pouze software dostupný v jeho izolovaném prostředí."
 
-#: src/window.cr:637
+#: src/SystemView/Widgets/UpdateDialogs.cs:89
 msgid ""
 "Add these packages to environment.systemPackages in your NixOS configuration:"
 msgstr ""
 "Přidejte tyto balíčky do environment.systemPackages v konfiguraci NixOS:"
 
-#: src/window.cr:648
+#: src/SystemView/Widgets/UpdateDialogs.cs:102
 msgid "Apply your configuration with sudo nixos-rebuild switch."
 msgstr "Použijte konfiguraci příkazem sudo nixos-rebuild switch."
 
-#: src/window.cr:655
+#: src/SystemView/Widgets/UpdateDialogs.cs:111
 msgid ""
 "Enable security.polkit.enable and a graphical authentication agent for "
 "additional hardware details."
@@ -236,1056 +490,1051 @@ msgstr ""
 "Pro zobrazení dalších informací o hardwaru povolte security.polkit.enable a "
 "grafického ověřovacího agenta."
 
-#: src/window.cr:662
+#: src/SystemView/Widgets/UpdateDialogs.cs:120
 msgid "The CUPS library must also be available to the application at runtime."
 msgstr "Knihovna CUPS musí být aplikaci k dispozici také za běhu."
 
-#: src/window.cr:668
+#: src/SystemView/Widgets/UpdateDialogs.cs:128
 msgid "Install using your package manager:"
 msgstr "Nainstalujte pomocí správce balíčků:"
 
-#: src/window.cr:680
+#: src/SystemView/Widgets/UpdateDialogs.cs:143
 msgid "Install the missing software using your package manager."
 msgstr "Chybějící software nainstalujte pomocí správce balíčků."
 
-#: src/window.cr:828
-msgid "Hardware summary"
-msgstr "Souhrn hardwaru"
-
-#: src/window.cr:830
-msgid "%{cores} cores · %{threads} threads"
-msgstr "%{cores} jader · %{threads} vláken"
-
-#: src/window.cr:844 src/window.cr:1083
-msgid "Storage"
-msgstr "Úložiště"
-
-#: src/window.cr:857 src/window.cr:1119 src/window.cr:1407 src/window.cr:1443
-#: src/window.cr:1452 src/window.cr:1481
-msgid "None"
-msgstr "Žádné"
-
-#: src/window.cr:860 src/window.cr:1161
-msgid "Kernel"
-msgstr "Jádro"
-
-#: src/window.cr:861 src/window.cr:1162
-msgid "Desktop Environment"
-msgstr "Desktopové prostředí"
-
-#: src/window.cr:862 src/window.cr:1164
-msgid "Uptime"
-msgstr "Doba běhu"
-
-#: src/window.cr:870 src/window.cr:967 src/window.cr:1009
-msgid "Identification"
-msgstr "Identifikace"
-
-#: src/window.cr:872 src/window.cr:969 src/window.cr:1093 src/window.cr:1147
-#: src/window.cr:1191 src/window.cr:1241 src/window.cr:1414
-msgid "Model"
-msgstr "Model"
-
-#: src/window.cr:873 src/window.cr:968 src/window.cr:1094 src/window.cr:1190
-#: src/window.cr:1240
-msgid "Manufacturer"
-msgstr "Výrobce"
-
-#: src/window.cr:874
-msgid "Architecture"
-msgstr "Architektura"
-
-#: src/window.cr:875
-msgid "CPU family"
-msgstr "Rodina CPU"
-
-#: src/window.cr:876
-msgid "Model ID"
-msgstr "ID modelu"
-
-#: src/window.cr:877
-msgid "Stepping"
-msgstr "Revize"
-
-#: src/window.cr:878
-msgid "Topology and socket"
-msgstr "Topologie a patice"
-
-#: src/window.cr:879
-msgid "Physical cores"
-msgstr "Fyzická jádra"
-
-#: src/window.cr:880
-msgid "Logical processors"
-msgstr "Logické procesory"
-
-#: src/window.cr:881
-msgid "Socket count"
-msgstr "Počet patic"
-
-#: src/window.cr:890 src/window.cr:895
-msgid "Socket"
-msgstr "Patice"
-
-#: src/window.cr:891 src/window.cr:896
-msgid "Socket type"
-msgstr "Typ patice"
-
-#: src/window.cr:894
-msgid "Socket %{number}"
-msgstr "Patice %{number}"
-
-#: src/window.cr:899
-msgid "Clock speed"
-msgstr "Taktovací frekvence"
-
-#: src/window.cr:901
-msgid "Base clock"
-msgstr "Základní frekvence"
-
-#: src/window.cr:902
-msgid "Minimum clock"
-msgstr "Minimální frekvence"
-
-#: src/window.cr:903 src/window.cr:922
-msgid "Maximum clock"
-msgstr "Maximální frekvence"
-
-#: src/window.cr:904
-msgid "Current clock range"
-msgstr "Aktuální rozsah frekvence"
-
-#: src/window.cr:906
-msgid "Clock control"
-msgstr "Řízení frekvence"
-
-#: src/window.cr:907
-msgid "Available frequency steps"
-msgstr "Dostupné frekvenční kroky"
-
-#: src/window.cr:908
-msgid "Frequency driver"
-msgstr "Ovladač frekvence"
-
-#: src/window.cr:909
-msgid "Governor"
-msgstr "Regulátor"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "Yes"
-msgstr "Ano"
-
-#: src/window.cr:911 src/window.cr:1101 src/window.cr:1244 src/window.cr:1492
-msgid "No"
-msgstr "Ne"
-
-#: src/window.cr:912
-msgid "Boost enabled"
-msgstr "Zrychlení povoleno"
-
-#: src/window.cr:914
-msgid "Additional processor information"
-msgstr "Další informace o procesoru"
-
-#: src/window.cr:916 src/window.cr:944
-msgid "%{section} · Socket %{number}"
-msgstr "%{section} · patice %{number}"
-
-#: src/window.cr:919 src/window.cr:1149
-msgid "Voltage"
-msgstr "Napětí"
-
-#: src/window.cr:920
-msgid "External clock"
-msgstr "Externí frekvence"
-
-#: src/window.cr:921
-msgid "Configured clock"
-msgstr "Nastavená frekvence"
-
-#: src/window.cr:924
-msgid "Caches"
-msgstr "Mezipaměti"
-
-#: src/window.cr:925
-msgid "Cache information"
-msgstr "Informace o mezipaměti"
-
-#: src/window.cr:928
-msgid "Data"
-msgstr "Data"
-
-#: src/window.cr:929
-msgid "Instructions"
-msgstr "Instrukce"
-
-#: src/window.cr:930
-msgid "Data and instructions"
-msgstr "Data a instrukce"
-
-#: src/window.cr:933
-msgid "L%{level} cache (%{type})"
-msgstr "Mezipaměť L%{level} (%{type})"
-
-#: src/window.cr:935
-msgid "%{count} × %{size} · %{total} total"
-msgstr "%{count} × %{size} · celkem %{total}"
-
-#: src/window.cr:937
-msgid "%{size} cache lines"
-msgstr "%{size} řádků mezipaměti"
-
-#: src/window.cr:938
-msgid "%{ways}-way associative"
-msgstr "Asociativita %{ways} cest"
-
-#: src/window.cr:942
-msgid "Processor features"
-msgstr "Funkce procesoru"
-
-#: src/window.cr:947
-msgid "Processor Features"
-msgstr "Funkce procesoru"
-
-#: src/window.cr:948
-msgid "Characteristics"
-msgstr "Vlastnosti"
-
-#: src/window.cr:970 src/window.cr:1026
-msgid "Revision"
-msgstr "Revize"
-
-#: src/window.cr:971
-msgid "Firmware"
-msgstr "Firmware"
-
-#: src/window.cr:972
-msgid "BIOS vendor"
-msgstr "Výrobce BIOSu"
-
-#: src/window.cr:973
-msgid "BIOS version"
-msgstr "Verze BIOSu"
-
-#: src/window.cr:974
-msgid "BIOS date"
-msgstr "Datum BIOSu"
-
-#: src/window.cr:975
-msgid "Boot and security"
-msgstr "Spouštění a zabezpečení"
-
-#: src/window.cr:978
-msgid "Legacy BIOS"
-msgstr "Starší BIOS"
-
-#: src/window.cr:981
-msgid "Boot mode"
-msgstr "Režim spouštění"
-
-#: src/window.cr:982
-msgid "Secure Boot"
-msgstr "Zabezpečené spouštění"
-
-#: src/window.cr:986
-msgid "Not detected"
-msgstr "Nedetekováno"
-
-#: src/window.cr:988
-msgid "Detected"
-msgstr "Detekováno"
-
-#: src/window.cr:992
-msgid "TPM"
-msgstr "TPM"
-
-#: src/window.cr:998
-msgid "Display controller"
-msgstr "Grafický řadič"
-
-#: src/window.cr:1010
-msgid "GPU model"
-msgstr "Model GPU"
-
-#: src/window.cr:1011
-msgid "GPU manufacturer"
-msgstr "Výrobce GPU"
-
-#: src/window.cr:1012
-msgid "Card manufacturer"
-msgstr "Výrobce karty"
-
-#: src/window.cr:1013
-msgid "Board model"
-msgstr "Model desky"
-
-#: src/window.cr:1014
-msgid "Model group"
-msgstr "Skupina modelů"
-
-#: src/window.cr:1021
-msgid "Connected monitors"
-msgstr "Připojené monitory"
-
-#: src/window.cr:1023
-msgid "PCI and driver"
-msgstr "PCI a ovladač"
-
-#: src/window.cr:1024
-msgid "PCI ID"
-msgstr "ID PCI"
-
-#: src/window.cr:1025
-msgid "Subsystem ID"
-msgstr "ID subsystému"
-
-#: src/window.cr:1027
-msgid "PCI address"
-msgstr "Adresa PCI"
-
-#: src/window.cr:1028 src/window.cr:1425 src/window.cr:1461
-msgid "Kernel driver"
-msgstr "Ovladač jádra"
-
-#: src/window.cr:1029
-msgid "Current PCIe link"
-msgstr "Aktuální připojení PCIe"
-
-#: src/window.cr:1029 src/window.cr:1030 src/window.cr:1031 src/window.cr:1034
-#: src/window.cr:1037 src/window.cr:1039 src/window.cr:1042 src/window.cr:1044
-#: src/window.cr:1045 src/window.cr:1046 src/window.cr:1047 src/window.cr:1049
-#: src/window.cr:1050 src/window.cr:1051 src/window.cr:1053 src/window.cr:1059
-#: src/window.cr:1062 src/window.cr:1103 src/window.cr:1105 src/window.cr:1106
-#: src/window.cr:1107 src/window.cr:1148 src/window.cr:1179 src/window.cr:1194
-#: src/window.cr:1195 src/window.cr:1196 src/window.cr:1197 src/window.cr:1201
-#: src/window.cr:1204 src/window.cr:1205 src/window.cr:1206 src/window.cr:1207
-#: src/window.cr:1213 src/window.cr:1246 src/window.cr:1247 src/window.cr:1269
-#: src/window.cr:1270 src/window.cr:1271 src/window.cr:1329 src/window.cr:1341
-#: src/window.cr:1348 src/window.cr:1355 src/window.cr:1465
-msgid "Not reported"
-msgstr "Neuvedeno"
-
-#: src/window.cr:1031
-msgid "Maximum PCIe link"
-msgstr "Maximální připojení PCIe"
-
-#: src/window.cr:1032
-msgid "Memory and clocks"
-msgstr "Paměť a frekvence"
-
-#: src/window.cr:1033
-msgid "Dedicated video memory"
-msgstr "Vyhrazená videopaměť"
-
-#: src/window.cr:1034
-msgid "Current GPU clock"
-msgstr "Aktuální frekvence GPU"
-
-#: src/window.cr:1039
-msgid "Current video memory clock"
-msgstr "Aktuální frekvence videopaměti"
-
-#: src/window.cr:1044
-msgid "GPU utilization"
-msgstr "Vytížení GPU"
-
-#: src/window.cr:1046
-msgid "GPU power"
-msgstr "Příkon GPU"
-
-#: src/window.cr:1048
-msgid "Graphics APIs"
-msgstr "Grafická API"
-
-#: src/window.cr:1049
-msgid "OpenGL"
-msgstr "OpenGL"
-
-#: src/window.cr:1050
-msgid "GLSL"
-msgstr "GLSL"
-
-#: src/window.cr:1051
-msgid "OpenGL ES"
-msgstr "OpenGL ES"
-
-#: src/window.cr:1052
-msgid "OpenGL renderer"
-msgstr "Vykreslovač OpenGL"
-
-#: src/window.cr:1053
-msgid "Vulkan"
-msgstr "Vulkan"
-
-#: src/window.cr:1054
-msgid "Vulkan driver"
-msgstr "Ovladač Vulkan"
-
-#: src/window.cr:1056
-msgid "Discrete GPU"
-msgstr "Samostatná GPU"
-
-#: src/window.cr:1057
-msgid "Integrated GPU"
-msgstr "Integrovaná GPU"
-
-#: src/window.cr:1058
-msgid "Virtual GPU"
-msgstr "Virtuální GPU"
-
-#: src/window.cr:1061
-msgid "Vulkan device type"
-msgstr "Typ zařízení Vulkan"
-
-#: src/window.cr:1062
-msgid "Vulkan driver version"
-msgstr "Verze ovladače Vulkan"
-
-#: src/window.cr:1069
-msgid "Open Disk View"
-msgstr "Otevřít Disk View"
-
-#: src/window.cr:1096
-msgid "Capacity"
-msgstr "Kapacita"
-
-#: src/window.cr:1097 src/window.cr:1363 src/window.cr:1396
-msgid "Type"
-msgstr "Typ"
-
-#: src/window.cr:1099 src/window.cr:1243 src/window.cr:1397
-msgid "Connection"
-msgstr "Připojení"
-
-#: src/window.cr:1100 src/window.cr:1362
-msgid "Device"
-msgstr "Zařízení"
-
-#: src/window.cr:1101
-msgid "Removable"
-msgstr "Vyměnitelné"
-
-#: src/window.cr:1103
-msgid "Warning"
-msgstr "Varování"
-
-#: src/window.cr:1103
-msgid "OK"
-msgstr "V pořádku"
-
-#: src/window.cr:1104
-msgid "Status (SMART)"
-msgstr "Stav (SMART)"
-
-#: src/window.cr:1105
-msgid "Temperature"
-msgstr "Teplota"
-
-#: src/window.cr:1106
-msgid "Power-on hours"
-msgstr "Hodiny provozu"
-
-#: src/window.cr:1107
-msgid "Last updated"
-msgstr "Poslední aktualizace"
-
-#: src/window.cr:1115
-msgid "Installed RAM"
-msgstr "Nainstalovaná RAM"
-
-#: src/window.cr:1116
-msgid "Usable RAM"
-msgstr "Použitelná RAM"
-
-#: src/window.cr:1117
-msgid "Available RAM"
-msgstr "Dostupná RAM"
-
-#: src/window.cr:1119
-msgid "Swap"
-msgstr "Odkládací prostor"
-
-#: src/window.cr:1123
-msgid "Module %{number}"
-msgstr "Modul %{number}"
-
-#: src/window.cr:1148
-msgid "Timings (CL–tRCD–tRP–tRAS)"
-msgstr "Časování (CL–tRCD–tRP–tRAS)"
-
-#: src/window.cr:1150
-msgid "Minimum voltage"
-msgstr "Minimální napětí"
-
-#: src/window.cr:1151
-msgid "Maximum voltage"
-msgstr "Maximální napětí"
-
-#: src/window.cr:1157
-msgid "Open system settings"
-msgstr "Otevřít nastavení systému"
-
-#: src/window.cr:1163
-msgid "Hostname"
-msgstr "Název hostitele"
-
-#: src/window.cr:1166
-msgid "Runtime environment"
-msgstr "Běhové prostředí"
-
-#: src/window.cr:1167
-msgid "Session type"
-msgstr "Typ relace"
-
-#: src/window.cr:1168
-msgid "System architecture"
-msgstr "Architektura systému"
-
-#: src/window.cr:1169
-msgid "Virtual machine"
-msgstr "Virtuální počítač"
-
-#: src/window.cr:1170
-msgid "Virtualization"
-msgstr "Virtualizace"
-
-#: src/window.cr:1171
-msgid "Container"
-msgstr "Kontejner"
-
-#: src/window.cr:1172
-msgid "Application format"
-msgstr "Formát aplikace"
-
-#: src/window.cr:1176
-msgid "Open power settings"
-msgstr "Otevřít nastavení napájení"
-
-#: src/window.cr:1179
-msgid "Power information"
-msgstr "Informace o napájení"
-
-#: src/window.cr:1184
-msgid "Power adapter"
-msgstr "Napájecí adaptér"
-
-#: src/window.cr:1185 src/window.cr:1473 src/window.cr:1524
-msgid "Connected"
-msgstr "Připojeno"
-
-#: src/window.cr:1189
-msgid "Battery"
-msgstr "Baterie"
-
-#: src/window.cr:1192 src/window.cr:1416
-msgid "Status"
-msgstr "Stav"
-
-#: src/window.cr:1194
-msgid "Charge"
-msgstr "Nabití"
-
-#: src/window.cr:1196
-msgid "Full charge capacity"
-msgstr "Kapacita při plném nabití"
-
-#: src/window.cr:1197
-msgid "Design capacity"
-msgstr "Návrhová kapacita"
-
-#: src/window.cr:1203
-msgid "Battery health"
-msgstr "Stav baterie"
-
-#: src/window.cr:1204
-msgid "Charge cycles"
-msgstr "Počet nabíjecích cyklů"
-
-#: src/window.cr:1205
-msgid "Battery power"
-msgstr "Výkon baterie"
-
-#: src/window.cr:1207 src/window.cr:1213
-msgid "0 min"
-msgstr "0 min"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time to full"
-msgstr "Odhadovaný čas do úplného nabití"
-
-#: src/window.cr:1208 src/window.cr:1212
-msgid "Estimated time remaining"
-msgstr "Odhadovaný zbývající čas"
-
-#: src/window.cr:1221
-msgid "Charging"
-msgstr "Nabíjí se"
-
-#: src/window.cr:1222
-msgid "Discharging"
-msgstr "Vybíjí se"
-
-#: src/window.cr:1223
-msgid "Fully charged"
-msgstr "Plně nabito"
-
-#: src/window.cr:1224
-msgid "Not charging"
-msgstr "Nenabíjí se"
-
-#: src/window.cr:1230
-msgid "Open display settings"
-msgstr "Otevřít nastavení displeje"
-
-#: src/window.cr:1231
-msgid "Monitor"
-msgstr "Monitor"
-
-#: src/window.cr:1242 src/window.cr:1400
-msgid "Product ID"
-msgstr "ID produktu"
-
-#: src/window.cr:1244 src/window.cr:1496
-msgid "Active"
-msgstr "Aktivní"
-
-#: src/window.cr:1246
-msgid "Current resolution"
-msgstr "Aktuální rozlišení"
-
-#: src/window.cr:1247
-msgid "Current refresh rate"
-msgstr "Aktuální obnovovací frekvence"
-
-#: src/window.cr:1248
-msgid "Preferred resolution"
-msgstr "Upřednostňované rozlišení"
-
-#: src/window.cr:1249
-msgid "Preferred refresh rate"
-msgstr "Upřednostňovaná obnovovací frekvence"
-
-#: src/window.cr:1252
-msgid "Display size"
-msgstr "Velikost displeje"
-
-#: src/window.cr:1254
-msgid "Diagonal"
-msgstr "Úhlopříčka"
-
-#: src/window.cr:1256
-msgid "Supported resolutions"
-msgstr "Podporovaná rozlišení"
-
-#: src/window.cr:1261
-msgid "Monitor %{number}"
-msgstr "Monitor %{number}"
-
-#: src/window.cr:1262
-msgid "Primary"
-msgstr "Primární"
-
-#: src/window.cr:1267
-msgid "Open sound settings"
-msgstr "Otevřít nastavení zvuku"
-
-#: src/window.cr:1268
-msgid "Audio session"
-msgstr "Zvuková relace"
-
-#: src/window.cr:1269
-msgid "Audio server"
-msgstr "Zvukový server"
-
-#: src/window.cr:1270
-msgid "Default output"
-msgstr "Výchozí výstup"
-
-#: src/window.cr:1271
-msgid "Default input"
-msgstr "Výchozí vstup"
-
-#: src/window.cr:1272
-msgid "Audio device"
-msgstr "Zvukové zařízení"
-
-#: src/window.cr:1281 src/window.cr:1361 src/window.cr:1459
-msgid "Name"
-msgstr "Název"
-
-#: src/window.cr:1282
-msgid "Device ID"
-msgstr "ID zařízení"
-
-#: src/window.cr:1284
-msgid "Driver"
-msgstr "Ovladač"
-
-#: src/window.cr:1285
-msgid "Codecs"
-msgstr "Kodeky"
-
-#: src/window.cr:1329
-msgid "Sensor readings"
-msgstr "Hodnoty senzorů"
-
-#: src/window.cr:1338
-msgid "Temperature %{number}"
-msgstr "Teplota %{number}"
-
-#: src/window.cr:1338
-msgid "Fan %{number}"
-msgstr "Ventilátor %{number}"
-
-#: src/window.cr:1355
-msgid "Video devices"
-msgstr "Videozařízení"
-
-#: src/window.cr:1363
-msgid "Video capture"
-msgstr "Záznam videa"
-
-#: src/window.cr:1369 src/window.cr:1394
-msgid "Input device"
-msgstr "Vstupní zařízení"
-
-#: src/window.cr:1380
-msgid "Open keyboard settings"
-msgstr "Otevřít nastavení klávesnice"
-
-#: src/window.cr:1382
-msgid "Open mouse and touchpad settings"
-msgstr "Otevřít nastavení myši a touchpadu"
-
-#: src/window.cr:1388
-msgid "Keyboard"
-msgstr "Klávesnice"
-
-#: src/window.cr:1389
-msgid "Mouse"
-msgstr "Myš"
-
-#: src/window.cr:1390
-msgid "Gamepad / Joystick"
-msgstr "Gamepad / joystick"
-
-#: src/window.cr:1391
-msgid "Touchpad"
-msgstr "Touchpad"
-
-#: src/window.cr:1392
-msgid "Touchscreen"
-msgstr "Dotyková obrazovka"
-
-#: src/window.cr:1393
-msgid "Graphics tablet"
-msgstr "Grafický tablet"
-
-#: src/window.cr:1399
-msgid "Vendor ID"
-msgstr "ID výrobce"
-
-#: src/window.cr:1405
-msgid "Open network settings"
-msgstr "Otevřít nastavení sítě"
-
-#: src/window.cr:1407
-msgid "Network adapters"
-msgstr "Síťové adaptéry"
-
-#: src/window.cr:1415
-msgid "Interface"
-msgstr "Rozhraní"
-
-#: src/window.cr:1417
-msgid "Connection profile"
-msgstr "Profil připojení"
-
-#: src/window.cr:1418 src/window.cr:1465
-msgid "Link speed"
-msgstr "Rychlost spojení"
-
-#: src/window.cr:1420
-msgid "Duplex"
-msgstr "Duplex"
-
-#: src/window.cr:1420
-msgid "Full duplex"
-msgstr "Plný duplex"
-
-#: src/window.cr:1420
-msgid "Half duplex"
-msgstr "Poloviční duplex"
-
-#: src/window.cr:1422 src/window.cr:1460 src/window.cr:1472
-msgid "MAC address"
-msgstr "Adresa MAC"
-
-#: src/window.cr:1423
-msgid "Permanent MAC address"
-msgstr "Trvalá adresa MAC"
-
-#: src/window.cr:1424
-msgid "MTU"
-msgstr "MTU"
-
-#: src/window.cr:1427
-msgid "SSID"
-msgstr "SSID"
-
-#: src/window.cr:1428
-msgid "Access point (BSSID)"
-msgstr "Přístupový bod (BSSID)"
-
-#: src/window.cr:1429 src/window.cr:1475
-msgid "Signal strength"
-msgstr "Síla signálu"
-
-#: src/window.cr:1430
-msgid "Frequency"
-msgstr "Frekvence"
-
-#: src/window.cr:1431
-msgid "Security"
-msgstr "Zabezpečení"
-
-#: src/window.cr:1431
-msgid "Open network"
-msgstr "Otevřená síť"
-
-#: src/window.cr:1440
-msgid "Open printer settings"
-msgstr "Otevřít nastavení tiskárny"
-
-#: src/window.cr:1445
-msgid "Printer"
-msgstr "Tiskárna"
-
-#: src/window.cr:1450
-msgid "Open Bluetooth settings"
-msgstr "Otevřít nastavení Bluetooth"
-
-#: src/window.cr:1452
-msgid "Bluetooth adapters"
-msgstr "Adaptéry Bluetooth"
-
-#: src/window.cr:1463
-msgid "Enabled"
-msgstr "Povoleno"
-
-#: src/window.cr:1464
-msgid "Bluetooth version"
-msgstr "Verze Bluetooth"
-
-#: src/window.cr:1466
-msgid "Discoverable"
-msgstr "Viditelné"
-
-#: src/window.cr:1467
-msgid "Pairable"
-msgstr "Lze spárovat"
-
-#: src/window.cr:1468
-msgid "Connected devices"
-msgstr "Připojená zařízení"
-
-#: src/window.cr:1474
-msgid "Paired"
-msgstr "Spárováno"
-
-#: src/window.cr:1483
-msgid "IP addresses"
-msgstr "IP adresy"
-
-#: src/window.cr:1484
-msgid "Address configuration"
-msgstr "Konfigurace adresy"
-
-#: src/window.cr:1485 src/window.cr:1539
-msgid "DHCP"
-msgstr "DHCP"
-
-#: src/window.cr:1486
-msgid "Gateway"
-msgstr "Brána"
-
-#: src/window.cr:1487
-msgid "DNS servers"
-msgstr "Servery DNS"
-
-#: src/window.cr:1488
-msgid "Search domains"
-msgstr "Prohledávané domény"
-
-#: src/window.cr:1496
-msgid "Inactive"
-msgstr "Neaktivní"
-
-#: src/window.cr:1506
-msgid "%{days} d %{hours} h %{minutes} min"
-msgstr "%{days} d %{hours} h %{minutes} min"
-
-#: src/window.cr:1508
-msgid "%{hours} h %{minutes} min"
-msgstr "%{hours} h %{minutes} min"
-
-#: src/window.cr:1510
-msgid "%{minutes} min"
-msgstr "%{minutes} min"
-
-#: src/window.cr:1516
-msgid "Wi-Fi"
-msgstr "Wi-Fi"
-
-#: src/window.cr:1517
-msgid "Bluetooth PAN"
-msgstr "Bluetooth PAN"
-
-#: src/window.cr:1518
-msgid "Ethernet (LAN)"
-msgstr "Ethernet (LAN)"
-
-#: src/window.cr:1525
-msgid "Disconnected"
-msgstr "Odpojeno"
-
-#: src/window.cr:1526
-msgid "Connecting"
-msgstr "Připojování"
-
-#: src/window.cr:1527
-msgid "Disconnecting"
-msgstr "Odpojování"
-
-#: src/window.cr:1528
-msgid "Unavailable"
-msgstr "Nedostupné"
-
-#: src/window.cr:1529
-msgid "Unmanaged"
-msgstr "Nespravované"
-
-#: src/window.cr:1530
-msgid "Connection failed"
-msgstr "Připojení se nezdařilo"
-
-#: src/window.cr:1537
-msgid "Automatic"
-msgstr "Automaticky"
-
-#: src/window.cr:1538
-msgid "Manual"
-msgstr "Ručně"
-
-#: src/window.cr:1540
-msgid "Link-local"
-msgstr "Link-local"
-
-#: src/window.cr:1541
-msgid "Shared"
-msgstr "Sdílené"
-
-#: src/window.cr:1542
-msgid "Disabled"
-msgstr "Zakázáno"
-
-#: src/window.cr:1543
-msgid "Ignored"
-msgstr "Ignorováno"
-
-#: src/window.cr:1590
-msgid "Could not open %{app}."
-msgstr "Nepodařilo se otevřít %{app}."
-
-#: src/window.cr:1601 src/window.cr:1609
-msgid "Checking for updates…"
-msgstr "Vyhledávání aktualizací…"
-
-#: src/window.cr:1633
-msgid "Version %{version} is available"
-msgstr "Je k dispozici verze %{version}"
-
-#: src/window.cr:1634
-msgid "Update…"
-msgstr "Aktualizovat…"
-
-#: src/window.cr:1642
-msgid "System View is up to date (%{version})."
-msgstr "System View je aktuální (%{version})."
-
-#: src/window.cr:1647
-msgid "Could not check for updates: %{reason}"
-msgstr "Nepodařilo se zkontrolovat aktualizace: %{reason}"
-
-#: src/window.cr:1662
+#: src/SystemView/Widgets/UpdateDialogs.cs:172
 msgid "Update Available"
 msgstr "Dostupná aktualizace"
 
-#: src/window.cr:1678
+#: src/SystemView/Widgets/UpdateDialogs.cs:189
 msgid "New Version"
 msgstr "Nová verze"
 
-#: src/window.cr:1684
+#: src/SystemView/Widgets/UpdateDialogs.cs:197
 msgid "Package"
 msgstr "Balíček"
 
-#: src/window.cr:1691
+#: src/SystemView/Widgets/UpdateDialogs.cs:206
 msgid "What's New"
 msgstr "Co je nového"
 
-#: src/window.cr:1747 src/window.cr:1836
+#: src/SystemView/Widgets/UpdateDialogs.cs:265
+#: src/SystemView/Widgets/UpdateDialogs.cs:370
 msgid "Later"
 msgstr "Později"
 
-#: src/window.cr:1751
+#: src/SystemView/Widgets/UpdateDialogs.cs:269
 msgid "Download & Install"
 msgstr "Stáhnout a instalovat"
 
-#: src/window.cr:1756
+#: src/SystemView/Widgets/UpdateDialogs.cs:274
 msgid "Restart Now"
 msgstr "Restartovat nyní"
 
-#: src/window.cr:1765
+#: src/SystemView/Widgets/UpdateDialogs.cs:285
 msgid "Cancelling update…"
 msgstr "Rušení aktualizace…"
 
-#: src/window.cr:1787 src/window.cr:1820
+#: src/SystemView/Widgets/UpdateDialogs.cs:315
+#: src/SystemView/Widgets/UpdateDialogs.cs:343
 msgid "Downloading update…"
 msgstr "Stahování aktualizace…"
 
-#: src/window.cr:1789
+#: src/SystemView/Widgets/UpdateDialogs.cs:317
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: src/window.cr:1821
+#: src/SystemView/Widgets/UpdateDialogs.cs:344
 msgid "Verifying SHA-256 checksum…"
 msgstr "Ověřování kontrolního součtu SHA-256…"
 
-#: src/window.cr:1822
+#: src/SystemView/Widgets/UpdateDialogs.cs:345
 msgid "Installing update…"
 msgstr "Instalace aktualizace…"
 
-#: src/window.cr:1845
+#: src/SystemView/Widgets/UpdateDialogs.cs:378
 msgid "Update installed. Restart System View to use version %{version}."
 msgstr ""
 "Aktualizace byla nainstalována. Restartujte System View, abyste mohli "
 "používat verzi %{version}."
 
-#: src/window.cr:1854
+#: src/SystemView/Widgets/UpdateDialogs.cs:390
 msgid "Update failed."
 msgstr "Aktualizace selhala."
 
-#: src/window.cr:1870
+#: src/SystemView/Widgets/UpdateDialogs.cs:407
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Aktualizace v aplikaci jsou dostupné pouze pro balíček AppImage."
 
-#: src/window.cr:1880
+#: src/SystemView/Widgets/UpdateDialogs.cs:417
 msgid "Open Release Page"
 msgstr "Otevřít stránku vydání"
 
-#: src/window.cr:1905
+#: src/SystemView/Widgets/UpdateDialogs.cs:446
 msgid "Could not open release page."
 msgstr "Nepodařilo se otevřít stránku vydání."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Příkaz CLI"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:27
+msgid ""
+"Make the system-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Zpřístupní příkaz system-view v terminálu, abyste mohli spouštět příkazy CLI přímo bez psaní flatpak run nebo cesty k AppImage."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:39
+#: src/SystemView/Sections/SystemSections.cs:60
+#: src/SystemView/Sections/SystemSections.cs:178
+msgid "Status"
+msgstr "Stav"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Aktuální uživatel"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Pro celý systém"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Odebrat"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:72
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Nainstalovat pro celý systém"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:76
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Nainstalovat pro uživatele"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Nainstalováno pro celý systém (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Nainstalováno pro celý systém, vyžaduje aktualizaci (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Nainstalováno pro aktuálního uživatele (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Nainstalováno pro aktuálního uživatele, vyžaduje aktualizaci (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Spravováno jinou instalací"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Nenainstalováno"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:113
+#: src/SystemView/Widgets/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Existující nespravovaný soubor v %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:115
+#: src/SystemView/Widgets/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Zastaralé v %{path}"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:116
+#: src/SystemView/Widgets/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Nenainstalováno (%{path})"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Poznámka: %{dir} aktuálně není v PATH. Nainstalujte pro celý systém nebo jej přidejte do profilu shellu."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Aktualizovat pro uživatele"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Aktualizovat pro celý systém"
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Ověření oprávnění bylo zrušeno."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:189
+#: src/SystemView/Widgets/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Nepodařilo se nainstalovat příkaz CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:191
+#: src/SystemView/Widgets/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Příkaz CLI nainstalován do %{path}."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Nepodařilo se odebrat příkaz CLI."
+
+#: src/SystemView/Widgets/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Příkaz CLI odebrán."
+
+#: src/SystemView/Sections/OverviewSection.cs:29
+msgid "Hardware summary"
+msgstr "Souhrn hardwaru"
+
+#: src/SystemView/Sections/OverviewSection.cs:34
+msgid "%{cores} cores · %{threads} threads"
+msgstr "%{cores} jader · %{threads} vláken"
+
+#: src/SystemView/Sections/OverviewSection.cs:70
+#: src/SystemView/Sections/HardwareSections.cs:327
+msgid "Storage"
+msgstr "Úložiště"
+
+#: src/SystemView/Sections/OverviewSection.cs:99
+#: src/SystemView/Sections/HardwareSections.cs:369
+#: src/SystemView/Sections/PeripheralSections.cs:141
+#: src/SystemView/Sections/SystemSections.cs:39
+#: src/SystemView/Sections/SystemSections.cs:103
+#: src/SystemView/Sections/SystemSections.cs:256
+msgid "None"
+msgstr "Žádné"
+
+#: src/SystemView/Sections/OverviewSection.cs:103
+#: src/SystemView/Sections/SystemSections.cs:17
+msgid "Kernel"
+msgstr "Jádro"
+
+#: src/SystemView/Sections/OverviewSection.cs:104
+#: src/SystemView/Sections/SystemSections.cs:18
+msgid "Desktop Environment"
+msgstr "Desktopové prostředí"
+
+#: src/SystemView/Sections/OverviewSection.cs:105
+#: src/SystemView/Sections/SystemSections.cs:20
+msgid "Uptime"
+msgstr "Doba běhu"
+
+#: src/SystemView/Sections/HardwareSections.cs:17
+#: src/SystemView/Sections/HardwareSections.cs:157
+#: src/SystemView/Sections/HardwareSections.cs:212
+msgid "Identification"
+msgstr "Identifikace"
+
+#: src/SystemView/Sections/HardwareSections.cs:19
+#: src/SystemView/Sections/HardwareSections.cs:159
+#: src/SystemView/Sections/HardwareSections.cs:335
+#: src/SystemView/Sections/HardwareSections.cs:419
+#: src/SystemView/Sections/PeripheralSections.cs:25
+#: src/SystemView/Sections/SystemSections.cs:56
+#: src/SystemView/Sections/SystemSections.cs:175
+msgid "Model"
+msgstr "Model"
+
+#: src/SystemView/Sections/HardwareSections.cs:20
+#: src/SystemView/Sections/HardwareSections.cs:158
+#: src/SystemView/Sections/HardwareSections.cs:336
+#: src/SystemView/Sections/PeripheralSections.cs:24
+#: src/SystemView/Sections/SystemSections.cs:170
+msgid "Manufacturer"
+msgstr "Výrobce"
+
+#: src/SystemView/Sections/HardwareSections.cs:21
+msgid "Architecture"
+msgstr "Architektura"
+
+#: src/SystemView/Sections/HardwareSections.cs:22
+msgid "CPU family"
+msgstr "Rodina CPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:23
+msgid "Model ID"
+msgstr "ID modelu"
+
+#: src/SystemView/Sections/HardwareSections.cs:24
+msgid "Stepping"
+msgstr "Revize"
+
+#: src/SystemView/Sections/HardwareSections.cs:26
+msgid "Topology and socket"
+msgstr "Topologie a patice"
+
+#: src/SystemView/Sections/HardwareSections.cs:27
+msgid "Physical cores"
+msgstr "Fyzická jádra"
+
+#: src/SystemView/Sections/HardwareSections.cs:28
+msgid "Logical processors"
+msgstr "Logické procesory"
+
+#: src/SystemView/Sections/HardwareSections.cs:29
+msgid "Socket count"
+msgstr "Počet patic"
+
+#: src/SystemView/Sections/HardwareSections.cs:53
+#: src/SystemView/Sections/HardwareSections.cs:62
+msgid "Socket"
+msgstr "Patice"
+
+#: src/SystemView/Sections/HardwareSections.cs:54
+#: src/SystemView/Sections/HardwareSections.cs:63
+msgid "Socket type"
+msgstr "Typ patice"
+
+#: src/SystemView/Sections/HardwareSections.cs:61
+msgid "Socket %{number}"
+msgstr "Patice %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:67
+msgid "Clock speed"
+msgstr "Taktovací frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:69
+msgid "Base clock"
+msgstr "Základní frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:70
+msgid "Minimum clock"
+msgstr "Minimální frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:71
+#: src/SystemView/Sections/HardwareSections.cs:95
+msgid "Maximum clock"
+msgstr "Maximální frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:72
+msgid "Current clock range"
+msgstr "Aktuální rozsah frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:75
+msgid "Clock control"
+msgstr "Řízení frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:76
+msgid "Available frequency steps"
+msgstr "Dostupné frekvenční kroky"
+
+#: src/SystemView/Sections/HardwareSections.cs:77
+msgid "Frequency driver"
+msgstr "Ovladač frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:78
+msgid "Governor"
+msgstr "Regulátor"
+
+#: src/SystemView/Sections/HardwareSections.cs:80
+msgid "Boost enabled"
+msgstr "Zrychlení povoleno"
+
+#: src/SystemView/Sections/HardwareSections.cs:85
+msgid "Additional processor information"
+msgstr "Další informace o procesoru"
+
+#: src/SystemView/Sections/HardwareSections.cs:88
+#: src/SystemView/Sections/HardwareSections.cs:143
+msgid "%{section} · Socket %{number}"
+msgstr "%{section} · patice %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:92
+#: src/SystemView/Sections/HardwareSections.cs:421
+msgid "Voltage"
+msgstr "Napětí"
+
+#: src/SystemView/Sections/HardwareSections.cs:93
+msgid "External clock"
+msgstr "Externí frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:94
+msgid "Configured clock"
+msgstr "Nastavená frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:98
+msgid "Caches"
+msgstr "Mezipaměti"
+
+#: src/SystemView/Sections/HardwareSections.cs:101
+msgid "Cache information"
+msgstr "Informace o mezipaměti"
+
+#: src/SystemView/Sections/HardwareSections.cs:108
+msgid "Data"
+msgstr "Data"
+
+#: src/SystemView/Sections/HardwareSections.cs:109
+msgid "Instructions"
+msgstr "Instrukce"
+
+#: src/SystemView/Sections/HardwareSections.cs:110
+msgid "Data and instructions"
+msgstr "Data a instrukce"
+
+#: src/SystemView/Sections/HardwareSections.cs:113
+msgid "L%{level} cache (%{type})"
+msgstr "Mezipaměť L%{level} (%{type})"
+
+#: src/SystemView/Sections/HardwareSections.cs:119
+msgid "%{count} × %{size} · %{total} total"
+msgstr "%{count} × %{size} · celkem %{total}"
+
+#: src/SystemView/Sections/HardwareSections.cs:126
+msgid "%{size} cache lines"
+msgstr "%{size} řádků mezipaměti"
+
+#: src/SystemView/Sections/HardwareSections.cs:131
+msgid "%{ways}-way associative"
+msgstr "Asociativita %{ways} cest"
+
+#: src/SystemView/Sections/HardwareSections.cs:140
+msgid "Processor features"
+msgstr "Funkce procesoru"
+
+#: src/SystemView/Sections/HardwareSections.cs:147
+msgid "Processor Features"
+msgstr "Funkce procesoru"
+
+#: src/SystemView/Sections/HardwareSections.cs:148
+msgid "Characteristics"
+msgstr "Vlastnosti"
+
+#: src/SystemView/Sections/HardwareSections.cs:160
+#: src/SystemView/Sections/HardwareSections.cs:235
+msgid "Revision"
+msgstr "Revize"
+
+#: src/SystemView/Sections/HardwareSections.cs:162
+msgid "Firmware"
+msgstr "Firmware"
+
+#: src/SystemView/Sections/HardwareSections.cs:163
+msgid "BIOS vendor"
+msgstr "Výrobce BIOSu"
+
+#: src/SystemView/Sections/HardwareSections.cs:164
+msgid "BIOS version"
+msgstr "Verze BIOSu"
+
+#: src/SystemView/Sections/HardwareSections.cs:165
+msgid "BIOS date"
+msgstr "Datum BIOSu"
+
+#: src/SystemView/Sections/HardwareSections.cs:167
+msgid "Boot and security"
+msgstr "Spouštění a zabezpečení"
+
+#: src/SystemView/Sections/HardwareSections.cs:171
+msgid "Legacy BIOS"
+msgstr "Starší BIOS"
+
+#: src/SystemView/Sections/HardwareSections.cs:174
+msgid "Boot mode"
+msgstr "Režim spouštění"
+
+#: src/SystemView/Sections/HardwareSections.cs:175
+msgid "Secure Boot"
+msgstr "Zabezpečené spouštění"
+
+#: src/SystemView/Sections/HardwareSections.cs:183
+msgid "Not detected"
+msgstr "Nedetekováno"
+
+#: src/SystemView/Sections/HardwareSections.cs:187
+msgid "Detected"
+msgstr "Detekováno"
+
+#: src/SystemView/Sections/HardwareSections.cs:194
+msgid "TPM"
+msgstr "TPM"
+
+#: src/SystemView/Sections/HardwareSections.cs:202
+msgid "Display controller"
+msgstr "Grafický řadič"
+
+#: src/SystemView/Sections/HardwareSections.cs:213
+msgid "GPU model"
+msgstr "Model GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:214
+msgid "GPU manufacturer"
+msgstr "Výrobce GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:215
+msgid "Card manufacturer"
+msgstr "Výrobce karty"
+
+#: src/SystemView/Sections/HardwareSections.cs:216
+msgid "Board model"
+msgstr "Model desky"
+
+#: src/SystemView/Sections/HardwareSections.cs:217
+msgid "Model group"
+msgstr "Skupina modelů"
+
+#: src/SystemView/Sections/HardwareSections.cs:229
+msgid "Connected monitors"
+msgstr "Připojené monitory"
+
+#: src/SystemView/Sections/HardwareSections.cs:232
+msgid "PCI and driver"
+msgstr "PCI a ovladač"
+
+#: src/SystemView/Sections/HardwareSections.cs:233
+msgid "PCI ID"
+msgstr "ID PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:234
+msgid "Subsystem ID"
+msgstr "ID subsystému"
+
+#: src/SystemView/Sections/HardwareSections.cs:236
+msgid "PCI address"
+msgstr "Adresa PCI"
+
+#: src/SystemView/Sections/HardwareSections.cs:237
+#: src/SystemView/Sections/SystemSections.cs:82
+#: src/SystemView/Sections/SystemSections.cs:119
+msgid "Kernel driver"
+msgstr "Ovladač jádra"
+
+#: src/SystemView/Sections/HardwareSections.cs:239
+msgid "Current PCIe link"
+msgstr "Aktuální připojení PCIe"
+
+#: src/SystemView/Sections/HardwareSections.cs:245
+msgid "Maximum PCIe link"
+msgstr "Maximální připojení PCIe"
+
+#: src/SystemView/Sections/HardwareSections.cs:247
+msgid "Memory and clocks"
+msgstr "Paměť a frekvence"
+
+#: src/SystemView/Sections/HardwareSections.cs:248
+msgid "Dedicated video memory"
+msgstr "Vyhrazená videopaměť"
+
+#: src/SystemView/Sections/HardwareSections.cs:249
+msgid "Current GPU clock"
+msgstr "Aktuální frekvence GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:255
+msgid "Current video memory clock"
+msgstr "Aktuální frekvence videopaměti"
+
+#: src/SystemView/Sections/HardwareSections.cs:261
+msgid "GPU utilization"
+msgstr "Vytížení GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:267
+msgid "GPU power"
+msgstr "Příkon GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:274
+msgid "Graphics APIs"
+msgstr "Grafická API"
+
+#: src/SystemView/Sections/HardwareSections.cs:275
+msgid "OpenGL"
+msgstr "OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:276
+msgid "GLSL"
+msgstr "GLSL"
+
+#: src/SystemView/Sections/HardwareSections.cs:277
+msgid "OpenGL ES"
+msgstr "OpenGL ES"
+
+#: src/SystemView/Sections/HardwareSections.cs:280
+msgid "OpenGL renderer"
+msgstr "Vykreslovač OpenGL"
+
+#: src/SystemView/Sections/HardwareSections.cs:283
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:286
+msgid "Vulkan driver"
+msgstr "Ovladač Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:291
+msgid "Discrete GPU"
+msgstr "Samostatná GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:292
+msgid "Integrated GPU"
+msgstr "Integrovaná GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:293
+msgid "Virtual GPU"
+msgstr "Virtuální GPU"
+
+#: src/SystemView/Sections/HardwareSections.cs:296
+msgid "Vulkan device type"
+msgstr "Typ zařízení Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:297
+msgid "Vulkan driver version"
+msgstr "Verze ovladače Vulkan"
+
+#: src/SystemView/Sections/HardwareSections.cs:307
+msgid "Open Disk View"
+msgstr "Otevřít Disk View"
+
+#: src/SystemView/Sections/HardwareSections.cs:339
+msgid "Capacity"
+msgstr "Kapacita"
+
+#: src/SystemView/Sections/HardwareSections.cs:340
+#: src/SystemView/Sections/PeripheralSections.cs:91
+#: src/SystemView/Sections/PeripheralSections.cs:126
+msgid "Type"
+msgstr "Typ"
+
+#: src/SystemView/Sections/HardwareSections.cs:343
+#: src/SystemView/Sections/PeripheralSections.cs:27
+#: src/SystemView/Sections/PeripheralSections.cs:127
+msgid "Connection"
+msgstr "Připojení"
+
+#: src/SystemView/Sections/HardwareSections.cs:344
+#: src/SystemView/Sections/PeripheralSections.cs:88
+msgid "Device"
+msgstr "Zařízení"
+
+#: src/SystemView/Sections/HardwareSections.cs:345
+msgid "Removable"
+msgstr "Vyměnitelné"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "Warning"
+msgstr "Varování"
+
+#: src/SystemView/Sections/HardwareSections.cs:350
+msgid "OK"
+msgstr "V pořádku"
+
+#: src/SystemView/Sections/HardwareSections.cs:352
+msgid "Status (SMART)"
+msgstr "Stav (SMART)"
+
+#: src/SystemView/Sections/HardwareSections.cs:353
+msgid "Temperature"
+msgstr "Teplota"
+
+#: src/SystemView/Sections/HardwareSections.cs:354
+msgid "Power-on hours"
+msgstr "Hodiny provozu"
+
+#: src/SystemView/Sections/HardwareSections.cs:355
+msgid "Last updated"
+msgstr "Poslední aktualizace"
+
+#: src/SystemView/Sections/HardwareSections.cs:365
+msgid "Installed RAM"
+msgstr "Nainstalovaná RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:366
+msgid "Usable RAM"
+msgstr "Použitelná RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:367
+msgid "Available RAM"
+msgstr "Dostupná RAM"
+
+#: src/SystemView/Sections/HardwareSections.cs:369
+msgid "Swap"
+msgstr "Odkládací prostor"
+
+#: src/SystemView/Sections/HardwareSections.cs:380
+msgid "Module %{number}"
+msgstr "Modul %{number}"
+
+#: src/SystemView/Sections/HardwareSections.cs:420
+msgid "Timings (CL–tRCD–tRP–tRAS)"
+msgstr "Časování (CL–tRCD–tRP–tRAS)"
+
+#: src/SystemView/Sections/HardwareSections.cs:422
+msgid "Minimum voltage"
+msgstr "Minimální napětí"
+
+#: src/SystemView/Sections/HardwareSections.cs:423
+msgid "Maximum voltage"
+msgstr "Maximální napětí"
+
+#: src/SystemView/Sections/PeripheralSections.cs:11
+msgid "Open display settings"
+msgstr "Otevřít nastavení displeje"
+
+#: src/SystemView/Sections/PeripheralSections.cs:14
+msgid "Monitor"
+msgstr "Monitor"
+
+#: src/SystemView/Sections/PeripheralSections.cs:26
+#: src/SystemView/Sections/PeripheralSections.cs:131
+msgid "Product ID"
+msgstr "ID produktu"
+
+#: src/SystemView/Sections/PeripheralSections.cs:31
+msgid "Current resolution"
+msgstr "Aktuální rozlišení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:32
+msgid "Current refresh rate"
+msgstr "Aktuální obnovovací frekvence"
+
+#: src/SystemView/Sections/PeripheralSections.cs:33
+msgid "Preferred resolution"
+msgstr "Upřednostňované rozlišení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:34
+msgid "Preferred refresh rate"
+msgstr "Upřednostňovaná obnovovací frekvence"
+
+#: src/SystemView/Sections/PeripheralSections.cs:39
+msgid "Display size"
+msgstr "Velikost displeje"
+
+#: src/SystemView/Sections/PeripheralSections.cs:41
+msgid "Diagonal"
+msgstr "Úhlopříčka"
+
+#: src/SystemView/Sections/PeripheralSections.cs:44
+msgid "Supported resolutions"
+msgstr "Podporovaná rozlišení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:50
+msgid "Open sound settings"
+msgstr "Otevřít nastavení zvuku"
+
+#: src/SystemView/Sections/PeripheralSections.cs:51
+msgid "Audio session"
+msgstr "Zvuková relace"
+
+#: src/SystemView/Sections/PeripheralSections.cs:52
+msgid "Audio server"
+msgstr "Zvukový server"
+
+#: src/SystemView/Sections/PeripheralSections.cs:53
+msgid "Default output"
+msgstr "Výchozí výstup"
+
+#: src/SystemView/Sections/PeripheralSections.cs:54
+msgid "Default input"
+msgstr "Výchozí vstup"
+
+#: src/SystemView/Sections/PeripheralSections.cs:58
+msgid "Audio device"
+msgstr "Zvukové zařízení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:66
+#: src/SystemView/Sections/PeripheralSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:115
+msgid "Name"
+msgstr "Název"
+
+#: src/SystemView/Sections/PeripheralSections.cs:67
+msgid "Device ID"
+msgstr "ID zařízení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:69
+msgid "Driver"
+msgstr "Ovladač"
+
+#: src/SystemView/Sections/PeripheralSections.cs:70
+msgid "Codecs"
+msgstr "Kodeky"
+
+#: src/SystemView/Sections/PeripheralSections.cs:79
+msgid "Video devices"
+msgstr "Videozařízení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:91
+msgid "Video capture"
+msgstr "Záznam videa"
+
+#: src/SystemView/Sections/PeripheralSections.cs:101
+#: src/SystemView/Sections/PeripheralSections.cs:124
+msgid "Input device"
+msgstr "Vstupní zařízení"
+
+#: src/SystemView/Sections/PeripheralSections.cs:108
+msgid "Open keyboard settings"
+msgstr "Otevřít nastavení klávesnice"
+
+#: src/SystemView/Sections/PeripheralSections.cs:109
+msgid "Open mouse and touchpad settings"
+msgstr "Otevřít nastavení myši a touchpadu"
+
+#: src/SystemView/Sections/PeripheralSections.cs:118
+msgid "Keyboard"
+msgstr "Klávesnice"
+
+#: src/SystemView/Sections/PeripheralSections.cs:119
+msgid "Mouse"
+msgstr "Myš"
+
+#: src/SystemView/Sections/PeripheralSections.cs:120
+msgid "Gamepad / Joystick"
+msgstr "Gamepad / joystick"
+
+#: src/SystemView/Sections/PeripheralSections.cs:121
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: src/SystemView/Sections/PeripheralSections.cs:122
+msgid "Touchscreen"
+msgstr "Dotyková obrazovka"
+
+#: src/SystemView/Sections/PeripheralSections.cs:123
+msgid "Graphics tablet"
+msgstr "Grafický tablet"
+
+#: src/SystemView/Sections/PeripheralSections.cs:130
+msgid "Vendor ID"
+msgstr "ID výrobce"
+
+#: src/SystemView/Sections/PeripheralSections.cs:137
+msgid "Open printer settings"
+msgstr "Otevřít nastavení tiskárny"
+
+#: src/SystemView/Sections/PeripheralSections.cs:147
+msgid "Printer"
+msgstr "Tiskárna"
+
+#: src/SystemView/Sections/SystemSections.cs:13
+msgid "Open system settings"
+msgstr "Otevřít nastavení systému"
+
+#: src/SystemView/Sections/SystemSections.cs:19
+msgid "Hostname"
+msgstr "Název hostitele"
+
+#: src/SystemView/Sections/SystemSections.cs:23
+msgid "Runtime environment"
+msgstr "Běhové prostředí"
+
+#: src/SystemView/Sections/SystemSections.cs:24
+msgid "Session type"
+msgstr "Typ relace"
+
+#: src/SystemView/Sections/SystemSections.cs:25
+msgid "System architecture"
+msgstr "Architektura systému"
+
+#: src/SystemView/Sections/SystemSections.cs:27
+msgid "Virtual machine"
+msgstr "Virtuální počítač"
+
+#: src/SystemView/Sections/SystemSections.cs:29
+msgid "Virtualization"
+msgstr "Virtualizace"
+
+#: src/SystemView/Sections/SystemSections.cs:30
+msgid "Container"
+msgstr "Kontejner"
+
+#: src/SystemView/Sections/SystemSections.cs:31
+msgid "Application format"
+msgstr "Formát aplikace"
+
+#: src/SystemView/Sections/SystemSections.cs:36
+msgid "Open network settings"
+msgstr "Otevřít nastavení sítě"
+
+#: src/SystemView/Sections/SystemSections.cs:39
+msgid "Network adapters"
+msgstr "Síťové adaptéry"
+
+#: src/SystemView/Sections/SystemSections.cs:59
+msgid "Interface"
+msgstr "Rozhraní"
+
+#: src/SystemView/Sections/SystemSections.cs:63
+msgid "Connection profile"
+msgstr "Profil připojení"
+
+#: src/SystemView/Sections/SystemSections.cs:66
+#: src/SystemView/Sections/SystemSections.cs:125
+msgid "Link speed"
+msgstr "Rychlost spojení"
+
+#: src/SystemView/Sections/SystemSections.cs:70
+msgid "Full duplex"
+msgstr "Plný duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:71
+msgid "Half duplex"
+msgstr "Poloviční duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:72
+msgid "Duplex"
+msgstr "Duplex"
+
+#: src/SystemView/Sections/SystemSections.cs:75
+#: src/SystemView/Sections/SystemSections.cs:116
+#: src/SystemView/Sections/SystemSections.cs:134
+msgid "MAC address"
+msgstr "Adresa MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:78
+msgid "Permanent MAC address"
+msgstr "Trvalá adresa MAC"
+
+#: src/SystemView/Sections/SystemSections.cs:81
+msgid "MTU"
+msgstr "MTU"
+
+#: src/SystemView/Sections/SystemSections.cs:85
+msgid "SSID"
+msgstr "SSID"
+
+#: src/SystemView/Sections/SystemSections.cs:86
+msgid "Access point (BSSID)"
+msgstr "Přístupový bod (BSSID)"
+
+#: src/SystemView/Sections/SystemSections.cs:87
+#: src/SystemView/Sections/SystemSections.cs:139
+msgid "Signal strength"
+msgstr "Síla signálu"
+
+#: src/SystemView/Sections/SystemSections.cs:88
+msgid "Frequency"
+msgstr "Frekvence"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Security"
+msgstr "Zabezpečení"
+
+#: src/SystemView/Sections/SystemSections.cs:89
+msgid "Open network"
+msgstr "Otevřená síť"
+
+#: src/SystemView/Sections/SystemSections.cs:100
+msgid "Open Bluetooth settings"
+msgstr "Otevřít nastavení Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:103
+msgid "Bluetooth adapters"
+msgstr "Adaptéry Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:123
+msgid "Enabled"
+msgstr "Povoleno"
+
+#: src/SystemView/Sections/SystemSections.cs:124
+msgid "Bluetooth version"
+msgstr "Verze Bluetooth"
+
+#: src/SystemView/Sections/SystemSections.cs:126
+msgid "Discoverable"
+msgstr "Viditelné"
+
+#: src/SystemView/Sections/SystemSections.cs:127
+msgid "Pairable"
+msgstr "Lze spárovat"
+
+#: src/SystemView/Sections/SystemSections.cs:128
+msgid "Connected devices"
+msgstr "Připojená zařízení"
+
+#: src/SystemView/Sections/SystemSections.cs:136
+msgid "Paired"
+msgstr "Spárováno"
+
+#: src/SystemView/Sections/SystemSections.cs:147
+msgid "Open power settings"
+msgstr "Otevřít nastavení napájení"
+
+#: src/SystemView/Sections/SystemSections.cs:151
+msgid "Power information"
+msgstr "Informace o napájení"
+
+#: src/SystemView/Sections/SystemSections.cs:159
+msgid "Power adapter"
+msgstr "Napájecí adaptér"
+
+#: src/SystemView/Sections/SystemSections.cs:167
+msgid "Battery"
+msgstr "Baterie"
+
+#: src/SystemView/Sections/SystemSections.cs:181
+msgid "Charge"
+msgstr "Nabití"
+
+#: src/SystemView/Sections/SystemSections.cs:188
+msgid "Full charge capacity"
+msgstr "Kapacita při plném nabití"
+
+#: src/SystemView/Sections/SystemSections.cs:189
+msgid "Design capacity"
+msgstr "Návrhová kapacita"
+
+#: src/SystemView/Sections/SystemSections.cs:194
+msgid "Battery health"
+msgstr "Stav baterie"
+
+#: src/SystemView/Sections/SystemSections.cs:195
+msgid "Charge cycles"
+msgstr "Počet nabíjecích cyklů"
+
+#: src/SystemView/Sections/SystemSections.cs:197
+msgid "Battery power"
+msgstr "Výkon baterie"
+
+#: src/SystemView/Sections/SystemSections.cs:205
+#: src/SystemView/Sections/SystemSections.cs:214
+msgid "0 min"
+msgstr "0 min"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time to full"
+msgstr "Odhadovaný čas do úplného nabití"
+
+#: src/SystemView/Sections/SystemSections.cs:207
+#: src/SystemView/Sections/SystemSections.cs:212
+msgid "Estimated time remaining"
+msgstr "Odhadovaný zbývající čas"
+
+#: src/SystemView/Sections/SystemSections.cs:225
+msgid "Sensor readings"
+msgstr "Hodnoty senzorů"
+
+#: src/SystemView/Sections/SystemSections.cs:242
+msgid "Temperature %{number}"
+msgstr "Teplota %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:243
+msgid "Fan %{number}"
+msgstr "Ventilátor %{number}"
+
+#: src/SystemView/Sections/SystemSections.cs:258
+msgid "IP addresses"
+msgstr "IP adresy"
+
+#: src/SystemView/Sections/SystemSections.cs:259
+msgid "Address configuration"
+msgstr "Konfigurace adresy"
+
+#: src/SystemView/Sections/SystemSections.cs:261
+msgid "Gateway"
+msgstr "Brána"
+
+#: src/SystemView/Sections/SystemSections.cs:262
+msgid "DNS servers"
+msgstr "Servery DNS"
+
+#: src/SystemView/Sections/SystemSections.cs:265
+msgid "Search domains"
+msgstr "Prohledávané domény"
 
 #~ msgid "Refresh"
 #~ msgstr "Obnovit"

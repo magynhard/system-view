@@ -1,3 +1,4 @@
+using SystemView.Core.Cli;
 using SystemView.Core.Discovery;
 using SystemView.Core.Models;
 using SystemView.Core.Updater;
@@ -30,4 +31,6 @@ public sealed class MainWindowOptions
     public Func<UpdateReleaseInfo, string, CancellationToken, Action<UpdateProgress>, string>? UpdateInstaller { get; init; }
     public Func<SoftwareCenterInfo, bool>? SoftwareCenterLauncher { get; init; }
     public Func<string, bool>? AppRelauncher { get; init; }
+    public CliCommandManager? CliCommandManager { get; init; }
+    public bool AutoInstallCliCommand { get; init; } = true;
 }
