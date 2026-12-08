@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1 - 2026-12-08
+
+- **Automatic `system-view` CLI command for Flatpak & AppImage:** Automatically sets up and keeps `~/.local/bin/system-view` up to date on launch (without overwriting unmanaged files), adds a **CLI Command…** dialog in the main menu to manage user-level or system-wide (`/usr/local/bin/system-view` via `pkexec`) installation and opt-out removal, adds `--cli-command [--install [--system] | --remove] [--format=text|json]`, grants `--filesystem=~/.local/bin:create` in the Flatpak manifest, and translates all new strings across all 44 languages.
+
 ## 0.5.0 - 2026-12-05
 
 - Port System View from Crystal to C# (.NET 10) using the latest Gir.Core GTK4 and libadwaita bindings while keeping full Linux hardware discovery, CLI, export, updater, and localization parity.

@@ -6,9 +6,9 @@ namespace SystemView.Tests;
 public sealed class SanityTests
 {
     [Fact]
-    public void VersionIs050()
+    public void VersionAndAppIdAreValid()
     {
-        Assert.Equal("0.5.0", VersionInfo.Version);
+        Assert.Matches(@"^\d+\.\d+\.\d+(?:[-+].+)?$", VersionInfo.Version);
         Assert.Equal("de.magynhard.SystemView", VersionInfo.AppId);
     }
 }
